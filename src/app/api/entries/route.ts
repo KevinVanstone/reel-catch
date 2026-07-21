@@ -1,9 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
 import {
   createFishingEntry,
+  deleteFishingEntry,
+  getFishingEntry,
   getFishingEntries,
   saveFishingPhotos,
+  updateFishingEntry,
 } from "@/lib/fishing-store";
+import { normalizeTideInfo } from "@/lib/tide-info";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -24,28 +28,34 @@ function photoFiles(formData: FormData) {
     .filter((value): value is File => value instanceof File && value.size > 0);
 }
 
-export async function GET() {
-  const entries = await getFishingEntries();
-  return NextResponse.json({ entries });
-}
+function jsonValue(formData: FormData, key: string) {
+  const value = textValue(formData, key);
 
-export async function POST(request: NextRequest) {
-  const formData = await request.formData();
-  const date = textValue(formData, "date");
-
-  if (!date) {
-    return NextResponse.json(
-      { message: "A fishing date is required." },
-      { status: 400 },
-    );
+  if (!value) {
+    return [];
   }
 
-  const id = crypto.randomUUID();
-  const photos = await saveFishingPhotos(id, photoFiles(formData));
-  const entry = await createFishingEntry({
+  try {
+    return JSON.parse(value);
+  } catch {
+    return [];
+  }
+}
+
+function entryValues(formData: FormData, id: string, photos = [] as File[]) {
+  const tideInfo = normalizeTideInfo({
+    tideRawText: textValue(formData, "tideRawText"),
+    tideLocation: textValue(formData, "tideLocation"),
+    fishingCycle: textValue(formData, "fishingCycle"),
+    majorFishingTimes: jsonValue(formData, "majorFishingTimes"),
+    minorFishingTimes: jsonValue(formData, "minorFishingTimes"),
+    tideEvents: jsonValue(formData, "tideEvents"),
+  });
+
+  return {
     id,
-    date,
-    tideInformation: textValue(formData, "tideInformation"),
+    date: textValue(formData, "date"),
+    ...tideInfo,
     fishingStart: textValue(formData, "fishingStart"),
     fishingEnd: textValue(formData, "fishingEnd"),
     biteWindowStart: textValue(formData, "biteWindowStart"),
@@ -57,7 +67,98 @@ export async function POST(request: NextRequest) {
     bestLure: textValue(formData, "bestLure"),
     notes: textValue(formData, "notes"),
     photos,
+  };
+}
+
+export async function GET() {
+  const entries = await getFishingEntries();
+  return NextResponse.json({ entries });
+}
+
+export async function POST(request: NextRequest) {
+  const formData = await request.formData();
+  const id = crypto.randomUUID();
+  const entryValuesDraft = entryValues(formData, id);
+
+  if (!entryValuesDraft.date) {
+    return NextResponse.json(
+      { message: "A fishing date is required." },
+      { status: 400 },
+    );
+  }
+
+  const photos = await saveFishingPhotos(id, photoFiles(formData));
+  const entry = await createFishingEntry({
+    ...entryValuesDraft,
+    photos,
   });
 
   return NextResponse.json({ entry }, { status: 201 });
+}
+
+export async function PUT(request: NextRequest) {
+  const formData = await request.formData();
+  const entryId = textValue(formData, "entryId");
+
+  if (!entryId) {
+    return NextResponse.json(
+      { message: "An entry id is required to update a day." },
+      { status: 400 },
+    );
+  }
+
+  const existingEntry = await getFishingEntry(entryId);
+
+  if (!existingEntry) {
+    return NextResponse.json(
+      { message: "That fishing entry could not be found." },
+      { status: 404 },
+    );
+  }
+
+  const entryValuesDraft = entryValues(formData, entryId);
+
+  if (!entryValuesDraft.date) {
+    return NextResponse.json(
+      { message: "A fishing date is required." },
+      { status: 400 },
+    );
+  }
+
+  const photos = await saveFishingPhotos(entryId, photoFiles(formData));
+  const entry = await updateFishingEntry(entryId, {
+    ...entryValuesDraft,
+    photos,
+  });
+
+  if (!entry) {
+    return NextResponse.json(
+      { message: "That fishing entry could not be found." },
+      { status: 404 },
+    );
+  }
+
+  return NextResponse.json({ entry });
+}
+
+export async function DELETE(request: NextRequest) {
+  const entryId = request.nextUrl.searchParams.get("entryId")?.trim() ?? "";
+
+  if (!entryId) {
+    return NextResponse.json(
+      { message: "An entry id is required to delete a day." },
+      { status: 400 },
+    );
+  }
+
+  const entry = await deleteFishingEntry(entryId);
+
+  if (!entry) {
+    return NextResponse.json(
+      { message: "That fishing entry could not be found." },
+      { status: 404 },
+    );
+  }
+
+  return NextResponse.json({ entry });
 }

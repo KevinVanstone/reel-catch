@@ -155,6 +155,17 @@ button:disabled {
   font-size: 1.35rem;
 }
 
+.entry-form__status {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.entry-form__actions {
+  display: flex;
+  gap: 10px;
+}
+
 .entry-form__button {
   min-height: 44px;
   border: 0;
@@ -170,6 +181,26 @@ button:disabled {
   background: var(--accent-strong);
 }
 
+.entry-form__button--secondary {
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--foreground);
+}
+
+.entry-form__button--secondary:hover,
+.entry-form__button--secondary:focus-visible {
+  background: var(--panel-strong);
+}
+
+.entry-form__button--danger {
+  background: var(--warning);
+}
+
+.entry-form__button--danger:hover,
+.entry-form__button--danger:focus-visible {
+  background: #8e471a;
+}
+
 .entry-form__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -183,6 +214,13 @@ button:disabled {
 
 .entry-form__field--wide {
   grid-column: 1 / -1;
+}
+
+.entry-form__section-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .entry-form__label {
@@ -224,6 +262,36 @@ button:disabled {
 .entry-form__message {
   margin: 18px 0 0;
   color: var(--accent-strong);
+  font-weight: 800;
+}
+
+.entry-form__hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.entry-form__times {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.entry-form__tide-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.entry-form__tide-row {
+  display: grid;
+  grid-template-columns: minmax(96px, 110px) minmax(0, 1fr) 110px minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+}
+
+.entry-form__tide-label {
+  color: var(--foreground);
+  font-size: 0.88rem;
   font-weight: 800;
 }
 
@@ -410,6 +478,37 @@ button:disabled {
   overflow-wrap: anywhere;
 }
 
+.entry-detail__metric--wide {
+  margin-top: 14px;
+}
+
+.entry-detail__stack {
+  display: grid;
+  gap: 4px;
+}
+
+.entry-detail__tides {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.entry-detail__tide {
+  display: grid;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: white;
+}
+
+.entry-detail__tide span {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
 .entry-detail__notes {
   margin: 18px 0 0;
   border-left: 4px solid var(--warning);
@@ -505,10 +604,21 @@ button:disabled {
     width: 100%;
   }
 
+  .entry-form__actions {
+    display: grid;
+  }
+
+  .entry-form__section-header,
+  .entry-form__tide-row {
+    grid-template-columns: 1fr;
+  }
+
   .entry-form__grid,
+  .entry-form__times,
   .calendar-panel__months,
   .calendar-panel__entries,
   .entry-detail__metrics,
+  .entry-detail__tides,
   .entry-detail__photos {
     grid-template-columns: 1fr;
   }

@@ -7,10 +7,26 @@ export type FishingPhoto = {
   type: string;
 };
 
+export type TideDirection = "" | "high" | "low";
+
+export type TideEvent = {
+  label: string;
+  time: string;
+  height: string;
+  direction: TideDirection;
+  details: string;
+};
+
 export type FishingEntry = {
   id: string;
   date: string;
   tideInformation: string;
+  tideRawText: string;
+  tideLocation: string;
+  fishingCycle: string;
+  majorFishingTimes: string[];
+  minorFishingTimes: string[];
+  tideEvents: TideEvent[];
   fishingStart: string;
   fishingEnd: string;
   biteWindowStart: string;

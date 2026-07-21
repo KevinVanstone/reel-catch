@@ -1,5 +1,6 @@
 import { promises as fs } from "fs";
 import path from "path";
+import { normalizeTideInfo } from "./tide-info";
 import type { FishingEntry, FishingPhoto } from "./types";
 
 const DATA_DIR = path.join(process.cwd(), "data");
@@ -18,6 +19,57 @@ function sortEntries(entries: FishingEntry[]) {
   });
 }
 
+type FishingEntryInput = Omit<FishingEntry, "createdAt" | "updatedAt">;
+
+function stringValue(value: unknown) {
+  return typeof value === "string" ? value : "";
+}
+
+function numberValue(value: unknown) {
+  const parsed = typeof value === "number" ? value : Number(value);
+  return Number.isFinite(parsed) && parsed >= 0 ? parsed : 0;
+}
+
+function normalizePhotos(value: unknown) {
+  if (!Array.isArray(value)) {
+    return [];
+  }
+
+  return value as FishingPhoto[];
+}
+
+function normalizeFishingEntry(entry: unknown) {
+  const raw = entry as Partial<FishingEntry> & Record<string, unknown>;
+  const tideInfo = normalizeTideInfo({
+    tideInformation: stringValue(raw.tideInformation),
+    tideRawText: stringValue(raw.tideRawText),
+    tideLocation: stringValue(raw.tideLocation),
+    fishingCycle: stringValue(raw.fishingCycle),
+    majorFishingTimes: raw.majorFishingTimes,
+    minorFishingTimes: raw.minorFishingTimes,
+    tideEvents: raw.tideEvents,
+  });
+
+  return {
+    id: stringValue(raw.id),
+    date: stringValue(raw.date),
+    ...tideInfo,
+    fishingStart: stringValue(raw.fishingStart),
+    fishingEnd: stringValue(raw.fishingEnd),
+    biteWindowStart: stringValue(raw.biteWindowStart),
+    biteWindowEnd: stringValue(raw.biteWindowEnd),
+    fishSeenCaught: numberValue(raw.fishSeenCaught),
+    hits: numberValue(raw.hits),
+    fishOn: numberValue(raw.fishOn),
+    fishLanded: numberValue(raw.fishLanded),
+    bestLure: stringValue(raw.bestLure),
+    notes: stringValue(raw.notes),
+    photos: normalizePhotos(raw.photos),
+    createdAt: stringValue(raw.createdAt),
+    updatedAt: stringValue(raw.updatedAt),
+  } satisfies FishingEntry;
+}
+
 export async function getFishingEntries(): Promise<FishingEntry[]> {
   await ensureStorage();
 
@@ -29,7 +81,7 @@ export async function getFishingEntries(): Promise<FishingEntry[]> {
       return [];
     }
 
-    return sortEntries(entries as FishingEntry[]);
+    return sortEntries(entries.map((entry) => normalizeFishingEntry(entry)));
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") {
       return [];
@@ -89,17 +141,66 @@ export async function saveFishingPhotos(entryId: string, files: File[]) {
 }
 
 export async function createFishingEntry(
-  entry: Omit<FishingEntry, "createdAt" | "updatedAt">,
+  entry: FishingEntryInput,
 ) {
   const now = new Date().toISOString();
   const entries = await getFishingEntries();
-  const savedEntry: FishingEntry = {
+  const savedEntry = normalizeFishingEntry({
     ...entry,
     createdAt: now,
     updatedAt: now,
-  };
+  });
 
   await writeFishingEntries([savedEntry, ...entries]);
 
   return savedEntry;
+}
+
+export async function getFishingEntry(entryId: string) {
+  const entries = await getFishingEntries();
+  return entries.find((entry) => entry.id === entryId);
+}
+
+export async function updateFishingEntry(
+  entryId: string,
+  entry: Omit<FishingEntryInput, "id">,
+) {
+  const now = new Date().toISOString();
+  const entries = await getFishingEntries();
+  const existingEntry = entries.find((current) => current.id === entryId);
+
+  if (!existingEntry) {
+    return null;
+  }
+
+  const updatedEntry = normalizeFishingEntry({
+    ...existingEntry,
+    ...entry,
+    id: entryId,
+    photos: [...existingEntry.photos, ...entry.photos],
+    updatedAt: now,
+  });
+
+  await writeFishingEntries(
+    entries.map((current) => (current.id === entryId ? updatedEntry : current)),
+  );
+
+  return updatedEntry;
+}
+
+export async function deleteFishingEntry(entryId: string) {
+  const entries = await getFishingEntries();
+  const entryToDelete = entries.find((entry) => entry.id === entryId);
+
+  if (!entryToDelete) {
+    return null;
+  }
+
+  await writeFishingEntries(
+    entries.filter((entry) => entry.id !== entryId),
+  );
+
+  await fs.rm(path.join(UPLOAD_DIR, entryId), { recursive: true, force: true });
+
+  return entryToDelete;
 }
