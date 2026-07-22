@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { ChangeEvent, FormEvent, useMemo, useState } from "react";
 import {
+  hasStructuredTideInfo,
   TIDE_EVENT_LABELS,
   emptyTideEvent,
   formatTideEvent,
@@ -357,6 +358,7 @@ export default function FishingJournal({ initialEntries }: FishingJournalProps) 
     }
 
     const parsed = normalizeTideInfo({ tideRawText: formValues.tideRawText });
+    const foundStructuredData = hasStructuredTideInfo(parsed);
 
     setFormValues((current) => ({
       ...current,
@@ -366,7 +368,11 @@ export default function FishingJournal({ initialEntries }: FishingJournalProps) 
       minorFishingTimes: padTimes(parsed.minorFishingTimes),
       tideEvents: padTideEvents(parsed.tideEvents),
     }));
-    setMessage("Parsed tide text into major, minor, and tide change fields.");
+    setMessage(
+      foundStructuredData
+        ? "Parsed tide text into major, minor, and tide change fields."
+        : "No major, minor, or tide change values were detected in the pasted text.",
+    );
   }
 
   function syncSelection(nextEntries: FishingEntry[], preferredYear?: string) {

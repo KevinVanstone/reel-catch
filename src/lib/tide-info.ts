@@ -20,6 +20,8 @@ type TideInfoFields = Pick<
 
 const TIME_PATTERN = /~?\d{1,2}:\d{2}\s?(?:am|pm|AM|PM)?/g;
 const HEIGHT_PATTERN = /-?\d*\.?\d+\s*m\b/i;
+const TIDE_PAIR_PATTERN =
+  /(~?\d{1,2}:\d{2}\s?(?:am|pm|AM|PM)?)(?:\s*([▲▼]))?\s*(-?\d*\.?\d+\s*m\b)/gi;
 
 function stringValue(value: unknown) {
   return typeof value === "string" ? value.trim() : "";
@@ -109,9 +111,7 @@ function eventFromValue(label: string, value: string, index: number): TideEvent 
 }
 
 function parseCompactTideEvents(value: string) {
-  const matches = Array.from(
-    value.matchAll(/(~?\d{1,2}:\d{2}\s?(?:am|pm|AM|PM)?)\s+(-?\d*\.?\d+\s*m\b)/gi),
-  );
+  const matches = Array.from(value.matchAll(TIDE_PAIR_PATTERN));
 
   if (matches.length === 0) {
     return [];
@@ -120,19 +120,20 @@ function parseCompactTideEvents(value: string) {
   return matches.map((match, index) => ({
     label: TIDE_EVENT_LABELS[index] ?? `Tide ${index + 1}`,
     time: cleanTime(match[1]),
-    height: match[2].replace(/\s+/g, " ").trim(),
-    direction: "" as TideDirection,
-    details: `${cleanTime(match[1])} ${match[2].replace(/\s+/g, " ").trim()}`,
+    height: match[3].replace(/\s+/g, " ").trim(),
+    direction:
+      match[2] === "▲" ? "high" : match[2] === "▼" ? "low" : ("" as TideDirection),
+    details: `${cleanTime(match[1])}${match[2] ? ` ${match[2]}` : ""} ${match[3].replace(/\s+/g, " ").trim()}`.trim(),
   }));
 }
 
 function parseCompactTideInfo(rawText: string) {
   const segments = rawText
-    .split(/\t+/)
+    .split(/\t+|\n\s*\n+/)
     .map((segment) => segment.trim())
     .filter(Boolean);
 
-  if (segments.length === 0) {
+  if (segments.length < 2) {
     return null;
   }
 
@@ -158,66 +159,81 @@ function parseLabeledTideInfo(rawText: string) {
     minorFishingTimes: [] as string[],
     tideEvents: [] as TideEvent[],
   };
-  let activeSection: "major" | "minor" | "" = "";
+  const sectionPattern =
+    /(location|fishing cycle|major fishing|minor fishing|1st tide|2nd tide|3rd tide|4th tide)\s*:?/gi;
+  const matches = Array.from(rawText.matchAll(sectionPattern));
 
-  for (const rawLine of rawText.split("\n")) {
-    const line = rawLine.trim();
+  if (matches.length > 0) {
+    for (const [index, match] of matches.entries()) {
+      const normalizedLabel = match[1].trim().toLowerCase();
+      const valueStart = match.index! + match[0].length;
+      const valueEnd = matches[index + 1]?.index ?? rawText.length;
+      const value = rawText.slice(valueStart, valueEnd).trim();
 
-    if (!line) {
-      continue;
-    }
-
-    const labeledLine = line.match(/^([^:]+):\s*(.*)$/);
-
-    if (!labeledLine) {
-      const times = timeValues(line);
-
-      if (activeSection === "major") {
-        result.majorFishingTimes.push(...times);
-      } else if (activeSection === "minor") {
-        result.minorFishingTimes.push(...times);
+      if (normalizedLabel === "location") {
+        result.tideLocation = value;
+        continue;
       }
 
-      continue;
+      if (normalizedLabel === "fishing cycle") {
+        result.fishingCycle = value;
+        continue;
+      }
+
+      if (normalizedLabel === "major fishing") {
+        result.majorFishingTimes.push(...timeValues(value));
+        continue;
+      }
+
+      if (normalizedLabel === "minor fishing") {
+        result.minorFishingTimes.push(...timeValues(value));
+        continue;
+      }
+
+      if (/^\d+(st|nd|rd|th)\s+tide$/i.test(normalizedLabel)) {
+        result.tideEvents.push(
+          eventFromValue(match[1].trim(), value, result.tideEvents.length),
+        );
+      }
     }
 
-    const [, label, rawValue] = labeledLine;
-    const normalizedLabel = label.trim().toLowerCase();
-    const value = rawValue.trim();
+    return result;
+  }
 
-    if (normalizedLabel === "location") {
-      result.tideLocation = value;
-      activeSection = "";
-      continue;
+  const looseLines = rawText
+    .split("\n")
+    .map((line) => line.trim())
+    .filter(Boolean);
+
+  if (looseLines.length >= 3) {
+    const tideLineIndex = looseLines.findIndex((line) => HEIGHT_PATTERN.test(line));
+
+    if (tideLineIndex >= 0) {
+      result.majorFishingTimes.push(...timeValues(looseLines[0] ?? ""));
+      result.minorFishingTimes.push(...timeValues(looseLines[1] ?? ""));
+      result.tideEvents.push(...parseCompactTideEvents(looseLines[tideLineIndex]));
+      return result;
     }
+  }
 
-    if (normalizedLabel === "fishing cycle") {
-      result.fishingCycle = value;
-      activeSection = "";
-      continue;
-    }
-
-    if (normalizedLabel === "major fishing") {
-      result.majorFishingTimes.push(...timeValues(value));
-      activeSection = "major";
-      continue;
-    }
-
-    if (normalizedLabel === "minor fishing") {
-      result.minorFishingTimes.push(...timeValues(value));
-      activeSection = "minor";
-      continue;
-    }
-
-    if (/^\d+(st|nd|rd|th)\s+tide$/i.test(normalizedLabel)) {
-      result.tideEvents.push(
-        eventFromValue(label.trim(), value, result.tideEvents.length),
-      );
-      activeSection = "";
+  for (const line of looseLines) {
+    if (HEIGHT_PATTERN.test(line)) {
+      result.tideEvents.push(...parseCompactTideEvents(line));
+      break;
     }
   }
 
   return result;
+}
+
+export function hasStructuredTideInfo(input: Partial<TideInfoFields>) {
+  return Boolean(
+    stringValue(input.tideLocation) ||
+      stringValue(input.fishingCycle) ||
+      (Array.isArray(input.majorFishingTimes) && input.majorFishingTimes.length > 0) ||
+      (Array.isArray(input.minorFishingTimes) && input.minorFishingTimes.length > 0) ||
+      (Array.isArray(input.tideEvents) && input.tideEvents.length > 0),
+  );
 }
 
 function buildTideInformation({
@@ -274,11 +290,11 @@ export function normalizeTideInfo(
   input: Partial<TideInfoFields>,
 ): TideInfoFields {
   const tideRawText = stringValue(input.tideRawText) || stringValue(input.tideInformation);
-  const compactParse =
-    tideRawText.includes("\t") && !tideRawText.includes("\n")
-      ? parseCompactTideInfo(tideRawText)
-      : null;
-  const parsed = compactParse ?? parseLabeledTideInfo(tideRawText);
+  const compactParse = parseCompactTideInfo(tideRawText);
+  const parsed =
+    compactParse && hasStructuredTideInfo(compactParse)
+      ? compactParse
+      : parseLabeledTideInfo(tideRawText);
   const majorFishingTimes = uniqueStrings(
     (Array.isArray(input.majorFishingTimes)
       ? input.majorFishingTimes
