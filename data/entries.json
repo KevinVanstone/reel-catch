@@ -1,5 +1,936 @@
 [
   {
+    "id": "e7cb5265-2c78-434f-b00b-c221c2fdb1b7",
+    "date": "2026-08-18",
+    "tideRawText": "4:49 am\r\n4:59 pm\t1:05 pm\r\n9:54 pm\t4:35 am\r\n0.39 m\r\n11:13 am\r\n2.39 m\r\n3:53 pm\r\n1.68 m\r\n9:56 pm\r\n3.08 m",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "4:49 am",
+      "4:59 pm"
+    ],
+    "minorFishingTimes": [
+      "1:05 pm",
+      "9:54 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "4:35 am",
+        "height": "0.39 m",
+        "direction": "",
+        "details": "4:35 am 0.39 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "11:13 am",
+        "height": "2.39 m",
+        "direction": "",
+        "details": "11:13 am 2.39 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "3:53 pm",
+        "height": "1.68 m",
+        "direction": "",
+        "details": "3:53 pm 1.68 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "9:56 pm",
+        "height": "3.08 m",
+        "direction": "",
+        "details": "9:56 pm 3.08 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 4:35 am 0.39 m\n2nd Tide: 11:13 am 2.39 m\n3rd Tide: 3:53 pm 1.68 m\n4th Tide: 9:56 pm 3.08 m\nMajor fishing: 4:49 am\n4:59 pm\nMinor fishing: 1:05 pm\n9:54 pm",
+    "fishingStart": "05:00",
+    "fishingEnd": "09:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 3,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "Pink spinners",
+    "notes": "",
+    "photos": [],
+    "createdAt": "2026-08-18T23:45:49.713Z",
+    "updatedAt": "2026-08-18T23:45:49.713Z"
+  },
+  {
+    "id": "aaf52dd8-d8e1-48a4-8fb4-159146f72518",
+    "date": "2026-08-16",
+    "tideRawText": "Location: Ambleside\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "1/3",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Ambleside\nFishing cycle: 1/3",
+    "fishingStart": "05:00",
+    "fishingEnd": "08:45",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "",
+    "photos": [],
+    "createdAt": "2026-08-18T01:45:55.015Z",
+    "updatedAt": "2026-08-18T01:45:55.015Z"
+  },
+  {
+    "id": "6c00bf53-c662-4960-b7c7-261fce6edb82",
+    "date": "2026-08-14",
+    "tideRawText": "Location: Ambleside\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "1/3",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Ambleside\nFishing cycle: 1/3",
+    "fishingStart": "05:00",
+    "fishingEnd": "08:30",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Another slow one",
+    "photos": [],
+    "createdAt": "2026-08-18T01:44:48.534Z",
+    "updatedAt": "2026-08-18T01:44:48.534Z"
+  },
+  {
+    "id": "fca02e74-c58a-4a63-a7f1-02c157d1aa0c",
+    "date": "2026-08-13",
+    "tideRawText": "Location: Ambleside\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "1/3",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Ambleside\nFishing cycle: 1/3",
+    "fishingStart": "05:30",
+    "fishingEnd": "09:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Slow day",
+    "photos": [],
+    "createdAt": "2026-08-18T01:43:55.887Z",
+    "updatedAt": "2026-08-18T01:43:55.887Z"
+  },
+  {
+    "id": "d604f8b7-14dd-4578-a5c9-d0fdb6870f4b",
+    "date": "2026-08-12",
+    "tideRawText": "12:10 am\r\n12:19 pm\t5:21 am\r\n8:17 pm\t4:44 am\r\n3.1 m\r\n11:56 am\r\n-0.75 m\r\n7:14 pm\r\n3.47 m",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "12:10 am",
+      "12:19 pm"
+    ],
+    "minorFishingTimes": [
+      "5:21 am",
+      "8:17 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "4:44 am",
+        "height": "3.1 m",
+        "direction": "",
+        "details": "4:44 am 3.1 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "11:56 am",
+        "height": "-0.75 m",
+        "direction": "",
+        "details": "11:56 am -0.75 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "7:14 pm",
+        "height": "3.47 m",
+        "direction": "",
+        "details": "7:14 pm 3.47 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 4:44 am 3.1 m\n2nd Tide: 11:56 am -0.75 m\n3rd Tide: 7:14 pm 3.47 m\nMajor fishing: 12:10 am\n12:19 pm\nMinor fishing: 5:21 am\n8:17 pm",
+    "fishingStart": "04:45",
+    "fishingEnd": "08:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Really quiet today",
+    "photos": [],
+    "createdAt": "2026-08-12T23:13:57.669Z",
+    "updatedAt": "2026-08-12T23:13:57.669Z"
+  },
+  {
+    "id": "251fa0de-e04c-4f62-8089-220ff359b329",
+    "date": "2026-08-11",
+    "tideRawText": "Location: Ambleside\nFishing cycle: 2/3",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "2/3",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Ambleside\nFishing cycle: 2/3",
+    "fishingStart": "05:00",
+    "fishingEnd": "08:30",
+    "biteWindowStart": "07:15",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 2,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "Hoochies",
+    "notes": "",
+    "photos": [],
+    "createdAt": "2026-08-12T23:12:52.869Z",
+    "updatedAt": "2026-08-12T23:12:52.869Z"
+  },
+  {
+    "id": "6228f80d-fa06-4b52-a3e4-b6232857dc68",
+    "date": "2026-08-10",
+    "tideRawText": "10:22 am\r\n11:05 pm\t2:21 am\r\n7:23 pm\t2:23 am\r\n3.03 m\r\n10:14 am\r\n-0.69 m\r\n6:05 pm\r\n3.36 m\r\n11:05 pm\r\n2.34 m",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "2/3",
+    "majorFishingTimes": [
+      "10:22 am",
+      "11:05 pm"
+    ],
+    "minorFishingTimes": [
+      "2:21 am",
+      "7:23 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "2:23 am",
+        "height": "3.03 m",
+        "direction": "",
+        "details": "2:23 am 3.03 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "10:14 am",
+        "height": "-0.69 m",
+        "direction": "",
+        "details": "10:14 am -0.69 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "6:05 pm",
+        "height": "3.36 m",
+        "direction": "",
+        "details": "6:05 pm 3.36 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "11:05 pm",
+        "height": "2.34 m",
+        "direction": "",
+        "details": "11:05 pm 2.34 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:23 am 3.03 m\n2nd Tide: 10:14 am -0.69 m\n3rd Tide: 6:05 pm 3.36 m\n4th Tide: 11:05 pm 2.34 m\nFishing cycle: 2/3\nMajor fishing: 10:22 am\n11:05 pm\nMinor fishing: 2:21 am\n7:23 pm",
+    "fishingStart": "05:00",
+    "fishingEnd": "08:30",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 1,
+    "hits": 1,
+    "fishOn": 1,
+    "fishLanded": 1,
+    "bestLure": "Coho red hoochie featherweight",
+    "notes": "Good hookset to bump a streak on",
+    "photos": [
+      {
+        "id": "cf0fb6aa-704a-44dd-815d-2d2937555363",
+        "fileName": "cf0fb6aa-704a-44dd-815d-2d2937555363-img_6054.jpeg",
+        "originalName": "IMG_6054.jpeg",
+        "url": "/uploads/fishing/6228f80d-fa06-4b52-a3e4-b6232857dc68/cf0fb6aa-704a-44dd-815d-2d2937555363-img_6054.jpeg",
+        "size": 5223379,
+        "type": "image/jpeg"
+      }
+    ],
+    "createdAt": "2026-08-10T22:49:58.384Z",
+    "updatedAt": "2026-08-10T22:54:30.815Z"
+  },
+  {
+    "id": "1716559c-ce8f-4aa1-b10b-fa693df348a7",
+    "date": "2026-08-08",
+    "tideRawText": "8:32 am\r\n9:04 pm\t12:09 am\r\n5:55 pm\t8:12 am\r\n-0.31 m\r\n4:25 pm\r\n3.07 m\r\n8:53 pm\r\n2.61 m",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "8:32 am",
+      "9:04 pm"
+    ],
+    "minorFishingTimes": [
+      "12:09 am",
+      "5:55 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "8:12 am",
+        "height": "-0.31 m",
+        "direction": "",
+        "details": "8:12 am -0.31 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "4:25 pm",
+        "height": "3.07 m",
+        "direction": "",
+        "details": "4:25 pm 3.07 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "8:53 pm",
+        "height": "2.61 m",
+        "direction": "",
+        "details": "8:53 pm 2.61 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 8:12 am -0.31 m\n2nd Tide: 4:25 pm 3.07 m\n3rd Tide: 8:53 pm 2.61 m\nMajor fishing: 8:32 am\n9:04 pm\nMinor fishing: 12:09 am\n5:55 pm",
+    "fishingStart": "05:00",
+    "fishingEnd": "10:20",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 2,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Another slow day. Some fish around, but few and far between. Shit tide, too.",
+    "photos": [],
+    "createdAt": "2026-08-09T02:18:16.988Z",
+    "updatedAt": "2026-08-09T02:18:16.988Z"
+  },
+  {
+    "id": "bfe79160-5f51-4338-a7b4-d6e5d9076c0e",
+    "date": "2026-08-07",
+    "tideRawText": "8:05 am\r\n7:57 pm\t12:26 am\r\n4:45 pm\t7:09 am\r\n-0.08 m\r\n3:12 pm\r\n2.82 m\r\n7:09 pm\r\n2.51 m\r\n11:59 pm\r\n3.06 m",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "8:05 am",
+      "7:57 pm"
+    ],
+    "minorFishingTimes": [
+      "12:26 am",
+      "4:45 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "7:09 am",
+        "height": "-0.08 m",
+        "direction": "",
+        "details": "7:09 am -0.08 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "3:12 pm",
+        "height": "2.82 m",
+        "direction": "",
+        "details": "3:12 pm 2.82 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "7:09 pm",
+        "height": "2.51 m",
+        "direction": "",
+        "details": "7:09 pm 2.51 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "11:59 pm",
+        "height": "3.06 m",
+        "direction": "",
+        "details": "11:59 pm 3.06 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 7:09 am -0.08 m\n2nd Tide: 3:12 pm 2.82 m\n3rd Tide: 7:09 pm 2.51 m\n4th Tide: 11:59 pm 3.06 m\nMajor fishing: 8:05 am\n7:57 pm\nMinor fishing: 12:26 am\n4:45 pm",
+    "fishingStart": "05:00",
+    "fishingEnd": "10:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 5,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Chasing fish all over the beach, couldn't find a willing school.",
+    "photos": [],
+    "createdAt": "2026-08-07T18:44:59.889Z",
+    "updatedAt": "2026-08-07T18:44:59.889Z"
+  },
+  {
+    "id": "b6167cef-6198-469a-bd4b-62defcabae47",
+    "date": "2026-08-06",
+    "tideRawText": "6:20 am\r\n6:52 pm\t3:23 pm\r\n11:22 pm\t6:10 am\r\n0.18 m\r\n1:36 pm\r\n2.56 m\r\n5:36 pm\r\n2.19 m\r\n11:13 pm\r\n3.13 m",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "6:20 am",
+      "6:52 pm"
+    ],
+    "minorFishingTimes": [
+      "3:23 pm",
+      "11:22 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "6:10 am",
+        "height": "0.18 m",
+        "direction": "",
+        "details": "6:10 am 0.18 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "1:36 pm",
+        "height": "2.56 m",
+        "direction": "",
+        "details": "1:36 pm 2.56 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "5:36 pm",
+        "height": "2.19 m",
+        "direction": "",
+        "details": "5:36 pm 2.19 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "11:13 pm",
+        "height": "3.13 m",
+        "direction": "",
+        "details": "11:13 pm 3.13 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 6:10 am 0.18 m\n2nd Tide: 1:36 pm 2.56 m\n3rd Tide: 5:36 pm 2.19 m\n4th Tide: 11:13 pm 3.13 m\nMajor fishing: 6:20 am\n6:52 pm\nMinor fishing: 3:23 pm\n11:22 pm",
+    "fishingStart": "05:00",
+    "fishingEnd": "09:15",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 3,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "",
+    "photos": [],
+    "createdAt": "2026-08-06T17:39:06.132Z",
+    "updatedAt": "2026-08-06T17:39:06.132Z"
+  },
+  {
+    "id": "8b89974e-4a3f-4b84-80a7-dc55b44c5413",
+    "date": "2026-08-05",
+    "tideRawText": "Location: Ambleside\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "1/3",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Ambleside\nFishing cycle: 1/3",
+    "fishingStart": "05:00",
+    "fishingEnd": "09:30",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "",
+    "photos": [],
+    "createdAt": "2026-08-06T17:38:15.125Z",
+    "updatedAt": "2026-08-06T17:38:15.125Z"
+  },
+  {
+    "id": "0c0c5251-2746-4b13-a9da-90a130d25724",
+    "date": "2026-08-03",
+    "tideRawText": "3:57 am\r\n4:07 pm\t11:12 am\r\n10:03 pm\t3:44 am\r\n1.16 m\r\n9:10 am\r\n2.48 m\r\n3:10 pm\r\n0.76 m\r\n9:46 pm\r\n3.29 m",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "3:57 am",
+      "4:07 pm"
+    ],
+    "minorFishingTimes": [
+      "11:12 am",
+      "10:03 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "3:44 am",
+        "height": "1.16 m",
+        "direction": "",
+        "details": "3:44 am 1.16 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "9:10 am",
+        "height": "2.48 m",
+        "direction": "",
+        "details": "9:10 am 2.48 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "3:10 pm",
+        "height": "0.76 m",
+        "direction": "",
+        "details": "3:10 pm 0.76 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "9:46 pm",
+        "height": "3.29 m",
+        "direction": "",
+        "details": "9:46 pm 3.29 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 3:44 am 1.16 m\n2nd Tide: 9:10 am 2.48 m\n3rd Tide: 3:10 pm 0.76 m\n4th Tide: 9:46 pm 3.29 m\nMajor fishing: 3:57 am\n4:07 pm\nMinor fishing: 11:12 am\n10:03 pm",
+    "fishingStart": "05:30",
+    "fishingEnd": "08:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Very quiet. A couple schools inside near the train bridge, not much else.",
+    "photos": [],
+    "createdAt": "2026-08-04T23:44:25.148Z",
+    "updatedAt": "2026-08-04T23:44:25.148Z"
+  },
+  {
+    "id": "b7abee00-cc72-4b06-ab84-a814c9b49261",
+    "date": "2026-08-01",
+    "tideRawText": "",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "",
+    "fishingStart": "05:30",
+    "fishingEnd": "08:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Quiet - barely anything out there",
+    "photos": [],
+    "createdAt": "2026-08-04T23:43:15.467Z",
+    "updatedAt": "2026-08-04T23:43:15.467Z"
+  },
+  {
+    "id": "91e8c34e-4752-4d2d-9f13-3e45f34a2a2d",
+    "date": "2026-07-31",
+    "tideRawText": "12:58 am\r\n1:06 pm\t6:10 am\r\n9:02 pm\t1:05 am\r\n2.2 m\r\n5:40 am\r\n2.93 m\r\n12:57 pm\r\n-0.32 m\r\n8:21 pm\r\n3.23 m",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "12:58 am",
+      "1:06 pm"
+    ],
+    "minorFishingTimes": [
+      "6:10 am",
+      "9:02 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "1:05 am",
+        "height": "2.2 m",
+        "direction": "",
+        "details": "1:05 am 2.2 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "5:40 am",
+        "height": "2.93 m",
+        "direction": "",
+        "details": "5:40 am 2.93 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "12:57 pm",
+        "height": "-0.32 m",
+        "direction": "",
+        "details": "12:57 pm -0.32 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "8:21 pm",
+        "height": "3.23 m",
+        "direction": "",
+        "details": "8:21 pm 3.23 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 1:05 am 2.2 m\n2nd Tide: 5:40 am 2.93 m\n3rd Tide: 12:57 pm -0.32 m\n4th Tide: 8:21 pm 3.23 m\nMajor fishing: 12:58 am\n1:06 pm\nMinor fishing: 6:10 am\n9:02 pm",
+    "fishingStart": "05:00",
+    "fishingEnd": "08:30",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Nothing to be seen out there today. Maybe a small school or two, that was it.",
+    "photos": [],
+    "createdAt": "2026-07-31T22:37:14.228Z",
+    "updatedAt": "2026-07-31T22:37:14.228Z"
+  },
+  {
+    "id": "41b23b24-153d-42ef-9e00-794057d36868",
+    "date": "2026-07-29",
+    "tideRawText": "12:11 am\r\n12:20 pm\t4:56 am\r\n8:44 pm\t12:32 am\r\n2.34 m\r\n4:55 am\r\n2.93 m\r\n12:24 pm\r\n-0.35 m\r\n7:59 pm\r\n3.21 m",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "12:11 am",
+      "12:20 pm"
+    ],
+    "minorFishingTimes": [
+      "4:56 am",
+      "8:44 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "12:32 am",
+        "height": "2.34 m",
+        "direction": "",
+        "details": "12:32 am 2.34 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "4:55 am",
+        "height": "2.93 m",
+        "direction": "",
+        "details": "4:55 am 2.93 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "12:24 pm",
+        "height": "-0.35 m",
+        "direction": "",
+        "details": "12:24 pm -0.35 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "7:59 pm",
+        "height": "3.21 m",
+        "direction": "",
+        "details": "7:59 pm 3.21 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 12:32 am 2.34 m\n2nd Tide: 4:55 am 2.93 m\n3rd Tide: 12:24 pm -0.35 m\n4th Tide: 7:59 pm 3.21 m\nMajor fishing: 12:11 am\n12:20 pm\nMinor fishing: 4:56 am\n8:44 pm",
+    "fishingStart": "05:00",
+    "fishingEnd": "10:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 3,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "Coho red hoochie featherweight",
+    "notes": "Coho red colors were working. You got two good grabs on the spinner, and one with the spoon. Tough luck with the hook sets.",
+    "photos": [],
+    "createdAt": "2026-07-29T18:09:20.574Z",
+    "updatedAt": "2026-07-29T18:09:20.574Z"
+  },
+  {
+    "id": "1ac14e26-bb70-4357-a20c-70aee12f9233",
+    "date": "2026-07-28",
+    "tideRawText": "11:34 am\t3:45 am\r\n8:24 pm\t4:08 am\r\n2.9 m\r\n11:48 am\r\n-0.31 m\r\n7:35 pm\r\n3.19 m",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "11:34 am"
+    ],
+    "minorFishingTimes": [
+      "3:45 am",
+      "8:24 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "4:08 am",
+        "height": "2.9 m",
+        "direction": "",
+        "details": "4:08 am 2.9 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "11:48 am",
+        "height": "-0.31 m",
+        "direction": "",
+        "details": "11:48 am -0.31 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "7:35 pm",
+        "height": "3.19 m",
+        "direction": "",
+        "details": "7:35 pm 3.19 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 4:08 am 2.9 m\n2nd Tide: 11:48 am -0.31 m\n3rd Tide: 7:35 pm 3.19 m\nMajor fishing: 11:34 am\nMinor fishing: 3:45 am\n8:24 pm",
+    "fishingStart": "05:00",
+    "fishingEnd": "08:30",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 1,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "",
+    "photos": [],
+    "createdAt": "2026-07-28T19:02:12.204Z",
+    "updatedAt": "2026-07-28T19:02:12.204Z"
+  },
+  {
+    "id": "cdd08e05-6a40-4c52-970c-08b10cee2dbf",
+    "date": "2026-07-27",
+    "tideRawText": "10:47 am\r\n11:20 pm\t2:38 am\r\n7:56 pm\t3:18 am\r\n2.84 m\r\n11:10 am\r\n-0.24 m\r\n7:08 pm\r\n3.17 m\r\n11:59 pm\r\n2.44 m",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "10:47 am",
+      "11:20 pm"
+    ],
+    "minorFishingTimes": [
+      "2:38 am",
+      "7:56 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "3:18 am",
+        "height": "2.84 m",
+        "direction": "",
+        "details": "3:18 am 2.84 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "11:10 am",
+        "height": "-0.24 m",
+        "direction": "",
+        "details": "11:10 am -0.24 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "7:08 pm",
+        "height": "3.17 m",
+        "direction": "",
+        "details": "7:08 pm 3.17 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "11:59 pm",
+        "height": "2.44 m",
+        "direction": "",
+        "details": "11:59 pm 2.44 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 3:18 am 2.84 m\n2nd Tide: 11:10 am -0.24 m\n3rd Tide: 7:08 pm 3.17 m\n4th Tide: 11:59 pm 2.44 m\nMajor fishing: 10:47 am\n11:20 pm\nMinor fishing: 2:38 am\n7:56 pm",
+    "fishingStart": "05:00",
+    "fishingEnd": "07:30",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "",
+    "photos": [],
+    "createdAt": "2026-07-28T05:04:01.690Z",
+    "updatedAt": "2026-07-28T05:04:49.267Z"
+  },
+  {
+    "id": "e83da96b-d43a-49e5-9f8e-e735b4a0defe",
+    "date": "2026-07-25",
+    "tideRawText": "",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "",
+    "fishingStart": "05:30",
+    "fishingEnd": "08:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "",
+    "photos": [],
+    "createdAt": "2026-07-28T05:05:41.521Z",
+    "updatedAt": "2026-07-28T05:05:41.521Z"
+  },
+  {
+    "id": "311e8ffc-3828-4d28-9186-760e5496ae41",
+    "date": "2026-07-24",
+    "tideRawText": "8:26 am\r\n8:45 pm\t12:16 am\r\n5:37 pm\t12:41 am\r\n2.87 m\r\n8:58 am\r\n0.05 m\r\n5:23 pm\r\n2.91 m\r\n9:43 pm\r\n2.57 m",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "8:26 am",
+      "8:45 pm"
+    ],
+    "minorFishingTimes": [
+      "12:16 am",
+      "5:37 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "12:41 am",
+        "height": "2.87 m",
+        "direction": "",
+        "details": "12:41 am 2.87 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "8:58 am",
+        "height": "0.05 m",
+        "direction": "",
+        "details": "8:58 am 0.05 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "5:23 pm",
+        "height": "2.91 m",
+        "direction": "",
+        "details": "5:23 pm 2.91 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "9:43 pm",
+        "height": "2.57 m",
+        "direction": "",
+        "details": "9:43 pm 2.57 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 12:41 am 2.87 m\n2nd Tide: 8:58 am 0.05 m\n3rd Tide: 5:23 pm 2.91 m\n4th Tide: 9:43 pm 2.57 m\nMajor fishing: 8:26 am\n8:45 pm\nMinor fishing: 12:16 am\n5:37 pm",
+    "fishingStart": "04:45",
+    "fishingEnd": "08:30",
+    "biteWindowStart": "06:00",
+    "biteWindowEnd": "06:30",
+    "fishSeenCaught": 2,
+    "hits": 2,
+    "fishOn": 1,
+    "fishLanded": 1,
+    "bestLure": "Pink hoochie featherweight",
+    "notes": "Pink featherweight remains effective. Nino caught on a similar lure. \r\n\r\nGood work landing your fish. The other grab was up against the shore, and you saw the lure in the fish' mouth. You went to set, and the hook just came out again. Worthwhile to wait a moment in these situations and let the fish grab a bit further. Hard to have that restraint, but worthwhile in tight. Seems to be opposite logic here. Angle also matters (side set versus tip up?).",
+    "photos": [
+      {
+        "id": "b9b124f2-d9d3-456b-8a02-bd2a762f7da4",
+        "fileName": "b9b124f2-d9d3-456b-8a02-bd2a762f7da4-img_6006.jpeg",
+        "originalName": "IMG_6006.jpeg",
+        "url": "/uploads/fishing/311e8ffc-3828-4d28-9186-760e5496ae41/b9b124f2-d9d3-456b-8a02-bd2a762f7da4-img_6006.jpeg",
+        "size": 5604107,
+        "type": "image/jpeg"
+      }
+    ],
+    "createdAt": "2026-07-24T17:58:57.309Z",
+    "updatedAt": "2026-07-24T17:58:57.309Z"
+  },
+  {
+    "id": "951fb16a-519a-46b4-b264-c8f05dc80721",
+    "date": "2026-07-23",
+    "tideRawText": "7:40 am\r\n7:53 pm\t11:49 pm\r\n4:31 pm\t12:06 am\r\n3 m\r\n8:09 am\r\n0.16 m\r\n4:22 pm\r\n2.68 m\r\n8:13 pm\r\n2.49 m",
+    "tideLocation": "",
+    "fishingCycle": "",
+    "majorFishingTimes": [
+      "7:40 am",
+      "7:53 pm"
+    ],
+    "minorFishingTimes": [
+      "11:49 pm",
+      "4:31 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "12:06 am",
+        "height": "3 m",
+        "direction": "",
+        "details": "12:06 am 3 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "8:09 am",
+        "height": "0.16 m",
+        "direction": "",
+        "details": "8:09 am 0.16 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "4:22 pm",
+        "height": "2.68 m",
+        "direction": "",
+        "details": "4:22 pm 2.68 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "8:13 pm",
+        "height": "2.49 m",
+        "direction": "",
+        "details": "8:13 pm 2.49 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 12:06 am 3 m\n2nd Tide: 8:09 am 0.16 m\n3rd Tide: 4:22 pm 2.68 m\n4th Tide: 8:13 pm 2.49 m\nMajor fishing: 7:40 am\n7:53 pm\nMinor fishing: 11:49 pm\n4:31 pm",
+    "fishingStart": "05:00",
+    "fishingEnd": "08:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Very quiet day. A few schools here and there, but mostly small schools or single fish. Maybe even steelhead.",
+    "photos": [],
+    "createdAt": "2026-07-23T22:50:12.678Z",
+    "updatedAt": "2026-07-23T22:50:12.678Z"
+  },
+  {
     "id": "f2c64932-c104-4552-82b4-90406389cb56",
     "date": "2026-07-22",
     "tideRawText": "6:37 am\r\n6:51 pm\t3:20 pm\r\n11:22 pm\t7:20 am\r\n0.3 m\r\n2:53 pm\r\n2.4 m\r\n6:23 pm\r\n2.22 m",
