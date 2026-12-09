@@ -1,5 +1,821 @@
 [
   {
+    "id": "b8097a9f-1ce2-4a96-893d-4260ecf2a15e",
+    "date": "2026-11-08",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Keith Road",
+    "fishingStart": "07:00",
+    "fishingEnd": "10:00",
+    "biteWindowStart": "07:30",
+    "biteWindowEnd": "10:00",
+    "fishSeenCaught": 15,
+    "hits": 3,
+    "fishOn": 3,
+    "fishLanded": 2,
+    "bestLure": "Roe",
+    "notes": "Showed up at 6:15 or so and talked with Din and VietDan. Dan confirmed roe will be the best bite, so you set yourself up to use that from a neighbour. The guy that crowded you yesterday offered. It pays to be nice! You got a great hook set on a coho red gibbs spoon, then switched to roe and landed one and lost another. You kind of rushed the reel in on the one you lost. No need to put that much force on the line early in the fight. But you fixed that mistake and played it perfectly cool on your second on roe.",
+    "photos": [
+      {
+        "id": "b5e966c5-7fa4-491c-8523-62d9c743b1a9",
+        "fileName": "b5e966c5-7fa4-491c-8523-62d9c743b1a9-img_6356.jpeg",
+        "originalName": "IMG_6356.jpeg",
+        "url": "/uploads/fishing/b8097a9f-1ce2-4a96-893d-4260ecf2a15e/b5e966c5-7fa4-491c-8523-62d9c743b1a9-img_6356.jpeg",
+        "size": 5066481,
+        "type": "image/jpeg"
+      }
+    ],
+    "createdAt": "2026-11-08T19:07:44.135Z",
+    "updatedAt": "2026-11-08T19:07:44.135Z"
+  },
+  {
+    "id": "5705324e-820d-4d9f-b371-b742da5196bf",
+    "date": "2026-11-07",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Keith Road",
+    "fishingStart": "07:00",
+    "fishingEnd": "11:00",
+    "biteWindowStart": "07:30",
+    "biteWindowEnd": "09:30",
+    "fishSeenCaught": 12,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "Beads, roe, spoons",
+    "notes": "Strange day. You showed up at 6:45 (sunrise at 8, fishing starts at 7) which was too late for a Saturday, so you had to take the tailout at the end. For whatever reason, the father/son duo fishing beside you did much better with the same gear. Kid got two on spoons and spinners in the same pool you were working. They kind of snaked your spot when some people left to your left, and then they proceeded to catch 2-3 more. Sometimes it's just not your day. Oh well, you did a good job of rolling with the punches and being friendly despite being frustrated with their casting.",
+    "photos": [],
+    "createdAt": "2026-11-08T03:31:07.579Z",
+    "updatedAt": "2026-11-08T03:31:07.579Z"
+  },
+  {
+    "id": "8d0c65f3-96c8-445f-85ae-c5845bc4f5f7",
+    "date": "2026-11-06",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Keith Road",
+    "fishingStart": "15:00",
+    "fishingEnd": "18:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 3,
+    "hits": 1,
+    "fishOn": 1,
+    "fishLanded": 1,
+    "bestLure": "",
+    "notes": "You noticed the level jumped to 1.1m so you rushed to Keith Road. High tide was at 4pm just after you showed up, and you didn't see the schools you expected to push up. You landed a small jack chinook, and a couple coho were landed in the tailout by the float fisherman. That same tailout spot to the right of the rocks is producing.",
+    "photos": [],
+    "createdAt": "2026-11-07T03:42:35.475Z",
+    "updatedAt": "2026-11-07T03:42:59.105Z"
+  },
+  {
+    "id": "b345a13d-acb9-4589-9acf-381250b7f9e7",
+    "date": "2026-10-19",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Keith Road",
+    "fishingStart": "05:45",
+    "fishingEnd": "11:00",
+    "biteWindowStart": "07:30",
+    "biteWindowEnd": "09:30",
+    "fishSeenCaught": 15,
+    "hits": 4,
+    "fishOn": 3,
+    "fishLanded": 2,
+    "bestLure": "Spoons at first light, Jig, Fly",
+    "notes": "You fished spoons at first light and got two good grabs. One was a quick on and off (very small) and another you lost quickly. Later you switched to a jig and landed one. After that you switched to a fly and landed a nice silver 7-8lb coho.",
+    "photos": [
+      {
+        "id": "64862c49-13bc-4e60-87fb-eca2c1065cc2",
+        "fileName": "64862c49-13bc-4e60-87fb-eca2c1065cc2-img_6321.jpeg",
+        "originalName": "IMG_6321.jpeg",
+        "url": "/uploads/fishing/b345a13d-acb9-4589-9acf-381250b7f9e7/64862c49-13bc-4e60-87fb-eca2c1065cc2-img_6321.jpeg",
+        "size": 5347142,
+        "type": "image/jpeg"
+      }
+    ],
+    "createdAt": "2026-10-19T19:25:53.105Z",
+    "updatedAt": "2026-10-19T19:25:53.105Z"
+  },
+  {
+    "id": "91324df8-439b-41aa-8768-0d3262dd3f2e",
+    "date": "2026-10-16",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Keith Road",
+    "fishingStart": "05:45",
+    "fishingEnd": "13:15",
+    "biteWindowStart": "07:00",
+    "biteWindowEnd": "10:00",
+    "fishSeenCaught": 15,
+    "hits": 3,
+    "fishOn": 2,
+    "fishLanded": 2,
+    "bestLure": "Twiching jigs: bright colors",
+    "notes": "You showed up at 5:45 and you could hear the boombox from the FN snaggers on the far side. It was very difficult and frustrating to watch. You threw a couple rocks over at them, which you DEFINITELY SHOULD NOT HAVE DONE. Alex called you out for it the second time. You still managed to persevere for two fish, but it was a trying day. Corey showed up later, and that was the perfect time to leave. He yelled over at you again, but hopefully it was because you had fish and not because he recognizes you.",
+    "photos": [],
+    "createdAt": "2026-10-16T23:00:49.009Z",
+    "updatedAt": "2026-10-16T23:06:37.060Z"
+  },
+  {
+    "id": "bf4ca45c-c5d1-452b-9276-bc4de6be7d54",
+    "date": "2026-10-15",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Keith Road",
+    "fishingStart": "05:45",
+    "fishingEnd": "14:00",
+    "biteWindowStart": "07:15",
+    "biteWindowEnd": "11:00",
+    "fishSeenCaught": 20,
+    "hits": 6,
+    "fishOn": 6,
+    "fishLanded": 4,
+    "bestLure": "Root Beer Fly",
+    "notes": "You, Chaplan, and Din all hooked fish at first light on spoons. You followed Eric Peake's advice: \"When you can no longer see any stars in the sky, switch to the fly\" and you immediately started hooking up on the bombarda + fly. You noticed the tailout was producing and switched spots and found even more success, landing your first ever coho limit. Pretty awesome work. Catching three on a bombarda + fly the first time using it is solid work. You managed to avoid snagging anything other than fish.",
+    "photos": [
+      {
+        "id": "e099dbb6-ca73-4b4f-9666-1337b63acc28",
+        "fileName": "e099dbb6-ca73-4b4f-9666-1337b63acc28-img_6300.jpeg",
+        "originalName": "IMG_6300.jpeg",
+        "url": "/uploads/fishing/bf4ca45c-c5d1-452b-9276-bc4de6be7d54/e099dbb6-ca73-4b4f-9666-1337b63acc28-img_6300.jpeg",
+        "size": 4745542,
+        "type": "image/jpeg"
+      }
+    ],
+    "createdAt": "2026-10-16T23:19:31.773Z",
+    "updatedAt": "2026-10-16T23:23:12.697Z"
+  },
+  {
+    "id": "d23fbb9e-0704-468b-86b7-6b90eb861343",
+    "date": "2026-10-14",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Keith Road",
+    "fishingStart": "05:15",
+    "fishingEnd": "14:00",
+    "biteWindowStart": "07:00",
+    "biteWindowEnd": "11:00",
+    "fishSeenCaught": 20,
+    "hits": 6,
+    "fishOn": 4,
+    "fishLanded": 3,
+    "bestLure": "Spoons at first light",
+    "notes": "Lots of fish everywhere. You fished it early alongside Din (regular vietnamese angler, very good) and got a lot of hits on spoons but seemed to struggle with setting the hook. Could have limited out if more efficient. Great day overall.",
+    "photos": [],
+    "createdAt": "2026-10-19T19:29:41.565Z",
+    "updatedAt": "2026-10-19T19:29:41.565Z"
+  },
+  {
+    "id": "8be93b72-0667-4828-920e-903ec8442e5d",
+    "date": "2026-10-13",
+    "tideRawText": "2:03 am\r\n2:21 pm\t10:54 am\r\n6:48 pm\t1:38 am\r\n-0.3 m\r\n8:49 am\r\n3.18 m\r\n2:03 pm\r\n2 m\r\n6:57 pm\r\n2.92 m",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "1/3",
+    "majorFishingTimes": [
+      "2:03 am",
+      "2:21 pm"
+    ],
+    "minorFishingTimes": [
+      "10:54 am",
+      "6:48 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "1:38 am",
+        "height": "-0.3 m",
+        "direction": "",
+        "details": "1:38 am -0.3 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "8:49 am",
+        "height": "3.18 m",
+        "direction": "",
+        "details": "8:49 am 3.18 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "2:03 pm",
+        "height": "2 m",
+        "direction": "",
+        "details": "2:03 pm 2 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "6:57 pm",
+        "height": "2.92 m",
+        "direction": "",
+        "details": "6:57 pm 2.92 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:38 am -0.3 m\n2nd Tide: 8:49 am 3.18 m\n3rd Tide: 2:03 pm 2 m\n4th Tide: 6:57 pm 2.92 m\nFishing cycle: 1/3\nMajor fishing: 2:03 am\n2:21 pm\nMinor fishing: 10:54 am\n6:48 pm",
+    "fishingStart": "14:30",
+    "fishingEnd": "17:30",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 1,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Lots of schools around. Chum, coho, and probably some chinook too. Fish didn't seem to be on the bite, definitely in staging mode. Water to be released tomorrow, river should be on.",
+    "photos": [],
+    "createdAt": "2026-10-14T04:18:16.753Z",
+    "updatedAt": "2026-10-14T04:18:16.753Z"
+  },
+  {
+    "id": "cbc60ae8-3e42-4ea5-8b97-314696924cf8",
+    "date": "2026-10-10",
+    "tideRawText": "12:02 pm\t7:19 am\r\n5:45 pm\t6:20 am\r\n2.93 m\r\n11:57 am\r\n1.12 m\r\n5:48 pm\r\n3.2 m",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "3/3",
+    "majorFishingTimes": [
+      "12:02 pm"
+    ],
+    "minorFishingTimes": [
+      "7:19 am",
+      "5:45 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "6:20 am",
+        "height": "2.93 m",
+        "direction": "",
+        "details": "6:20 am 2.93 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "11:57 am",
+        "height": "1.12 m",
+        "direction": "",
+        "details": "11:57 am 1.12 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "5:48 pm",
+        "height": "3.2 m",
+        "direction": "",
+        "details": "5:48 pm 3.2 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 6:20 am 2.93 m\n2nd Tide: 11:57 am 1.12 m\n3rd Tide: 5:48 pm 3.2 m\nFishing cycle: 3/3\nMajor fishing: 12:02 pm\nMinor fishing: 7:19 am\n5:45 pm",
+    "fishingStart": "08:00",
+    "fishingEnd": "12:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 1,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "Spoons",
+    "notes": "You missed the busy part of the morning when the fish departed the estuary and were showing heavily in front of the jetty. Randy hooked 3 before you got there, tough luck. You were feeling under the weather before, so no stress taking an early morning off.",
+    "photos": [],
+    "createdAt": "2026-10-10T19:38:51.306Z",
+    "updatedAt": "2026-10-10T19:38:51.306Z"
+  },
+  {
+    "id": "1e9a266a-be30-46f8-8c56-11e619809d71",
+    "date": "2026-10-08",
+    "tideRawText": "10:24 am\r\n11:02 pm\t4:38 am\r\n5:10 pm\t4:22 am\r\n2.62 m\r\n10:27 am\r\n0.5 m\r\n4:57 pm\r\n3.28 m\r\n11:23 pm\r\n0.6 m",
+    "tideLocation": "",
+    "fishingCycle": "2/3",
+    "majorFishingTimes": [
+      "10:24 am",
+      "11:02 pm"
+    ],
+    "minorFishingTimes": [
+      "4:38 am",
+      "5:10 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "4:22 am",
+        "height": "2.62 m",
+        "direction": "",
+        "details": "4:22 am 2.62 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "10:27 am",
+        "height": "0.5 m",
+        "direction": "",
+        "details": "10:27 am 0.5 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "4:57 pm",
+        "height": "3.28 m",
+        "direction": "",
+        "details": "4:57 pm 3.28 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "11:23 pm",
+        "height": "0.6 m",
+        "direction": "",
+        "details": "11:23 pm 0.6 m"
+      }
+    ],
+    "tideInformation": "1st Tide: 4:22 am 2.62 m\n2nd Tide: 10:27 am 0.5 m\n3rd Tide: 4:57 pm 3.28 m\n4th Tide: 11:23 pm 0.6 m\nFishing cycle: 2/3\nMajor fishing: 10:24 am\n11:02 pm\nMinor fishing: 4:38 am\n5:10 pm",
+    "fishingStart": "06:00",
+    "fishingEnd": "09:30",
+    "biteWindowStart": "08:00",
+    "biteWindowEnd": "08:30",
+    "fishSeenCaught": 3,
+    "hits": 2,
+    "fishOn": 2,
+    "fishLanded": 2,
+    "bestLure": "\"Gay\" Peacock Prime spoon",
+    "notes": "You fished the jetty to the left of Randy. When you managed to really whip out a good cast, you got bites. Each coho was nice. Unfortunately the wild one was larger, but had to be released. You also accidentally snagged a chinook, which ran like crazy then came back into the jetty rock as a seal was on it. You tried to winch the fish up as it ran along the rocks with the seal right behind it, but the leader snapped. It was probably the right time to force the issue, or else you could have lost more line with the seal. The seal got the fish seconds later.",
+    "photos": [],
+    "createdAt": "2026-10-09T03:59:12.577Z",
+    "updatedAt": "2026-10-09T03:59:12.577Z"
+  },
+  {
+    "id": "9c2fefcf-1941-40cb-ae27-311d3b3285be",
+    "date": "2026-10-06",
+    "tideRawText": "Location: Ambleside\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "1/3",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Ambleside\nFishing cycle: 1/3",
+    "fishingStart": "06:00",
+    "fishingEnd": "09:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 1,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "Mostly quiet, one caught along the jetty. A fish or two showed at Wally's then now much.",
+    "photos": [],
+    "createdAt": "2026-10-09T03:55:55.635Z",
+    "updatedAt": "2026-10-09T03:55:55.635Z"
+  },
+  {
+    "id": "bbe91d4a-4687-45d5-b69b-0acb882e338d",
+    "date": "2026-10-02",
+    "tideRawText": "Location: Keith Road Pool",
+    "tideLocation": "Keith Road Pool",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Keith Road Pool",
+    "fishingStart": "06:00",
+    "fishingEnd": "13:00",
+    "biteWindowStart": "06:30",
+    "biteWindowEnd": "11:00",
+    "fishSeenCaught": 20,
+    "hits": 5,
+    "fishOn": 3,
+    "fishLanded": 1,
+    "bestLure": "Koho spoons at first light",
+    "notes": "Koho spoons and other smaller spoons were doing well with coho, but you were having some trouble keeping them on the line. Did well to get one after a few hits in the dark that were hard to read. Switched spots with Danny and hooked two coho in 30 minutes.",
+    "photos": [],
+    "createdAt": "2026-10-09T04:03:57.191Z",
+    "updatedAt": "2026-10-09T04:03:57.191Z"
+  },
+  {
+    "id": "a2f44f75-a3c5-4646-932e-030b15a735ff",
+    "date": "2026-10-01",
+    "tideRawText": "Location: Keith Road Pool",
+    "tideLocation": "Keith Road Pool",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Keith Road Pool",
+    "fishingStart": "11:00",
+    "fishingEnd": "19:00",
+    "biteWindowStart": "12:00",
+    "biteWindowEnd": "18:00",
+    "fishSeenCaught": 10,
+    "hits": 2,
+    "fishOn": 2,
+    "fishLanded": 2,
+    "bestLure": "Beads",
+    "notes": "You floated beads and managed to get a couple of chinook. Too bad you couldn't find coho, but it seemed like that pool was just dominated by the springs.",
+    "photos": [],
+    "createdAt": "2026-10-09T04:01:29.273Z",
+    "updatedAt": "2026-10-09T04:01:29.273Z"
+  },
+  {
+    "id": "3c343f24-8c26-4127-8183-9bd37b8289dc",
+    "date": "2026-09-30",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
+    "fishingCycle": "",
+    "majorFishingTimes": [],
+    "minorFishingTimes": [],
+    "tideEvents": [],
+    "tideInformation": "Location: Keith Road",
+    "fishingStart": "06:00",
+    "fishingEnd": "14:00",
+    "biteWindowStart": "07:00",
+    "biteWindowEnd": "09:30",
+    "fishSeenCaught": 20,
+    "hits": 4,
+    "fishOn": 3,
+    "fishLanded": 1,
+    "bestLure": "Koho 35 spoons",
+    "notes": "",
+    "photos": [],
+    "createdAt": "2026-09-30T22:38:56.539Z",
+    "updatedAt": "2026-09-30T22:38:56.539Z"
+  },
+  {
+    "id": "bd916d29-78b5-4c71-8760-c3710787cd0c",
+    "date": "2026-09-29",
+    "tideRawText": "2:15 am\r\n2:33 pm\t10:46 am\r\n7:20 pm\t1:45 am\r\n-0.16 m\r\n8:31 am\r\n3.15 m\r\n1:57 pm\r\n1.61 m\r\n7:23 pm\r\n3.15 m",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "1/3",
+    "majorFishingTimes": [
+      "2:15 am",
+      "2:33 pm"
+    ],
+    "minorFishingTimes": [
+      "10:46 am",
+      "7:20 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "1:45 am",
+        "height": "-0.16 m",
+        "direction": "",
+        "details": "1:45 am -0.16 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "8:31 am",
+        "height": "3.15 m",
+        "direction": "",
+        "details": "8:31 am 3.15 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "1:57 pm",
+        "height": "1.61 m",
+        "direction": "",
+        "details": "1:57 pm 1.61 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "7:23 pm",
+        "height": "3.15 m",
+        "direction": "",
+        "details": "7:23 pm 3.15 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:45 am -0.16 m\n2nd Tide: 8:31 am 3.15 m\n3rd Tide: 1:57 pm 1.61 m\n4th Tide: 7:23 pm 3.15 m\nFishing cycle: 1/3\nMajor fishing: 2:15 am\n2:33 pm\nMinor fishing: 10:46 am\n7:20 pm",
+    "fishingStart": "06:00",
+    "fishingEnd": "10:00",
+    "biteWindowStart": "06:30",
+    "biteWindowEnd": "07:30",
+    "fishSeenCaught": 5,
+    "hits": 3,
+    "fishOn": 2,
+    "fishLanded": 2,
+    "bestLure": "Chartreuse spoon",
+    "notes": "Chinook biting before first light. You landed on keeper and one jack.",
+    "photos": [],
+    "createdAt": "2026-09-30T02:51:43.177Z",
+    "updatedAt": "2026-09-30T02:51:43.177Z"
+  },
+  {
+    "id": "35c85028-2d96-435e-ba3b-c9d9c3b9ca85",
+    "date": "2026-09-28",
+    "tideRawText": "1:24 am\r\n1:37 pm\t9:21 am\r\n6:54 pm\t1:07 am\r\n0.15 m\r\n7:37 am\r\n3.09 m\r\n1:16 pm\r\n1.26 m\r\n6:57 pm\r\n3.16 m",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "2/3",
+    "majorFishingTimes": [
+      "1:24 am",
+      "1:37 pm"
+    ],
+    "minorFishingTimes": [
+      "9:21 am",
+      "6:54 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "1:07 am",
+        "height": "0.15 m",
+        "direction": "",
+        "details": "1:07 am 0.15 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "7:37 am",
+        "height": "3.09 m",
+        "direction": "",
+        "details": "7:37 am 3.09 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "1:16 pm",
+        "height": "1.26 m",
+        "direction": "",
+        "details": "1:16 pm 1.26 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "6:57 pm",
+        "height": "3.16 m",
+        "direction": "",
+        "details": "6:57 pm 3.16 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:07 am 0.15 m\n2nd Tide: 7:37 am 3.09 m\n3rd Tide: 1:16 pm 1.26 m\n4th Tide: 6:57 pm 3.16 m\nFishing cycle: 2/3\nMajor fishing: 1:24 am\n1:37 pm\nMinor fishing: 9:21 am\n6:54 pm",
+    "fishingStart": "06:00",
+    "fishingEnd": "10:30",
+    "biteWindowStart": "08:00",
+    "biteWindowEnd": "09:30",
+    "fishSeenCaught": 4,
+    "hits": 2,
+    "fishOn": 2,
+    "fishLanded": 2,
+    "bestLure": "Prime peacock spoon",
+    "notes": "Your Tatula started to get stiff on the retrieve, so you switched to using your spinning setup. You switched to the Peacock spoon to match what Chaplan hooked up on (poor guy got seal'd) and shortly after landed a nice wild coho. An hour later, you went for a deep cast in the area the chinook were showing and you snagged a beefy chinook that took about 70% of your spool before you brought him back. When the fish was near the rocks, it was getting chased by the seal so you rushed the last of the fight and brought the chinook in to the beach jetty. The leader snapped off last minute, but the fish was so tired and close to the rocks that Nim was still able to land it. Epic fight, very close. What a fish!",
+    "photos": [
+      {
+        "id": "6c0ba3a9-b150-480c-8322-93206d4c0eba",
+        "fileName": "6c0ba3a9-b150-480c-8322-93206d4c0eba-img_6237.jpeg",
+        "originalName": "IMG_6237.jpeg",
+        "url": "/uploads/fishing/35c85028-2d96-435e-ba3b-c9d9c3b9ca85/6c0ba3a9-b150-480c-8322-93206d4c0eba-img_6237.jpeg",
+        "size": 6316271,
+        "type": "image/jpeg"
+      },
+      {
+        "id": "5edc50ee-ca75-47aa-a6d7-2a852d77edf5",
+        "fileName": "5edc50ee-ca75-47aa-a6d7-2a852d77edf5-img_6236.jpeg",
+        "originalName": "IMG_6236.jpeg",
+        "url": "/uploads/fishing/35c85028-2d96-435e-ba3b-c9d9c3b9ca85/5edc50ee-ca75-47aa-a6d7-2a852d77edf5-img_6236.jpeg",
+        "size": 5031563,
+        "type": "image/jpeg"
+      }
+    ],
+    "createdAt": "2026-09-28T22:04:04.007Z",
+    "updatedAt": "2026-09-28T22:04:04.007Z"
+  },
+  {
+    "id": "1d633ada-5522-49d6-b096-e3b0c55bb98a",
+    "date": "2026-09-27",
+    "tideRawText": "12:35 am\r\n12:45 pm\t7:58 am\r\n6:33 pm\t12:33 am\r\n0.52 m\r\n6:45 am\r\n3 m\r\n12:37 pm\r\n0.92 m\r\n6:34 pm\r\n3.13 m",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "3/3",
+    "majorFishingTimes": [
+      "12:35 am",
+      "12:45 pm"
+    ],
+    "minorFishingTimes": [
+      "7:58 am",
+      "6:33 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "12:33 am",
+        "height": "0.52 m",
+        "direction": "",
+        "details": "12:33 am 0.52 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "6:45 am",
+        "height": "3 m",
+        "direction": "",
+        "details": "6:45 am 3 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "12:37 pm",
+        "height": "0.92 m",
+        "direction": "",
+        "details": "12:37 pm 0.92 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "6:34 pm",
+        "height": "3.13 m",
+        "direction": "",
+        "details": "6:34 pm 3.13 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:33 am 0.52 m\n2nd Tide: 6:45 am 3 m\n3rd Tide: 12:37 pm 0.92 m\n4th Tide: 6:34 pm 3.13 m\nFishing cycle: 3/3\nMajor fishing: 12:35 am\n12:45 pm\nMinor fishing: 7:58 am\n6:33 pm",
+    "fishingStart": "06:00",
+    "fishingEnd": "10:00",
+    "biteWindowStart": "08:30",
+    "biteWindowEnd": "09:30",
+    "fishSeenCaught": 3,
+    "hits": 1,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "Anything orange",
+    "notes": "Lots of fish around again. Tons showing in the jetty bay on the incoming tide, then that stopped on the switch. Once the tide was moving out, the fish from the estuary started to come around like clockwork. Randy hooked two, Ronnie got sealed on a nice chinook, and you struck out. Maybe one grab, but not much out there. Tough luck, but not a ton you could do. You switched from spoons to spinners and back to no avail.",
+    "photos": [],
+    "createdAt": "2026-09-27T17:56:01.063Z",
+    "updatedAt": "2026-09-27T17:56:01.063Z"
+  },
+  {
+    "id": "1b9c8ab7-39b8-4954-a4e7-d9423dc48a7a",
+    "date": "2026-09-26",
+    "tideRawText": "11:53 am\t6:34 am\r\n6:13 pm\t5:54 am\r\n2.89 m\r\n12:01 pm\r\n0.63 m\r\n6:13 pm\r\n3.07 m\r\n—",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "3/3",
+    "majorFishingTimes": [
+      "11:53 am"
+    ],
+    "minorFishingTimes": [
+      "6:34 am",
+      "6:13 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "5:54 am",
+        "height": "2.89 m",
+        "direction": "",
+        "details": "5:54 am 2.89 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "12:01 pm",
+        "height": "0.63 m",
+        "direction": "",
+        "details": "12:01 pm 0.63 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "6:13 pm",
+        "height": "3.07 m",
+        "direction": "",
+        "details": "6:13 pm 3.07 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 5:54 am 2.89 m\n2nd Tide: 12:01 pm 0.63 m\n3rd Tide: 6:13 pm 3.07 m\nFishing cycle: 3/3\nMajor fishing: 11:53 am\nMinor fishing: 6:34 am\n6:13 pm",
+    "fishingStart": "06:00",
+    "fishingEnd": "10:00",
+    "biteWindowStart": "08:00",
+    "biteWindowEnd": "09:00",
+    "fishSeenCaught": 4,
+    "hits": 2,
+    "fishOn": 2,
+    "fishLanded": 0,
+    "bestLure": "Pink spinner with silver blade",
+    "notes": "Lots of fish around again today. Very few coho schools, but lots of both coho and chinook around. Akbar got a coho, Randy a nice chinook. You had one fairly quick on and off that you set and then lost on the initial reel in. Not a ton you could do there, unless you think you need to play it slower. Second fish was another good hook set. You brought it in about 2/3 of the way and when it did a series of head shakes it popped loose. Hard luck today. The second one *may* have been rushed, but even if you delay it the fish probably does the head shakes later and gets loose. Oh well! You felt your technique was solid here, but good notes for the future.",
+    "photos": [],
+    "createdAt": "2026-09-26T20:04:26.930Z",
+    "updatedAt": "2026-09-26T20:04:26.930Z"
+  },
+  {
+    "id": "bf467222-c9dd-4407-912f-b1fd3efe021c",
+    "date": "2026-09-25",
+    "tideRawText": "11:08 am\r\n11:46 pm\t5:19 am\r\n5:58 pm\t5:04 am\r\n2.75 m\r\n11:25 am\r\n0.43 m\r\n5:53 pm\r\n3.03 m",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "2/3",
+    "majorFishingTimes": [
+      "11:08 am",
+      "11:46 pm"
+    ],
+    "minorFishingTimes": [
+      "5:19 am",
+      "5:58 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "5:04 am",
+        "height": "2.75 m",
+        "direction": "",
+        "details": "5:04 am 2.75 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "11:25 am",
+        "height": "0.43 m",
+        "direction": "",
+        "details": "11:25 am 0.43 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "5:53 pm",
+        "height": "3.03 m",
+        "direction": "",
+        "details": "5:53 pm 3.03 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 5:04 am 2.75 m\n2nd Tide: 11:25 am 0.43 m\n3rd Tide: 5:53 pm 3.03 m\nFishing cycle: 2/3\nMajor fishing: 11:08 am\n11:46 pm\nMinor fishing: 5:19 am\n5:58 pm",
+    "fishingStart": "06:20",
+    "fishingEnd": "10:00",
+    "biteWindowStart": "07:30",
+    "biteWindowEnd": "08:30",
+    "fishSeenCaught": 0,
+    "hits": 0,
+    "fishOn": 0,
+    "fishLanded": 0,
+    "bestLure": "",
+    "notes": "",
+    "photos": [],
+    "createdAt": "2026-09-25T18:42:45.596Z",
+    "updatedAt": "2026-09-25T18:42:45.596Z"
+  },
+  {
+    "id": "59036931-49ff-4d0b-9dae-ffc7ba7064ca",
+    "date": "2026-09-24",
+    "tideRawText": "10:28 am\r\n11:05 pm\t4:08 am\r\n5:48 pm\t12:08 am\r\n2.16 m\r\n3:41 am\r\n2.47 m\r\n10:13 am\r\n0.76 m\r\n5:39 pm\r\n4.15 m",
+    "tideLocation": "Ambleside",
+    "fishingCycle": "2/3",
+    "majorFishingTimes": [
+      "10:28 am",
+      "11:05 pm"
+    ],
+    "minorFishingTimes": [
+      "4:08 am",
+      "5:48 pm"
+    ],
+    "tideEvents": [
+      {
+        "label": "1st Tide",
+        "time": "12:08 am",
+        "height": "2.16 m",
+        "direction": "",
+        "details": "12:08 am 2.16 m"
+      },
+      {
+        "label": "2nd Tide",
+        "time": "3:41 am",
+        "height": "2.47 m",
+        "direction": "",
+        "details": "3:41 am 2.47 m"
+      },
+      {
+        "label": "3rd Tide",
+        "time": "10:13 am",
+        "height": "0.76 m",
+        "direction": "",
+        "details": "10:13 am 0.76 m"
+      },
+      {
+        "label": "4th Tide",
+        "time": "5:39 pm",
+        "height": "4.15 m",
+        "direction": "",
+        "details": "5:39 pm 4.15 m"
+      }
+    ],
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:08 am 2.16 m\n2nd Tide: 3:41 am 2.47 m\n3rd Tide: 10:13 am 0.76 m\n4th Tide: 5:39 pm 4.15 m\nFishing cycle: 2/3\nMajor fishing: 10:28 am\n11:05 pm\nMinor fishing: 4:08 am\n5:48 pm",
+    "fishingStart": "05:45",
+    "fishingEnd": "09:00",
+    "biteWindowStart": "",
+    "biteWindowEnd": "",
+    "fishSeenCaught": 1,
+    "hits": 1,
+    "fishOn": 1,
+    "fishLanded": 1,
+    "bestLure": "Coho red featherweight hoochie",
+    "notes": "Tons of schools of fish around in the estuary, at Wally's, and at the jetty. Saw probably 30 fish under the water in one look out from the jetty at one point. \r\n\r\nBeware of Corey the snagger: he saw you recording video of the beach and him casting and freaked out. He shouted at you and said \"I'll slap you if you're fucking filming me\" - just stay away. Can't afford to get on his bad side publicly.",
+    "photos": [],
+    "createdAt": "2026-09-24T19:36:18.664Z",
+    "updatedAt": "2026-09-24T19:36:18.664Z"
+  },
+  {
     "id": "9f7f9e8e-c03e-4d03-a151-05ef019596f8",
     "date": "2026-09-23",
     "tideRawText": "9:41 am\r\n10:17 pm\t2:53 am\r\n5:29 pm\t3:13 am\r\n2.45 m\r\n10:06 am\r\n0.29 m\r\n5:13 pm\r\n2.97 m\r\n11:02 pm\r\n1.57 m",
