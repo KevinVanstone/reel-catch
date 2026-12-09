@@ -390,13 +390,13 @@
   {
     "id": "bbe91d4a-4687-45d5-b69b-0acb882e338d",
     "date": "2026-10-02",
-    "tideRawText": "Location: Keith Road Pool",
-    "tideLocation": "Keith Road Pool",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: Keith Road Pool",
+    "tideInformation": "Location: Keith Road",
     "fishingStart": "06:00",
     "fishingEnd": "13:00",
     "biteWindowStart": "06:30",
@@ -414,13 +414,13 @@
   {
     "id": "a2f44f75-a3c5-4646-932e-030b15a735ff",
     "date": "2026-10-01",
-    "tideRawText": "Location: Keith Road Pool",
-    "tideLocation": "Keith Road Pool",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: Keith Road Pool",
+    "tideInformation": "Location: Keith Road",
     "fishingStart": "11:00",
     "fishingEnd": "19:00",
     "biteWindowStart": "12:00",
@@ -4441,13 +4441,13 @@
   {
     "id": "import-2025-10-25-capilano-river-56",
     "date": "2025-10-25",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: 2.4M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: 2.4M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "07:00",
     "fishingEnd": "10:00",
     "biteWindowStart": "",
@@ -4465,13 +4465,13 @@
   {
     "id": "import-2025-10-19-capilano-river-55",
     "date": "2025-10-19",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: 1.5",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: 1.5",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "06:00",
     "fishingEnd": "10:00",
     "biteWindowStart": "",
@@ -4489,13 +4489,13 @@
   {
     "id": "import-2025-10-18-capilano-river-54",
     "date": "2025-10-18",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: .9M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: .9M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "06:00",
     "fishingEnd": "11:00",
     "biteWindowStart": "",
@@ -4513,13 +4513,13 @@
   {
     "id": "import-2025-10-14-capilano-river-53",
     "date": "2025-10-14",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Badger Pool\nLevel: .8M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Badger Pool\nLevel: .8M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "15:00",
     "fishingEnd": "19:00",
     "biteWindowStart": "",
@@ -4537,13 +4537,13 @@
   {
     "id": "import-2025-10-13-capilano-river-52",
     "date": "2025-10-13",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: .8M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: .8M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "06:00",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -4561,13 +4561,13 @@
   {
     "id": "import-2025-10-11-capilano-river-51",
     "date": "2025-10-11",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: 1.0M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: 1.0M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "06:00",
     "fishingEnd": "11:00",
     "biteWindowStart": "",
@@ -4585,13 +4585,13 @@
   {
     "id": "import-2025-10-10-capilano-river-50",
     "date": "2025-10-10",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: 1.3M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: 1.3M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "06:00",
     "fishingEnd": "09:00",
     "biteWindowStart": "07:00",
@@ -4609,13 +4609,13 @@
   {
     "id": "import-2025-10-08-capilano-river-49",
     "date": "2025-10-08",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: 1.7M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: 1.7M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "14:00",
     "fishingEnd": "19:00",
     "biteWindowStart": "",
@@ -4633,13 +4633,13 @@
   {
     "id": "import-2025-10-06-capilano-river-48",
     "date": "2025-10-06",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: 1.6M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: 1.6M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "06:00",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -4657,13 +4657,13 @@
   {
     "id": "import-2025-10-05-capilano-river-47",
     "date": "2025-10-05",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: 1.8M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: 1.8M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "06:00",
     "fishingEnd": "10:00",
     "biteWindowStart": "",
@@ -4681,13 +4681,13 @@
   {
     "id": "import-2025-10-03-capilano-river-46",
     "date": "2025-10-03",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: 1.5M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: 1.5M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "15:00",
     "fishingEnd": "19:15",
     "biteWindowStart": "",
@@ -4705,13 +4705,13 @@
   {
     "id": "import-2025-10-02-capilano-river-45",
     "date": "2025-10-02",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Ranger Pool\nLevel: 2.2M",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Ranger Pool\nLevel: 2.2M",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "15:00",
     "fishingEnd": "19:15",
     "biteWindowStart": "",
@@ -4729,8 +4729,8 @@
   {
     "id": "import-2025-10-01-ambleside-40",
     "date": "2025-10-01",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 6:53 am▼ 1.43 m\n2nd Tide: 3:26 pm▲ 4.38 m\n3rd Tide: 10:18 pm▼ 3.39 m\n4th Tide: 11:47 pm▲ 3.43 m\nFishing cycle: 1/3",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 6:53 am▼ 1.43 m\n2nd Tide: 3:26 pm▲ 4.38 m\n3rd Tide: 10:18 pm▼ 3.39 m\n4th Tide: 11:47 pm▲ 3.43 m\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -4764,7 +4764,7 @@
         "details": "11:47 pm▲ 3.43 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 6:53 am ▼ 1.43 m\n2nd Tide: 3:26 pm ▲ 4.38 m\n3rd Tide: 10:18 pm ▼ 3.39 m\n4th Tide: 11:47 pm ▲ 3.43 m\nFishing cycle: 1/3",
+    "tideInformation": "Location: Ambleside\n1st Tide: 6:53 am ▼ 1.43 m\n2nd Tide: 3:26 pm ▲ 4.38 m\n3rd Tide: 10:18 pm ▼ 3.39 m\n4th Tide: 11:47 pm ▲ 3.43 m\nFishing cycle: 1/3",
     "fishingStart": "",
     "fishingEnd": "",
     "biteWindowStart": "",
@@ -4782,13 +4782,13 @@
   {
     "id": "import-2025-09-30-ambleside-39",
     "date": "2025-09-30",
-    "tideRawText": "Location: AMBLESIDE",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: AMBLESIDE",
+    "tideInformation": "Location: Ambleside",
     "fishingStart": "05:45",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -4806,13 +4806,13 @@
   {
     "id": "import-2025-09-25-ambleside-38",
     "date": "2025-09-25",
-    "tideRawText": "Location: AMBLESIDE\nFishing cycle: 1/3",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: AMBLESIDE\nFishing cycle: 1/3",
+    "tideInformation": "Location: Ambleside\nFishing cycle: 1/3",
     "fishingStart": "14:45",
     "fishingEnd": "17:30",
     "biteWindowStart": "",
@@ -4830,8 +4830,8 @@
   {
     "id": "import-2025-09-24-ambleside-37",
     "date": "2025-09-24",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 1:54 am▼ 1.45 m\n2nd Tide: 8:28 am▲ 4.18 m\n3rd Tide: 1:58 pm▼ 2.63 m\n4th Tide: 7:35 pm▲ 4.27 m\nFishing cycle: 2/3\nMajor fishing: 2:03 PM\nMinor fishing: 9:51 am\n7:15 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:54 am▼ 1.45 m\n2nd Tide: 8:28 am▲ 4.18 m\n3rd Tide: 1:58 pm▼ 2.63 m\n4th Tide: 7:35 pm▲ 4.27 m\nFishing cycle: 2/3\nMajor fishing: 2:03 PM\nMinor fishing: 9:51 am\n7:15 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "2:03 PM"
@@ -4869,7 +4869,7 @@
         "details": "7:35 pm▲ 4.27 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 1:54 am ▼ 1.45 m\n2nd Tide: 8:28 am ▲ 4.18 m\n3rd Tide: 1:58 pm ▼ 2.63 m\n4th Tide: 7:35 pm ▲ 4.27 m\nFishing cycle: 2/3\nMajor fishing: 2:03 PM\nMinor fishing: 9:51 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:54 am ▼ 1.45 m\n2nd Tide: 8:28 am ▲ 4.18 m\n3rd Tide: 1:58 pm ▼ 2.63 m\n4th Tide: 7:35 pm ▲ 4.27 m\nFishing cycle: 2/3\nMajor fishing: 2:03 PM\nMinor fishing: 9:51 am",
     "fishingStart": "05:45",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -4887,8 +4887,8 @@
   {
     "id": "import-2025-09-23-ambleside-36",
     "date": "2025-09-23",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 1:34 am▼ 1.19 m\n2nd Tide: 7:39 am▲ 3.36 m\n3rd Tide: 1:28 pm▼ 1.81 m\n4th Tide: 7:05 pm▲ 3.6 m\nFishing cycle: 2/3\nMajor fishing: 1:13 am\n1:20 pm\nMinor fishing: 8:40 am\n7:00 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:34 am▼ 1.19 m\n2nd Tide: 7:39 am▲ 3.36 m\n3rd Tide: 1:28 pm▼ 1.81 m\n4th Tide: 7:05 pm▲ 3.6 m\nFishing cycle: 2/3\nMajor fishing: 1:13 am\n1:20 pm\nMinor fishing: 8:40 am\n7:00 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "1:13 am"
@@ -4926,7 +4926,7 @@
         "details": "7:05 pm▲ 3.6 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 1:34 am ▼ 1.19 m\n2nd Tide: 7:39 am ▲ 3.36 m\n3rd Tide: 1:28 pm ▼ 1.81 m\n4th Tide: 7:05 pm ▲ 3.6 m\nFishing cycle: 2/3\nMajor fishing: 1:13 am\nMinor fishing: 8:40 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:34 am ▼ 1.19 m\n2nd Tide: 7:39 am ▲ 3.36 m\n3rd Tide: 1:28 pm ▼ 1.81 m\n4th Tide: 7:05 pm ▲ 3.6 m\nFishing cycle: 2/3\nMajor fishing: 1:13 am\nMinor fishing: 8:40 am",
     "fishingStart": "05:45",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -4944,8 +4944,8 @@
   {
     "id": "import-2025-09-06-ambleside-35",
     "date": "2025-09-06",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 12:18 am▼ 2.64 m\n2nd Tide: 5:32 am▲ 4.14 m\n3rd Tide: 12:06 pm▼ 1.14 m\n4th Tide: 6:51 pm▲ 4.66 m\nFishing cycle: 3/3\nMajor fishing: 6:38 am\n6:46 pm\nMinor fishing: 5:56 am\n7:16 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:18 am▼ 2.64 m\n2nd Tide: 5:32 am▲ 4.14 m\n3rd Tide: 12:06 pm▼ 1.14 m\n4th Tide: 6:51 pm▲ 4.66 m\nFishing cycle: 3/3\nMajor fishing: 6:38 am\n6:46 pm\nMinor fishing: 5:56 am\n7:16 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "6:38 am"
@@ -4983,7 +4983,7 @@
         "details": "6:51 pm▲ 4.66 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 12:18 am ▼ 2.64 m\n2nd Tide: 5:32 am ▲ 4.14 m\n3rd Tide: 12:06 pm ▼ 1.14 m\n4th Tide: 6:51 pm ▲ 4.66 m\nFishing cycle: 3/3\nMajor fishing: 6:38 am\nMinor fishing: 5:56 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:18 am ▼ 2.64 m\n2nd Tide: 5:32 am ▲ 4.14 m\n3rd Tide: 12:06 pm ▼ 1.14 m\n4th Tide: 6:51 pm ▲ 4.66 m\nFishing cycle: 3/3\nMajor fishing: 6:38 am\nMinor fishing: 5:56 am",
     "fishingStart": "05:45",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -5001,8 +5001,8 @@
   {
     "id": "import-2025-09-05-ambleside-34",
     "date": "2025-09-05",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 4:31 am▲ 3.93 m\n2nd Tide: 11:22 am▼ 1.04 m\n3rd Tide: 6:27 pm▲ 4.67 m\nFishing cycle: 3/3\nMajor fishing: 6:30 PM\nMinor fishing: 4:34 am\n7:00 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 4:31 am▲ 3.93 m\n2nd Tide: 11:22 am▼ 1.04 m\n3rd Tide: 6:27 pm▲ 4.67 m\nFishing cycle: 3/3\nMajor fishing: 6:30 PM\nMinor fishing: 4:34 am\n7:00 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "6:30 PM"
@@ -5033,7 +5033,7 @@
         "details": "6:27 pm▲ 4.67 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 4:31 am ▲ 3.93 m\n2nd Tide: 11:22 am ▼ 1.04 m\n3rd Tide: 6:27 pm ▲ 4.67 m\nFishing cycle: 3/3\nMajor fishing: 6:30 PM\nMinor fishing: 4:34 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 4:31 am ▲ 3.93 m\n2nd Tide: 11:22 am ▼ 1.04 m\n3rd Tide: 6:27 pm ▲ 4.67 m\nFishing cycle: 3/3\nMajor fishing: 6:30 PM\nMinor fishing: 4:34 am",
     "fishingStart": "05:45",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -5051,8 +5051,8 @@
   {
     "id": "import-2025-09-02-fraser-river-no3-road-we-43",
     "date": "2025-09-02",
-    "tideRawText": "Location: FRASER RIVER - No3 Road - West of Dock\n1st Tide: 8:24 am▼ 0.92 m\n2nd Tide: 4:31 pm▲ 3.45 m\n3rd Tide: 9:36 pm▼ 2.95 m\nFishing cycle: 1/3\nMajor fishing: 4:23 am\n4:47 pm\nMinor fishing: 11:32 pm\n5:17 pm",
-    "tideLocation": "FRASER RIVER - No3 Road - West of Dock",
+    "tideRawText": "Location: Fraser River\n1st Tide: 8:24 am▼ 0.92 m\n2nd Tide: 4:31 pm▲ 3.45 m\n3rd Tide: 9:36 pm▼ 2.95 m\nFishing cycle: 1/3\nMajor fishing: 4:23 am\n4:47 pm\nMinor fishing: 11:32 pm\n5:17 pm",
+    "tideLocation": "Fraser River",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "4:23 am"
@@ -5083,7 +5083,7 @@
         "details": "9:36 pm▼ 2.95 m"
       }
     ],
-    "tideInformation": "Location: FRASER RIVER - No3 Road - West of Dock\n1st Tide: 8:24 am ▼ 0.92 m\n2nd Tide: 4:31 pm ▲ 3.45 m\n3rd Tide: 9:36 pm ▼ 2.95 m\nFishing cycle: 1/3\nMajor fishing: 4:23 am\nMinor fishing: 11:32 pm",
+    "tideInformation": "Location: Fraser River\n1st Tide: 8:24 am ▼ 0.92 m\n2nd Tide: 4:31 pm ▲ 3.45 m\n3rd Tide: 9:36 pm ▼ 2.95 m\nFishing cycle: 1/3\nMajor fishing: 4:23 am\nMinor fishing: 11:32 pm",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -5101,8 +5101,8 @@
   {
     "id": "import-2025-08-29-fraser-river-no3-road-we-42",
     "date": "2025-08-29",
-    "tideRawText": "Location: FRASER RIVER - No3 Road - West of Dock\n1st Tide: 4:39 am▼ 1.18 m\n2nd Tide: 11:32 am▲ 3.12 m\n3rd Tide: 4:18 pm▼ 2.51 m\n4th Tide: 9:33 pm▲ 3.46 m\nFishing cycle: 1/3\nMajor fishing: 4:43 am\n4:54 pm\nMinor fishing: 1:16 pm\n9:32 pm",
-    "tideLocation": "FRASER RIVER - No3 Road - West of Dock",
+    "tideRawText": "Location: Fraser River\n1st Tide: 4:39 am▼ 1.18 m\n2nd Tide: 11:32 am▲ 3.12 m\n3rd Tide: 4:18 pm▼ 2.51 m\n4th Tide: 9:33 pm▲ 3.46 m\nFishing cycle: 1/3\nMajor fishing: 4:43 am\n4:54 pm\nMinor fishing: 1:16 pm\n9:32 pm",
+    "tideLocation": "Fraser River",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "4:43 am"
@@ -5140,7 +5140,7 @@
         "details": "9:33 pm▲ 3.46 m"
       }
     ],
-    "tideInformation": "Location: FRASER RIVER - No3 Road - West of Dock\n1st Tide: 4:39 am ▼ 1.18 m\n2nd Tide: 11:32 am ▲ 3.12 m\n3rd Tide: 4:18 pm ▼ 2.51 m\n4th Tide: 9:33 pm ▲ 3.46 m\nFishing cycle: 1/3\nMajor fishing: 4:43 am\nMinor fishing: 1:16 pm",
+    "tideInformation": "Location: Fraser River\n1st Tide: 4:39 am ▼ 1.18 m\n2nd Tide: 11:32 am ▲ 3.12 m\n3rd Tide: 4:18 pm ▼ 2.51 m\n4th Tide: 9:33 pm ▲ 3.46 m\nFishing cycle: 1/3\nMajor fishing: 4:43 am\nMinor fishing: 1:16 pm",
     "fishingStart": "05:00",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -5158,8 +5158,8 @@
   {
     "id": "import-2025-08-27-fraser-river-no3-road-we-41",
     "date": "2025-08-27",
-    "tideRawText": "Location: FRASER RIVER - No3 Road - West of Dock\n1st Tide: 3:22 am▼ 1.41 m\n2nd Tide: 9:19 am▲ 3.15 m\n3rd Tide: 3:01 pm▼ 1.84 m\n4th Tide: 8:53 pm▲ 3.64 m\nFishing cycle: 1/3\nMajor fishing: 3:24 PM\nMinor fishing: 10:55 am\n8:53 pm",
-    "tideLocation": "FRASER RIVER - No3 Road - West of Dock",
+    "tideRawText": "Location: Fraser River\n1st Tide: 3:22 am▼ 1.41 m\n2nd Tide: 9:19 am▲ 3.15 m\n3rd Tide: 3:01 pm▼ 1.84 m\n4th Tide: 8:53 pm▲ 3.64 m\nFishing cycle: 1/3\nMajor fishing: 3:24 PM\nMinor fishing: 10:55 am\n8:53 pm",
+    "tideLocation": "Fraser River",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "3:24 PM"
@@ -5197,7 +5197,7 @@
         "details": "8:53 pm▲ 3.64 m"
       }
     ],
-    "tideInformation": "Location: FRASER RIVER - No3 Road - West of Dock\n1st Tide: 3:22 am ▼ 1.41 m\n2nd Tide: 9:19 am ▲ 3.15 m\n3rd Tide: 3:01 pm ▼ 1.84 m\n4th Tide: 8:53 pm ▲ 3.64 m\nFishing cycle: 1/3\nMajor fishing: 3:24 PM\nMinor fishing: 10:55 am",
+    "tideInformation": "Location: Fraser River\n1st Tide: 3:22 am ▼ 1.41 m\n2nd Tide: 9:19 am ▲ 3.15 m\n3rd Tide: 3:01 pm ▼ 1.84 m\n4th Tide: 8:53 pm ▲ 3.64 m\nFishing cycle: 1/3\nMajor fishing: 3:24 PM\nMinor fishing: 10:55 am",
     "fishingStart": "16:00",
     "fishingEnd": "20:00",
     "biteWindowStart": "",
@@ -5215,8 +5215,8 @@
   {
     "id": "import-2025-08-20-ambleside-33",
     "date": "2025-08-20",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 2:23 am▲ 4.07 m\n2nd Tide: 10:09 am▼ 0.52 m\n3rd Tide: 5:57 pm▲ 4.82 m\n4th Tide: 11:31 pm▼ 3.41 m\nFishing cycle: 2/3\nMajor fishing: 10:07 am\n10:48 pm\nMinor fishing: 2:10 am\n7:05 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:23 am▲ 4.07 m\n2nd Tide: 10:09 am▼ 0.52 m\n3rd Tide: 5:57 pm▲ 4.82 m\n4th Tide: 11:31 pm▼ 3.41 m\nFishing cycle: 2/3\nMajor fishing: 10:07 am\n10:48 pm\nMinor fishing: 2:10 am\n7:05 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "10:07 am"
@@ -5254,7 +5254,7 @@
         "details": "11:31 pm▼ 3.41 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 2:23 am ▲ 4.07 m\n2nd Tide: 10:09 am ▼ 0.52 m\n3rd Tide: 5:57 pm ▲ 4.82 m\n4th Tide: 11:31 pm ▼ 3.41 m\nFishing cycle: 2/3\nMajor fishing: 10:07 am\nMinor fishing: 2:10 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:23 am ▲ 4.07 m\n2nd Tide: 10:09 am ▼ 0.52 m\n3rd Tide: 5:57 pm ▲ 4.82 m\n4th Tide: 11:31 pm ▼ 3.41 m\nFishing cycle: 2/3\nMajor fishing: 10:07 am\nMinor fishing: 2:10 am",
     "fishingStart": "04:45",
     "fishingEnd": "07:00",
     "biteWindowStart": "",
@@ -5272,8 +5272,8 @@
   {
     "id": "import-2025-08-17-ambleside-32",
     "date": "2025-08-17",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 7:00 am▼ 0.9 m\n2nd Tide: 2:57 pm▲ 4.19 m\n3rd Tide: 7:22 pm▼ 3.65 m\nFishing cycle: 1/3",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 7:00 am▼ 0.9 m\n2nd Tide: 2:57 pm▲ 4.19 m\n3rd Tide: 7:22 pm▼ 3.65 m\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -5300,7 +5300,7 @@
         "details": "7:22 pm▼ 3.65 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 7:00 am ▼ 0.9 m\n2nd Tide: 2:57 pm ▲ 4.19 m\n3rd Tide: 7:22 pm ▼ 3.65 m\nFishing cycle: 1/3",
+    "tideInformation": "Location: Ambleside\n1st Tide: 7:00 am ▼ 0.9 m\n2nd Tide: 2:57 pm ▲ 4.19 m\n3rd Tide: 7:22 pm ▼ 3.65 m\nFishing cycle: 1/3",
     "fishingStart": "04:45",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -5318,13 +5318,13 @@
   {
     "id": "import-2025-08-16-ambleside-31",
     "date": "2025-08-16",
-    "tideRawText": "Location: AMBLESIDE\nFishing cycle: 1/3",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: AMBLESIDE\nFishing cycle: 1/3",
+    "tideInformation": "Location: Ambleside\nFishing cycle: 1/3",
     "fishingStart": "04:45",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -5342,8 +5342,8 @@
   {
     "id": "import-2025-08-13-ambleside-30",
     "date": "2025-08-13",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 4:06 am▼ 1.62 m\n2nd Tide: 10:20 am▲ 4.04 m\n3rd Tide: 3:56 pm▼ 2.32 m\n4th Tide: 10:03 pm▲ 4.57 m\nFishing cycle: 1/3\nMajor fishing: 9:20 am\n9:30 pm\nMinor fishing: 12:29 pm\n10:00 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 4:06 am▼ 1.62 m\n2nd Tide: 10:20 am▲ 4.04 m\n3rd Tide: 3:56 pm▼ 2.32 m\n4th Tide: 10:03 pm▲ 4.57 m\nFishing cycle: 1/3\nMajor fishing: 9:20 am\n9:30 pm\nMinor fishing: 12:29 pm\n10:00 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "9:20 am"
@@ -5381,7 +5381,7 @@
         "details": "10:03 pm▲ 4.57 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 4:06 am ▼ 1.62 m\n2nd Tide: 10:20 am ▲ 4.04 m\n3rd Tide: 3:56 pm ▼ 2.32 m\n4th Tide: 10:03 pm ▲ 4.57 m\nFishing cycle: 1/3\nMajor fishing: 9:20 am\nMinor fishing: 12:29 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 4:06 am ▼ 1.62 m\n2nd Tide: 10:20 am ▲ 4.04 m\n3rd Tide: 3:56 pm ▼ 2.32 m\n4th Tide: 10:03 pm ▲ 4.57 m\nFishing cycle: 1/3\nMajor fishing: 9:20 am\nMinor fishing: 12:29 pm",
     "fishingStart": "04:45",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -5399,8 +5399,8 @@
   {
     "id": "import-2025-08-11-ambleside-29",
     "date": "2025-08-11",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 2:03 am▼ 2.67 m\n2nd Tide: 7:10 am▲ 4.16 m\n3rd Tide: 1:46 pm▼ 0.98 m\n4th Tide: 8:38 pm▲ 4.81 m\nFishing cycle: 1/3\nMajor fishing: 8:40 PM\nMinor fishing: 8:20 am\n9:10 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:03 am▼ 2.67 m\n2nd Tide: 7:10 am▲ 4.16 m\n3rd Tide: 1:46 pm▼ 0.98 m\n4th Tide: 8:38 pm▲ 4.81 m\nFishing cycle: 1/3\nMajor fishing: 8:40 PM\nMinor fishing: 8:20 am\n9:10 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "8:40 PM"
@@ -5438,7 +5438,7 @@
         "details": "8:38 pm▲ 4.81 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 2:03 am ▼ 2.67 m\n2nd Tide: 7:10 am ▲ 4.16 m\n3rd Tide: 1:46 pm ▼ 0.98 m\n4th Tide: 8:38 pm ▲ 4.81 m\nFishing cycle: 1/3\nMajor fishing: 8:40 PM\nMinor fishing: 8:20 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:03 am ▼ 2.67 m\n2nd Tide: 7:10 am ▲ 4.16 m\n3rd Tide: 1:46 pm ▼ 0.98 m\n4th Tide: 8:38 pm ▲ 4.81 m\nFishing cycle: 1/3\nMajor fishing: 8:40 PM\nMinor fishing: 8:20 am",
     "fishingStart": "04:45",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -5456,8 +5456,8 @@
   {
     "id": "import-2025-08-08-ambleside-28",
     "date": "2025-08-08",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 12:32 am▼ 3.58 m\n2nd Tide: 4:06 am▲ 3.96 m\n3rd Tide: 11:42 am▼ 0.57 m\n4th Tide: 7:23 pm▲ 4.85 m\nFishing cycle: 3/3\nMajor fishing: 7:38 am\n7:50 pm\nMinor fishing: 4:15 am\n8:20 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:32 am▼ 3.58 m\n2nd Tide: 4:06 am▲ 3.96 m\n3rd Tide: 11:42 am▼ 0.57 m\n4th Tide: 7:23 pm▲ 4.85 m\nFishing cycle: 3/3\nMajor fishing: 7:38 am\n7:50 pm\nMinor fishing: 4:15 am\n8:20 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "7:38 am"
@@ -5495,7 +5495,7 @@
         "details": "7:23 pm▲ 4.85 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 12:32 am ▼ 3.58 m\n2nd Tide: 4:06 am ▲ 3.96 m\n3rd Tide: 11:42 am ▼ 0.57 m\n4th Tide: 7:23 pm ▲ 4.85 m\nFishing cycle: 3/3\nMajor fishing: 7:38 am\nMinor fishing: 4:15 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:32 am ▼ 3.58 m\n2nd Tide: 4:06 am ▲ 3.96 m\n3rd Tide: 11:42 am ▼ 0.57 m\n4th Tide: 7:23 pm ▲ 4.85 m\nFishing cycle: 3/3\nMajor fishing: 7:38 am\nMinor fishing: 4:15 am",
     "fishingStart": "04:45",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -5513,8 +5513,8 @@
   {
     "id": "import-2025-08-06-ambleside-27",
     "date": "2025-08-06",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 1:22 am▲ 3.98 m\n2nd Tide: 10:19 am▼ 0.8 m\n3rd Tide: 6:38 pm▲ 4.62 m\nFishing cycle: 1/3\nMajor fishing: 6:32 am\n6:54 pm\nMinor fishing: 1:46 am\n7:24 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:22 am▲ 3.98 m\n2nd Tide: 10:19 am▼ 0.8 m\n3rd Tide: 6:38 pm▲ 4.62 m\nFishing cycle: 1/3\nMajor fishing: 6:32 am\n6:54 pm\nMinor fishing: 1:46 am\n7:24 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "6:32 am"
@@ -5545,7 +5545,7 @@
         "details": "6:38 pm▲ 4.62 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 1:22 am ▲ 3.98 m\n2nd Tide: 10:19 am ▼ 0.8 m\n3rd Tide: 6:38 pm ▲ 4.62 m\nFishing cycle: 1/3\nMajor fishing: 6:32 am\nMinor fishing: 1:46 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:22 am ▲ 3.98 m\n2nd Tide: 10:19 am ▼ 0.8 m\n3rd Tide: 6:38 pm ▲ 4.62 m\nFishing cycle: 1/3\nMajor fishing: 6:32 am\nMinor fishing: 1:46 am",
     "fishingStart": "04:45",
     "fishingEnd": "07:00",
     "biteWindowStart": "",
@@ -5563,8 +5563,8 @@
   {
     "id": "import-2025-08-04-ambleside-26",
     "date": "2025-08-04",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 8:50 am▼ 1.19 m\n2nd Tide: 6:03 pm▲ 4.18 m\n3rd Tide: 9:59 pm▼ 4 m\nFishing cycle: 1/3\nMajor fishing: 3:38 am\n4:13 pm\nMinor fishing: 11:30 pm\n4:43 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 8:50 am▼ 1.19 m\n2nd Tide: 6:03 pm▲ 4.18 m\n3rd Tide: 9:59 pm▼ 4 m\nFishing cycle: 1/3\nMajor fishing: 3:38 am\n4:13 pm\nMinor fishing: 11:30 pm\n4:43 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "3:38 am"
@@ -5595,7 +5595,7 @@
         "details": "9:59 pm▼ 4 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 8:50 am ▼ 1.19 m\n2nd Tide: 6:03 pm ▲ 4.18 m\n3rd Tide: 9:59 pm ▼ 4 m\nFishing cycle: 1/3\nMajor fishing: 3:38 am\nMinor fishing: 11:30 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 8:50 am ▼ 1.19 m\n2nd Tide: 6:03 pm ▲ 4.18 m\n3rd Tide: 9:59 pm ▼ 4 m\nFishing cycle: 1/3\nMajor fishing: 3:38 am\nMinor fishing: 11:30 pm",
     "fishingStart": "04:45",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -5613,8 +5613,8 @@
   {
     "id": "import-2025-08-03-ambleside-25",
     "date": "2025-08-03",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 8:03 am▼ 1.4 m\n2nd Tide: 11:40 pm▲ 4.14 m\nFishing cycle: 1/3",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 8:03 am▼ 1.4 m\n2nd Tide: 11:40 pm▲ 4.14 m\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -5634,7 +5634,7 @@
         "details": "11:40 pm▲ 4.14 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 8:03 am ▼ 1.4 m\n2nd Tide: 11:40 pm ▲ 4.14 m\nFishing cycle: 1/3",
+    "tideInformation": "Location: Ambleside\n1st Tide: 8:03 am ▼ 1.4 m\n2nd Tide: 11:40 pm ▲ 4.14 m\nFishing cycle: 1/3",
     "fishingStart": "04:45",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -5652,8 +5652,8 @@
   {
     "id": "import-2025-08-02-ambleside-24",
     "date": "2025-08-02",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 7:13 am▼ 1.61 m\n2nd Tide: 11:22 pm▲ 4.21 m\nFishing cycle: 1/3",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 7:13 am▼ 1.61 m\n2nd Tide: 11:22 pm▲ 4.21 m\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -5673,7 +5673,7 @@
         "details": "11:22 pm▲ 4.21 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 7:13 am ▼ 1.61 m\n2nd Tide: 11:22 pm ▲ 4.21 m\nFishing cycle: 1/3",
+    "tideInformation": "Location: Ambleside\n1st Tide: 7:13 am ▼ 1.61 m\n2nd Tide: 11:22 pm ▲ 4.21 m\nFishing cycle: 1/3",
     "fishingStart": "04:45",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -5691,8 +5691,8 @@
   {
     "id": "import-2025-07-31-ambleside-23",
     "date": "2025-07-31",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 5:38 am▼ 1.99 m\n2nd Tide: 11:39 am▲ 3.28 m\n3rd Tide: 4:09 pm▼ 2.72 m\n4th Tide: 10:49 pm▲ 4.39 m\nFishing cycle: 1/3\nMajor fishing: 5:22 am\n5:30 pm\nMinor fishing: 1:12 pm\n10:48 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 5:38 am▼ 1.99 m\n2nd Tide: 11:39 am▲ 3.28 m\n3rd Tide: 4:09 pm▼ 2.72 m\n4th Tide: 10:49 pm▲ 4.39 m\nFishing cycle: 1/3\nMajor fishing: 5:22 am\n5:30 pm\nMinor fishing: 1:12 pm\n10:48 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "5:22 am"
@@ -5730,7 +5730,7 @@
         "details": "10:49 pm▲ 4.39 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 5:38 am ▼ 1.99 m\n2nd Tide: 11:39 am ▲ 3.28 m\n3rd Tide: 4:09 pm ▼ 2.72 m\n4th Tide: 10:49 pm ▲ 4.39 m\nFishing cycle: 1/3\nMajor fishing: 5:22 am\nMinor fishing: 1:12 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 5:38 am ▼ 1.99 m\n2nd Tide: 11:39 am ▲ 3.28 m\n3rd Tide: 4:09 pm ▼ 2.72 m\n4th Tide: 10:49 pm ▲ 4.39 m\nFishing cycle: 1/3\nMajor fishing: 5:22 am\nMinor fishing: 1:12 pm",
     "fishingStart": "05:00",
     "fishingEnd": "08:00",
     "biteWindowStart": "05:00",
@@ -5748,8 +5748,8 @@
   {
     "id": "import-2025-07-30-ambleside-22",
     "date": "2025-07-30",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 4:53 am▼ 2.19 m\n2nd Tide: 10:20 am▲ 3.39 m\n3rd Tide: 3:43 pm▼ 2.27 m\n4th Tide: 10:30 pm▲ 4.51 m\nFishing cycle: 1/3\nMajor fishing: 4:47 PM\nMinor fishing: 12:02 pm\n10:33 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 4:53 am▼ 2.19 m\n2nd Tide: 10:20 am▲ 3.39 m\n3rd Tide: 3:43 pm▼ 2.27 m\n4th Tide: 10:30 pm▲ 4.51 m\nFishing cycle: 1/3\nMajor fishing: 4:47 PM\nMinor fishing: 12:02 pm\n10:33 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "4:47 PM"
@@ -5787,7 +5787,7 @@
         "details": "10:30 pm▲ 4.51 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 4:53 am ▼ 2.19 m\n2nd Tide: 10:20 am ▲ 3.39 m\n3rd Tide: 3:43 pm ▼ 2.27 m\n4th Tide: 10:30 pm ▲ 4.51 m\nFishing cycle: 1/3\nMajor fishing: 4:47 PM\nMinor fishing: 12:02 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 4:53 am ▼ 2.19 m\n2nd Tide: 10:20 am ▲ 3.39 m\n3rd Tide: 3:43 pm ▼ 2.27 m\n4th Tide: 10:30 pm ▲ 4.51 m\nFishing cycle: 1/3\nMajor fishing: 4:47 PM\nMinor fishing: 12:02 pm",
     "fishingStart": "17:00",
     "fishingEnd": "20:30",
     "biteWindowStart": "",
@@ -5805,8 +5805,8 @@
   {
     "id": "import-2025-07-22-ambleside-21",
     "date": "2025-07-22",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 2:30 am▲ 4.33 m\n2nd Tide: 10:27 am▼ 0.19 m\n3rd Tide: 6:25 pm▲ 4.89 m\n4th Tide: 11:38 pm▼ 3.74 m\nFishing cycle: 1/3\nMajor fishing: 10:23 am\n10:59 pm\nMinor fishing: 1:58 am\n7:49 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:30 am▲ 4.33 m\n2nd Tide: 10:27 am▼ 0.19 m\n3rd Tide: 6:25 pm▲ 4.89 m\n4th Tide: 11:38 pm▼ 3.74 m\nFishing cycle: 1/3\nMajor fishing: 10:23 am\n10:59 pm\nMinor fishing: 1:58 am\n7:49 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "10:23 am"
@@ -5844,7 +5844,7 @@
         "details": "11:38 pm▼ 3.74 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 2:30 am ▲ 4.33 m\n2nd Tide: 10:27 am ▼ 0.19 m\n3rd Tide: 6:25 pm ▲ 4.89 m\n4th Tide: 11:38 pm ▼ 3.74 m\nFishing cycle: 1/3\nMajor fishing: 10:23 am\nMinor fishing: 1:58 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:30 am ▲ 4.33 m\n2nd Tide: 10:27 am ▼ 0.19 m\n3rd Tide: 6:25 pm ▲ 4.89 m\n4th Tide: 11:38 pm ▼ 3.74 m\nFishing cycle: 1/3\nMajor fishing: 10:23 am\nMinor fishing: 1:58 am",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -5862,8 +5862,8 @@
   {
     "id": "import-2025-07-21-ambleside-20",
     "date": "2025-07-21",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 1:35 am▲ 4.4 m\n2nd Tide: 9:33 am▼ 0.42 m\n3rd Tide: 5:34 pm▲ 4.63 m\n4th Tide: 10:25 pm▼ 3.79 m\nFishing cycle: 1/3\nMajor fishing: 9:26 am\n9:54 pm\nMinor fishing: 1:03 am\n6:50 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:35 am▲ 4.4 m\n2nd Tide: 9:33 am▼ 0.42 m\n3rd Tide: 5:34 pm▲ 4.63 m\n4th Tide: 10:25 pm▼ 3.79 m\nFishing cycle: 1/3\nMajor fishing: 9:26 am\n9:54 pm\nMinor fishing: 1:03 am\n6:50 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "9:26 am"
@@ -5901,7 +5901,7 @@
         "details": "10:25 pm▼ 3.79 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 1:35 am ▲ 4.4 m\n2nd Tide: 9:33 am ▼ 0.42 m\n3rd Tide: 5:34 pm ▲ 4.63 m\n4th Tide: 10:25 pm ▼ 3.79 m\nFishing cycle: 1/3\nMajor fishing: 9:26 am\nMinor fishing: 1:03 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:35 am ▲ 4.4 m\n2nd Tide: 9:33 am ▼ 0.42 m\n3rd Tide: 5:34 pm ▲ 4.63 m\n4th Tide: 10:25 pm ▼ 3.79 m\nFishing cycle: 1/3\nMajor fishing: 9:26 am\nMinor fishing: 1:03 am",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "05:00",
@@ -5919,8 +5919,8 @@
   {
     "id": "import-2025-07-07-ambleside-19",
     "date": "2025-07-07",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 1:40 am▲ 4.2 m\n2nd Tide: 10:15 am▼ 0.87 m\n3rd Tide: 6:48 pm▲ 4.36 m\n4th Tide: 11:07 pm▼ 3.97 m\nFishing cycle: 1/3\nMajor fishing: 4:43 am\n5:19 pm\nMinor fishing: 1:05 am\n5:49 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:40 am▲ 4.2 m\n2nd Tide: 10:15 am▼ 0.87 m\n3rd Tide: 6:48 pm▲ 4.36 m\n4th Tide: 11:07 pm▼ 3.97 m\nFishing cycle: 1/3\nMajor fishing: 4:43 am\n5:19 pm\nMinor fishing: 1:05 am\n5:49 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "4:43 am"
@@ -5958,7 +5958,7 @@
         "details": "11:07 pm▼ 3.97 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 1:40 am ▲ 4.2 m\n2nd Tide: 10:15 am ▼ 0.87 m\n3rd Tide: 6:48 pm ▲ 4.36 m\n4th Tide: 11:07 pm ▼ 3.97 m\nFishing cycle: 1/3\nMajor fishing: 4:43 am\nMinor fishing: 1:05 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:40 am ▲ 4.2 m\n2nd Tide: 10:15 am ▼ 0.87 m\n3rd Tide: 6:48 pm ▲ 4.36 m\n4th Tide: 11:07 pm ▼ 3.97 m\nFishing cycle: 1/3\nMajor fishing: 4:43 am\nMinor fishing: 1:05 am",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -5976,8 +5976,8 @@
   {
     "id": "import-2025-07-06-ambleside-18",
     "date": "2025-07-06",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 1:15 am▲ 4.26 m\n2nd Tide: 9:40 am▼ 1.12 m\n3rd Tide: 6:18 pm▲ 4.06 m\n4th Tide: 9:34 pm▼ 3.89 m\nFishing cycle: 1/3\nMajor fishing: 4:08 PM\nMinor fishing: 12:44 am\n4:38 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:15 am▲ 4.26 m\n2nd Tide: 9:40 am▼ 1.12 m\n3rd Tide: 6:18 pm▲ 4.06 m\n4th Tide: 9:34 pm▼ 3.89 m\nFishing cycle: 1/3\nMajor fishing: 4:08 PM\nMinor fishing: 12:44 am\n4:38 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "4:08 PM"
@@ -6015,7 +6015,7 @@
         "details": "9:34 pm▼ 3.89 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 1:15 am ▲ 4.26 m\n2nd Tide: 9:40 am ▼ 1.12 m\n3rd Tide: 6:18 pm ▲ 4.06 m\n4th Tide: 9:34 pm ▼ 3.89 m\nFishing cycle: 1/3\nMajor fishing: 4:08 PM\nMinor fishing: 12:44 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:15 am ▲ 4.26 m\n2nd Tide: 9:40 am ▼ 1.12 m\n3rd Tide: 6:18 pm ▲ 4.06 m\n4th Tide: 9:34 pm ▼ 3.89 m\nFishing cycle: 1/3\nMajor fishing: 4:08 PM\nMinor fishing: 12:44 am",
     "fishingStart": "17:00",
     "fishingEnd": "20:30",
     "biteWindowStart": "",
@@ -6033,8 +6033,8 @@
   {
     "id": "import-2025-07-05-ambleside-17",
     "date": "2025-07-05",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 12:52 am▲ 4.33 m\n2nd Tide: 9:03 am▼ 1.39 m\n3rd Tide: 5:35 pm▲ 3.73 m\n4th Tide: 7:42 pm▼ 3.66 m\nFishing cycle: 1/3\nMajor fishing: 3:32 am\n4:08 pm\nMinor fishing: 12:44 am\n4:38 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:52 am▲ 4.33 m\n2nd Tide: 9:03 am▼ 1.39 m\n3rd Tide: 5:35 pm▲ 3.73 m\n4th Tide: 7:42 pm▼ 3.66 m\nFishing cycle: 1/3\nMajor fishing: 3:32 am\n4:08 pm\nMinor fishing: 12:44 am\n4:38 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "3:32 am"
@@ -6072,7 +6072,7 @@
         "details": "7:42 pm▼ 3.66 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 12:52 am ▲ 4.33 m\n2nd Tide: 9:03 am ▼ 1.39 m\n3rd Tide: 5:35 pm ▲ 3.73 m\n4th Tide: 7:42 pm ▼ 3.66 m\nFishing cycle: 1/3\nMajor fishing: 3:32 am\nMinor fishing: 12:44 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:52 am ▲ 4.33 m\n2nd Tide: 9:03 am ▼ 1.39 m\n3rd Tide: 5:35 pm ▲ 3.73 m\n4th Tide: 7:42 pm ▼ 3.66 m\nFishing cycle: 1/3\nMajor fishing: 3:32 am\nMinor fishing: 12:44 am",
     "fishingStart": "05:00",
     "fishingEnd": "10:00",
     "biteWindowStart": "",
@@ -6090,8 +6090,8 @@
   {
     "id": "import-2025-07-04-ambleside-16",
     "date": "2025-07-04",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 12:29 am▲ 4.43 m\n2nd Tide: 8:22 am▼ 1.67 m\n3rd Tide: 4:03 pm▲ 3.37 m\n4th Tide: 6:17 pm▼ 3.29 m\nFishing cycle: 1/3\nMajor fishing: 2:22 am\n2:57 pm\nMinor fishing: 12:28 am\n3:27 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:29 am▲ 4.43 m\n2nd Tide: 8:22 am▼ 1.67 m\n3rd Tide: 4:03 pm▲ 3.37 m\n4th Tide: 6:17 pm▼ 3.29 m\nFishing cycle: 1/3\nMajor fishing: 2:22 am\n2:57 pm\nMinor fishing: 12:28 am\n3:27 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "2:22 am"
@@ -6129,7 +6129,7 @@
         "details": "6:17 pm▼ 3.29 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 12:29 am ▲ 4.43 m\n2nd Tide: 8:22 am ▼ 1.67 m\n3rd Tide: 4:03 pm ▲ 3.37 m\n4th Tide: 6:17 pm ▼ 3.29 m\nFishing cycle: 1/3\nMajor fishing: 2:22 am\nMinor fishing: 12:28 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:29 am ▲ 4.43 m\n2nd Tide: 8:22 am ▼ 1.67 m\n3rd Tide: 4:03 pm ▲ 3.37 m\n4th Tide: 6:17 pm ▼ 3.29 m\nFishing cycle: 1/3\nMajor fishing: 2:22 am\nMinor fishing: 12:28 am",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -6147,8 +6147,8 @@
   {
     "id": "import-2025-07-03-ambleside-15",
     "date": "2025-07-03",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 12:05 am▲ 4.54 m\n2nd Tide: 7:37 am▼ 1.97 m\n3rd Tide: 1:55 pm▲ 3.12 m\n4th Tide: 5:32 pm▼ 2.86 m\nFishing cycle: 1/3\nMajor fishing: 1:13 am\n1:47 pm\nMinor fishing: 12:14 am\n2:17 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:05 am▲ 4.54 m\n2nd Tide: 7:37 am▼ 1.97 m\n3rd Tide: 1:55 pm▲ 3.12 m\n4th Tide: 5:32 pm▼ 2.86 m\nFishing cycle: 1/3\nMajor fishing: 1:13 am\n1:47 pm\nMinor fishing: 12:14 am\n2:17 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "1:13 am"
@@ -6186,7 +6186,7 @@
         "details": "5:32 pm▼ 2.86 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 12:05 am ▲ 4.54 m\n2nd Tide: 7:37 am ▼ 1.97 m\n3rd Tide: 1:55 pm ▲ 3.12 m\n4th Tide: 5:32 pm ▼ 2.86 m\nFishing cycle: 1/3\nMajor fishing: 1:13 am\nMinor fishing: 12:14 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:05 am ▲ 4.54 m\n2nd Tide: 7:37 am ▼ 1.97 m\n3rd Tide: 1:55 pm ▲ 3.12 m\n4th Tide: 5:32 pm ▼ 2.86 m\nFishing cycle: 1/3\nMajor fishing: 1:13 am\nMinor fishing: 12:14 am",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -6204,8 +6204,8 @@
   {
     "id": "import-2025-07-02-ambleside-14",
     "date": "2025-07-02",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 6:49 am▼ 2.28 m\n2nd Tide: 11:59 am▲ 3.08 m\n3rd Tide: 4:55 pm▼ 2.38 m\nFishing cycle: 1/3\nMajor fishing: 12:04 am\n12:39 pm\nMinor fishing: 12:02 am\n1:09 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 6:49 am▼ 2.28 m\n2nd Tide: 11:59 am▲ 3.08 m\n3rd Tide: 4:55 pm▼ 2.38 m\nFishing cycle: 1/3\nMajor fishing: 12:04 am\n12:39 pm\nMinor fishing: 12:02 am\n1:09 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "12:04 am"
@@ -6236,7 +6236,7 @@
         "details": "4:55 pm▼ 2.38 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 6:49 am ▼ 2.28 m\n2nd Tide: 11:59 am ▲ 3.08 m\n3rd Tide: 4:55 pm ▼ 2.38 m\nFishing cycle: 1/3\nMajor fishing: 12:04 am\nMinor fishing: 12:02 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 6:49 am ▼ 2.28 m\n2nd Tide: 11:59 am ▲ 3.08 m\n3rd Tide: 4:55 pm ▼ 2.38 m\nFishing cycle: 1/3\nMajor fishing: 12:04 am\nMinor fishing: 12:02 am",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -6254,8 +6254,8 @@
   {
     "id": "import-2025-07-01-ambleside-13",
     "date": "2025-07-01",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 5:57 am▼ 2.58 m\n2nd Tide: 10:26 am▲ 3.22 m\n3rd Tide: 4:20 pm▼ 1.88 m\n4th Tide: 11:39 pm▲ 4.68 m\nFishing cycle: 1/3\nMajor fishing: 1:45 am\n11:30 am\nMinor fishing: 11:49 pm\n12:00 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 5:57 am▼ 2.58 m\n2nd Tide: 10:26 am▲ 3.22 m\n3rd Tide: 4:20 pm▼ 1.88 m\n4th Tide: 11:39 pm▲ 4.68 m\nFishing cycle: 1/3\nMajor fishing: 1:45 am\n11:30 am\nMinor fishing: 11:49 pm\n12:00 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "1:45 am"
@@ -6293,7 +6293,7 @@
         "details": "11:39 pm▲ 4.68 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 5:57 am ▼ 2.58 m\n2nd Tide: 10:26 am ▲ 3.22 m\n3rd Tide: 4:20 pm ▼ 1.88 m\n4th Tide: 11:39 pm ▲ 4.68 m\nFishing cycle: 1/3\nMajor fishing: 1:45 am\nMinor fishing: 11:49 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 5:57 am ▼ 2.58 m\n2nd Tide: 10:26 am ▲ 3.22 m\n3rd Tide: 4:20 pm ▼ 1.88 m\n4th Tide: 11:39 pm ▲ 4.68 m\nFishing cycle: 1/3\nMajor fishing: 1:45 am\nMinor fishing: 11:49 pm",
     "fishingStart": "05:00",
     "fishingEnd": "08:00",
     "biteWindowStart": "",
@@ -6311,8 +6311,8 @@
   {
     "id": "import-2025-06-30-ambleside-12",
     "date": "2025-06-30",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 5:10 am▼ 2.85 m\n2nd Tide: 9:12 am▲ 3.38 m\n3rd Tide: 3:45 pm▼ 1.34 m\n4th Tide: 11:13 pm▲ 4.77 m\nFishing cycle: 0/3\nMajor fishing: 10:20 am\n10:55 pm\nMinor fishing: 11:37 pm\n10:50 am",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 5:10 am▼ 2.85 m\n2nd Tide: 9:12 am▲ 3.38 m\n3rd Tide: 3:45 pm▼ 1.34 m\n4th Tide: 11:13 pm▲ 4.77 m\nFishing cycle: 0/3\nMajor fishing: 10:20 am\n10:55 pm\nMinor fishing: 11:37 pm\n10:50 am",
+    "tideLocation": "Ambleside",
     "fishingCycle": "0/3",
     "majorFishingTimes": [
       "10:20 am"
@@ -6350,7 +6350,7 @@
         "details": "11:13 pm▲ 4.77 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 5:10 am ▼ 2.85 m\n2nd Tide: 9:12 am ▲ 3.38 m\n3rd Tide: 3:45 pm ▼ 1.34 m\n4th Tide: 11:13 pm ▲ 4.77 m\nFishing cycle: 0/3\nMajor fishing: 10:20 am\nMinor fishing: 11:37 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 5:10 am ▼ 2.85 m\n2nd Tide: 9:12 am ▲ 3.38 m\n3rd Tide: 3:45 pm ▼ 1.34 m\n4th Tide: 11:13 pm ▲ 4.77 m\nFishing cycle: 0/3\nMajor fishing: 10:20 am\nMinor fishing: 11:37 pm",
     "fishingStart": "07:00",
     "fishingEnd": "09:15",
     "biteWindowStart": "",
@@ -6368,13 +6368,13 @@
   {
     "id": "import-2025-06-27-ambleside-11",
     "date": "2025-06-27",
-    "tideRawText": "Location: AMBLESIDE",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: AMBLESIDE",
+    "tideInformation": "Location: Ambleside",
     "fishingStart": "05:00",
     "fishingEnd": "08:00",
     "biteWindowStart": "06:30",
@@ -6392,8 +6392,8 @@
   {
     "id": "import-2025-06-17-ambleside-10",
     "date": "2025-06-17",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 5:48 am▼ 2.86 m\n2nd Tide: 10:00 am▲ 3.45 m\n3rd Tide: 4:32 pm▼ 1.43 m\n4th Tide: 11:55 pm▲ 4.79 m\nMajor fishing: 5:26 am\n5:33 pm\nMinor fishing: 12:26 am\n11:26 am",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 5:48 am▼ 2.86 m\n2nd Tide: 10:00 am▲ 3.45 m\n3rd Tide: 4:32 pm▼ 1.43 m\n4th Tide: 11:55 pm▲ 4.79 m\nMajor fishing: 5:26 am\n5:33 pm\nMinor fishing: 12:26 am\n11:26 am",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "5:26 am"
@@ -6431,7 +6431,7 @@
         "details": "11:55 pm▲ 4.79 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 5:48 am ▼ 2.86 m\n2nd Tide: 10:00 am ▲ 3.45 m\n3rd Tide: 4:32 pm ▼ 1.43 m\n4th Tide: 11:55 pm ▲ 4.79 m\nMajor fishing: 5:26 am\nMinor fishing: 12:26 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 5:48 am ▼ 2.86 m\n2nd Tide: 10:00 am ▲ 3.45 m\n3rd Tide: 4:32 pm ▼ 1.43 m\n4th Tide: 11:55 pm ▲ 4.79 m\nMajor fishing: 5:26 am\nMinor fishing: 12:26 am",
     "fishingStart": "05:00",
     "fishingEnd": "08:00",
     "biteWindowStart": "",
@@ -6449,8 +6449,8 @@
   {
     "id": "import-2025-06-15-ambleside-09",
     "date": "2025-06-15",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 4:10 am▼ 3.49 m\n2nd Tide: 7:22 am▲ 3.78 m\n3rd Tide: 2:55 pm▼ 0.65 m\n4th Tide: 10:45 pm▲ 4.96 m\nMajor fishing: 3:49 am\n3:59 pm\nMinor fishing: 11:50 pm\n8:48 am",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 4:10 am▼ 3.49 m\n2nd Tide: 7:22 am▲ 3.78 m\n3rd Tide: 2:55 pm▼ 0.65 m\n4th Tide: 10:45 pm▲ 4.96 m\nMajor fishing: 3:49 am\n3:59 pm\nMinor fishing: 11:50 pm\n8:48 am",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "3:49 am"
@@ -6488,7 +6488,7 @@
         "details": "10:45 pm▲ 4.96 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 4:10 am ▼ 3.49 m\n2nd Tide: 7:22 am ▲ 3.78 m\n3rd Tide: 2:55 pm ▼ 0.65 m\n4th Tide: 10:45 pm ▲ 4.96 m\nMajor fishing: 3:49 am\nMinor fishing: 11:50 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 4:10 am ▼ 3.49 m\n2nd Tide: 7:22 am ▲ 3.78 m\n3rd Tide: 2:55 pm ▼ 0.65 m\n4th Tide: 10:45 pm ▲ 4.96 m\nMajor fishing: 3:49 am\nMinor fishing: 11:50 pm",
     "fishingStart": "05:00",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -6506,8 +6506,8 @@
   {
     "id": "import-2025-06-12-ambleside-08",
     "date": "2025-06-12",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 1:48 am▼ 3.87 m\n2nd Tide: 4:52 am▲ 4.11 m\n3rd Tide: 12:57 pm▼ 0.29 m\n4th Tide: 9:04 pm▲ 4.95 m\nFishing cycle: 3/3\nMajor fishing: 9:57 am\n10:20 pm\nMinor fishing: 5:08 am\n10:50 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:48 am▼ 3.87 m\n2nd Tide: 4:52 am▲ 4.11 m\n3rd Tide: 12:57 pm▼ 0.29 m\n4th Tide: 9:04 pm▲ 4.95 m\nFishing cycle: 3/3\nMajor fishing: 9:57 am\n10:20 pm\nMinor fishing: 5:08 am\n10:50 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "9:57 am"
@@ -6545,7 +6545,7 @@
         "details": "9:04 pm▲ 4.95 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 1:48 am ▼ 3.87 m\n2nd Tide: 4:52 am ▲ 4.11 m\n3rd Tide: 12:57 pm ▼ 0.29 m\n4th Tide: 9:04 pm ▲ 4.95 m\nFishing cycle: 3/3\nMajor fishing: 9:57 am\nMinor fishing: 5:08 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:48 am ▼ 3.87 m\n2nd Tide: 4:52 am ▲ 4.11 m\n3rd Tide: 12:57 pm ▼ 0.29 m\n4th Tide: 9:04 pm ▲ 4.95 m\nFishing cycle: 3/3\nMajor fishing: 9:57 am\nMinor fishing: 5:08 am",
     "fishingStart": "04:40",
     "fishingEnd": "08:30",
     "biteWindowStart": "05:30",
@@ -6563,8 +6563,8 @@
   {
     "id": "import-2025-06-11-ambleside-07",
     "date": "2025-06-11",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 12:59 am▼ 3.86 m\n2nd Tide: 4:19 am▲ 4.15 m\n3rd Tide: 12:23 pm▼ 0.37 m\n4th Tide: 8:31 pm▲ 4.84 m\nFishing cycle: 2/3\nMajor fishing: 9:06 am\n9:35 pm\nMinor fishing: 4:14 am\n10:05 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:59 am▼ 3.86 m\n2nd Tide: 4:19 am▲ 4.15 m\n3rd Tide: 12:23 pm▼ 0.37 m\n4th Tide: 8:31 pm▲ 4.84 m\nFishing cycle: 2/3\nMajor fishing: 9:06 am\n9:35 pm\nMinor fishing: 4:14 am\n10:05 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "9:06 am"
@@ -6602,7 +6602,7 @@
         "details": "8:31 pm▲ 4.84 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 12:59 am ▼ 3.86 m\n2nd Tide: 4:19 am ▲ 4.15 m\n3rd Tide: 12:23 pm ▼ 0.37 m\n4th Tide: 8:31 pm ▲ 4.84 m\nFishing cycle: 2/3\nMajor fishing: 9:06 am\nMinor fishing: 4:14 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:59 am ▼ 3.86 m\n2nd Tide: 4:19 am ▲ 4.15 m\n3rd Tide: 12:23 pm ▼ 0.37 m\n4th Tide: 8:31 pm ▲ 4.84 m\nFishing cycle: 2/3\nMajor fishing: 9:06 am\nMinor fishing: 4:14 am",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -6620,8 +6620,8 @@
   {
     "id": "import-2025-06-10-ambleside-06",
     "date": "2025-06-10",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 12:06 am▼ 3.8 m\n2nd Tide: 3:51 am▲ 4.18 m\n3rd Tide: 11:52 am▼ 0.51 m\n4th Tide: 7:57 pm▲ 4.68 m\nFishing cycle: 3/3\nMajor fishing: 8:04 am\n8:38 pm\nMinor fishing: 3:33 am\n9:08 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:06 am▼ 3.8 m\n2nd Tide: 3:51 am▲ 4.18 m\n3rd Tide: 11:52 am▼ 0.51 m\n4th Tide: 7:57 pm▲ 4.68 m\nFishing cycle: 3/3\nMajor fishing: 8:04 am\n8:38 pm\nMinor fishing: 3:33 am\n9:08 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "8:04 am"
@@ -6659,7 +6659,7 @@
         "details": "7:57 pm▲ 4.68 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 12:06 am ▼ 3.8 m\n2nd Tide: 3:51 am ▲ 4.18 m\n3rd Tide: 11:52 am ▼ 0.51 m\n4th Tide: 7:57 pm ▲ 4.68 m\nFishing cycle: 3/3\nMajor fishing: 8:04 am\nMinor fishing: 3:33 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:06 am ▼ 3.8 m\n2nd Tide: 3:51 am ▲ 4.18 m\n3rd Tide: 11:52 am ▼ 0.51 m\n4th Tide: 7:57 pm ▲ 4.68 m\nFishing cycle: 3/3\nMajor fishing: 8:04 am\nMinor fishing: 3:33 am",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -6677,8 +6677,8 @@
   {
     "id": "import-2025-06-08-ambleside-05",
     "date": "2025-06-08",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 3:05 am▲ 4.26 m\n2nd Tide: 10:52 am▼ 0.94 m\n3rd Tide: 6:44 pm▲ 4.23 m\n4th Tide: 11:08 pm▼ 3.68 m\nFishing cycle: 2/3\nMajor fishing: 6:21 PM\nMinor fishing: 2:40 am\n6:51 pm",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 3:05 am▲ 4.26 m\n2nd Tide: 10:52 am▼ 0.94 m\n3rd Tide: 6:44 pm▲ 4.23 m\n4th Tide: 11:08 pm▼ 3.68 m\nFishing cycle: 2/3\nMajor fishing: 6:21 PM\nMinor fishing: 2:40 am\n6:51 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "6:21 PM"
@@ -6716,7 +6716,7 @@
         "details": "11:08 pm▼ 3.68 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 3:05 am ▲ 4.26 m\n2nd Tide: 10:52 am ▼ 0.94 m\n3rd Tide: 6:44 pm ▲ 4.23 m\n4th Tide: 11:08 pm ▼ 3.68 m\nFishing cycle: 2/3\nMajor fishing: 6:21 PM\nMinor fishing: 2:40 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 3:05 am ▲ 4.26 m\n2nd Tide: 10:52 am ▼ 0.94 m\n3rd Tide: 6:44 pm ▲ 4.23 m\n4th Tide: 11:08 pm ▼ 3.68 m\nFishing cycle: 2/3\nMajor fishing: 6:21 PM\nMinor fishing: 2:40 am",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -6734,8 +6734,8 @@
   {
     "id": "import-2025-06-07-ambleside-04",
     "date": "2025-06-07",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 3:05 am▲ 4.26 m\n2nd Tide: 10:52 am▼ 0.94 m\n3rd Tide: 6:44 pm▲ 4.23 m\n4th Tide: 11:08 pm▼ 3.68 m\nFishing cycle: 1/3",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 3:05 am▲ 4.26 m\n2nd Tide: 10:52 am▼ 0.94 m\n3rd Tide: 6:44 pm▲ 4.23 m\n4th Tide: 11:08 pm▼ 3.68 m\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -6769,7 +6769,7 @@
         "details": "11:08 pm▼ 3.68 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 3:05 am ▲ 4.26 m\n2nd Tide: 10:52 am ▼ 0.94 m\n3rd Tide: 6:44 pm ▲ 4.23 m\n4th Tide: 11:08 pm ▼ 3.68 m\nFishing cycle: 1/3",
+    "tideInformation": "Location: Ambleside\n1st Tide: 3:05 am ▲ 4.26 m\n2nd Tide: 10:52 am ▼ 0.94 m\n3rd Tide: 6:44 pm ▲ 4.23 m\n4th Tide: 11:08 pm ▼ 3.68 m\nFishing cycle: 1/3",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -6787,8 +6787,8 @@
   {
     "id": "import-2025-06-06-ambleside-03",
     "date": "2025-06-06",
-    "tideRawText": "Location: AMBLESIDE\n1st Tide: 2:05 am▲ 4.26 m\n2nd Tide: 9:52 am▼ 0.94 m\n3rd Tide: 5:44 pm▲ 4.23 m\n4th Tide: 10:08 pm▼ 3.68 m",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:05 am▲ 4.26 m\n2nd Tide: 9:52 am▼ 0.94 m\n3rd Tide: 5:44 pm▲ 4.23 m\n4th Tide: 10:08 pm▼ 3.68 m",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -6822,7 +6822,7 @@
         "details": "10:08 pm▼ 3.68 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE\n1st Tide: 2:05 am ▲ 4.26 m\n2nd Tide: 9:52 am ▼ 0.94 m\n3rd Tide: 5:44 pm ▲ 4.23 m\n4th Tide: 10:08 pm ▼ 3.68 m",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:05 am ▲ 4.26 m\n2nd Tide: 9:52 am ▼ 0.94 m\n3rd Tide: 5:44 pm ▲ 4.23 m\n4th Tide: 10:08 pm ▼ 3.68 m",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "07:00",
@@ -6840,13 +6840,13 @@
   {
     "id": "import-2025-06-02-ambleside-02",
     "date": "2025-06-02",
-    "tideRawText": "Location: AMBLESIDE",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: AMBLESIDE",
+    "tideInformation": "Location: Ambleside",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -6864,13 +6864,13 @@
   {
     "id": "import-2025-05-31-ambleside-01",
     "date": "2025-05-31",
-    "tideRawText": "Location: AMBLESIDE",
-    "tideLocation": "AMBLESIDE",
+    "tideRawText": "Location: Ambleside",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: AMBLESIDE",
+    "tideInformation": "Location: Ambleside",
     "fishingStart": "05:00",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -6888,13 +6888,13 @@
   {
     "id": "import-2025-05-17-capilano-river-44",
     "date": "2025-05-17",
-    "tideRawText": "Location: CAPILANO RIVER\nPool: Keith Road",
-    "tideLocation": "CAPILANO RIVER",
+    "tideRawText": "Location: Capilano River\nPool: Keith Road",
+    "tideLocation": "Capilano River",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: CAPILANO RIVER",
+    "tideInformation": "Location: Capilano River",
     "fishingStart": "14:00",
     "fishingEnd": "16:00",
     "biteWindowStart": "",
@@ -6912,13 +6912,13 @@
   {
     "id": "import-2024-10-24-keith-road-pool-south-of-43",
     "date": "2024-10-24",
-    "tideRawText": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
-    "tideLocation": "KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideInformation": "Location: Keith Road",
     "fishingStart": "14:30",
     "fishingEnd": "19:00",
     "biteWindowStart": "",
@@ -6936,13 +6936,13 @@
   {
     "id": "import-2024-10-18-keith-road-pool-south-of-42",
     "date": "2024-10-18",
-    "tideRawText": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank\nFishing cycle: DOCTOR'S POOL",
-    "tideLocation": "KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideRawText": "Location: Keith Road\nFishing cycle: DOCTOR'S POOL",
+    "tideLocation": "Keith Road",
     "fishingCycle": "DOCTOR'S POOL",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank\nFishing cycle: DOCTOR'S POOL",
+    "tideInformation": "Location: Keith Road\nFishing cycle: DOCTOR'S POOL",
     "fishingStart": "06:45",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -6960,13 +6960,13 @@
   {
     "id": "import-2024-10-15-keith-road-pool-south-of-41",
     "date": "2024-10-15",
-    "tideRawText": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
-    "tideLocation": "KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideInformation": "Location: Keith Road",
     "fishingStart": "14:30",
     "fishingEnd": "18:30",
     "biteWindowStart": "02:30",
@@ -6984,13 +6984,13 @@
   {
     "id": "import-2024-10-12-keith-road-pool-south-of-40",
     "date": "2024-10-12",
-    "tideRawText": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
-    "tideLocation": "KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideInformation": "Location: Keith Road",
     "fishingStart": "06:45",
     "fishingEnd": "12:30",
     "biteWindowStart": "",
@@ -7008,13 +7008,13 @@
   {
     "id": "import-2024-10-11-keith-road-pool-south-of-39",
     "date": "2024-10-11",
-    "tideRawText": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
-    "tideLocation": "KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideInformation": "Location: Keith Road",
     "fishingStart": "06:45",
     "fishingEnd": "12:00",
     "biteWindowStart": "",
@@ -7032,8 +7032,8 @@
   {
     "id": "import-2024-10-07-ambleside-rocks-west-of--36",
     "date": "2024-10-07",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:53 am▼ 1.1 m\n2nd Tide: 10:23 am▲ 4.1 m\n3rd Tide: 3:23 pm▼ 3.3 m\n4th Tide: 7:51 pm▲ 3.9 m\nFishing cycle: 1/3\nMajor fishing: 2:39 am\n2:51 pm\nMinor fishing: 11:20 am\n7:22 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:53 am▼ 1.1 m\n2nd Tide: 10:23 am▲ 4.1 m\n3rd Tide: 3:23 pm▼ 3.3 m\n4th Tide: 7:51 pm▲ 3.9 m\nFishing cycle: 1/3\nMajor fishing: 2:39 am\n2:51 pm\nMinor fishing: 11:20 am\n7:22 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "2:39 am"
@@ -7071,7 +7071,7 @@
         "details": "7:51 pm▲ 3.9 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:53 am ▼ 1.1 m\n2nd Tide: 10:23 am ▲ 4.1 m\n3rd Tide: 3:23 pm ▼ 3.3 m\n4th Tide: 7:51 pm ▲ 3.9 m\nFishing cycle: 1/3\nMajor fishing: 2:39 am\nMinor fishing: 11:20 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:53 am ▼ 1.1 m\n2nd Tide: 10:23 am ▲ 4.1 m\n3rd Tide: 3:23 pm ▼ 3.3 m\n4th Tide: 7:51 pm ▲ 3.9 m\nFishing cycle: 1/3\nMajor fishing: 2:39 am\nMinor fishing: 11:20 am",
     "fishingStart": "06:00",
     "fishingEnd": "13:00",
     "biteWindowStart": "11:30",
@@ -7089,8 +7089,8 @@
   {
     "id": "import-2024-10-06-ambleside-rocks-west-of--35",
     "date": "2024-10-06",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:21 am▼ 1.2 m\n2nd Tide: 9:31 am▲ 4.1 m\n3rd Tide: 2:41 pm▼ 3 m\n4th Tide: 7:31 pm▲ 3.9 m\nFishing cycle: 1/3\nMajor fishing: 1:54 am\n2:02 pm\nMinor fishing: 10:07 am\n6:58 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:21 am▼ 1.2 m\n2nd Tide: 9:31 am▲ 4.1 m\n3rd Tide: 2:41 pm▼ 3 m\n4th Tide: 7:31 pm▲ 3.9 m\nFishing cycle: 1/3\nMajor fishing: 1:54 am\n2:02 pm\nMinor fishing: 10:07 am\n6:58 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "1:54 am"
@@ -7128,7 +7128,7 @@
         "details": "7:31 pm▲ 3.9 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:21 am ▼ 1.2 m\n2nd Tide: 9:31 am ▲ 4.1 m\n3rd Tide: 2:41 pm ▼ 3 m\n4th Tide: 7:31 pm ▲ 3.9 m\nFishing cycle: 1/3\nMajor fishing: 1:54 am\nMinor fishing: 10:07 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:21 am ▼ 1.2 m\n2nd Tide: 9:31 am ▲ 4.1 m\n3rd Tide: 2:41 pm ▼ 3 m\n4th Tide: 7:31 pm ▲ 3.9 m\nFishing cycle: 1/3\nMajor fishing: 1:54 am\nMinor fishing: 10:07 am",
     "fishingStart": "06:00",
     "fishingEnd": "10:30",
     "biteWindowStart": "07:00",
@@ -7146,8 +7146,8 @@
   {
     "id": "import-2024-10-05-ambleside-rocks-west-of--34",
     "date": "2024-10-05",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:52 am▼ 1.3 m\n2nd Tide: 8:44 am▲ 4 m\n3rd Tide: 2:03 pm▼ 2.8 m\n4th Tide: 7:14 pm▲ 4 m\nFishing cycle: 2/3\nMajor fishing: 1:54 am\n2:02 pm\nMinor fishing: 10:07 am\n6:58 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:52 am▼ 1.3 m\n2nd Tide: 8:44 am▲ 4 m\n3rd Tide: 2:03 pm▼ 2.8 m\n4th Tide: 7:14 pm▲ 4 m\nFishing cycle: 2/3\nMajor fishing: 1:54 am\n2:02 pm\nMinor fishing: 10:07 am\n6:58 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "1:54 am"
@@ -7185,7 +7185,7 @@
         "details": "7:14 pm▲ 4 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:52 am ▼ 1.3 m\n2nd Tide: 8:44 am ▲ 4 m\n3rd Tide: 2:03 pm ▼ 2.8 m\n4th Tide: 7:14 pm ▲ 4 m\nFishing cycle: 2/3\nMajor fishing: 1:54 am\nMinor fishing: 10:07 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:52 am ▼ 1.3 m\n2nd Tide: 8:44 am ▲ 4 m\n3rd Tide: 2:03 pm ▼ 2.8 m\n4th Tide: 7:14 pm ▲ 4 m\nFishing cycle: 2/3\nMajor fishing: 1:54 am\nMinor fishing: 10:07 am",
     "fishingStart": "06:00",
     "fishingEnd": "13:00",
     "biteWindowStart": "10:00",
@@ -7203,8 +7203,8 @@
   {
     "id": "import-2024-10-03-ambleside-rocks-west-of--33",
     "date": "2024-10-03",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:00 am▼ 1.7 m\n2nd Tide: 7:14 am▲ 3.9 m\n3rd Tide: 12:55 pm▼ 2.2 m\n4th Tide: 6:45 pm▲ 4.1 m\nFishing cycle: 3/3\nMajor fishing: 12:30 am\n12:36 pm\nMinor fishing: 7:47 am\n6:26 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:00 am▼ 1.7 m\n2nd Tide: 7:14 am▲ 3.9 m\n3rd Tide: 12:55 pm▼ 2.2 m\n4th Tide: 6:45 pm▲ 4.1 m\nFishing cycle: 3/3\nMajor fishing: 12:30 am\n12:36 pm\nMinor fishing: 7:47 am\n6:26 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "12:30 am"
@@ -7242,7 +7242,7 @@
         "details": "6:45 pm▲ 4.1 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:00 am ▼ 1.7 m\n2nd Tide: 7:14 am ▲ 3.9 m\n3rd Tide: 12:55 pm ▼ 2.2 m\n4th Tide: 6:45 pm ▲ 4.1 m\nFishing cycle: 3/3\nMajor fishing: 12:30 am\nMinor fishing: 7:47 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:00 am ▼ 1.7 m\n2nd Tide: 7:14 am ▲ 3.9 m\n3rd Tide: 12:55 pm ▼ 2.2 m\n4th Tide: 6:45 pm ▲ 4.1 m\nFishing cycle: 3/3\nMajor fishing: 12:30 am\nMinor fishing: 7:47 am",
     "fishingStart": "06:00",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -7260,8 +7260,8 @@
   {
     "id": "import-2024-10-01-ambleside-rocks-west-of--32",
     "date": "2024-10-01",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 4:49 am▲ 3.6 m\n2nd Tide: 11:11 am▼ 1.5 m\n3rd Tide: 5:57 pm▲ 4.2 m\nFishing cycle: 2/3\nMajor fishing: 10:38 am\n11:12 pm\nMinor fishing: 4:25 am\n5:51 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 4:49 am▲ 3.6 m\n2nd Tide: 11:11 am▼ 1.5 m\n3rd Tide: 5:57 pm▲ 4.2 m\nFishing cycle: 2/3\nMajor fishing: 10:38 am\n11:12 pm\nMinor fishing: 4:25 am\n5:51 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "10:38 am"
@@ -7292,7 +7292,7 @@
         "details": "5:57 pm▲ 4.2 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 4:49 am ▲ 3.6 m\n2nd Tide: 11:11 am ▼ 1.5 m\n3rd Tide: 5:57 pm ▲ 4.2 m\nFishing cycle: 2/3\nMajor fishing: 10:38 am\nMinor fishing: 4:25 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 4:49 am ▲ 3.6 m\n2nd Tide: 11:11 am ▼ 1.5 m\n3rd Tide: 5:57 pm ▲ 4.2 m\nFishing cycle: 2/3\nMajor fishing: 10:38 am\nMinor fishing: 4:25 am",
     "fishingStart": "06:00",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -7310,8 +7310,8 @@
   {
     "id": "import-2024-09-30-ambleside-rocks-west-of--31",
     "date": "2024-09-30",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 4:49 am▲ 3.6 m\n2nd Tide: 11:11 am▼ 1.5 m\n3rd Tide: 5:57 pm▲ 4.2 m\nFishing cycle: 2/3\nMajor fishing: 10:38 am\n11:12 pm\nMinor fishing: 4:25 am\n5:51 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 4:49 am▲ 3.6 m\n2nd Tide: 11:11 am▼ 1.5 m\n3rd Tide: 5:57 pm▲ 4.2 m\nFishing cycle: 2/3\nMajor fishing: 10:38 am\n11:12 pm\nMinor fishing: 4:25 am\n5:51 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "10:38 am"
@@ -7342,7 +7342,7 @@
         "details": "5:57 pm▲ 4.2 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 4:49 am ▲ 3.6 m\n2nd Tide: 11:11 am ▼ 1.5 m\n3rd Tide: 5:57 pm ▲ 4.2 m\nFishing cycle: 2/3\nMajor fishing: 10:38 am\nMinor fishing: 4:25 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 4:49 am ▲ 3.6 m\n2nd Tide: 11:11 am ▼ 1.5 m\n3rd Tide: 5:57 pm ▲ 4.2 m\nFishing cycle: 2/3\nMajor fishing: 10:38 am\nMinor fishing: 4:25 am",
     "fishingStart": "06:00",
     "fishingEnd": "10:00",
     "biteWindowStart": "",
@@ -7360,8 +7360,8 @@
   {
     "id": "import-2024-09-29-ambleside-rocks-west-of--30",
     "date": "2024-09-29",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 3:49 am▲ 3.5 m\n2nd Tide: 10:30 am▼ 1.4 m\n3rd Tide: 5:35 pm▲ 4.2 m\n4th Tide: 11:38 pm▼ 2.5 m\nFishing cycle: 2/3\nMajor fishing: 9:57 am\n10:32 pm\nMinor fishing: 3:16 am\n5:39 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 3:49 am▲ 3.5 m\n2nd Tide: 10:30 am▼ 1.4 m\n3rd Tide: 5:35 pm▲ 4.2 m\n4th Tide: 11:38 pm▼ 2.5 m\nFishing cycle: 2/3\nMajor fishing: 9:57 am\n10:32 pm\nMinor fishing: 3:16 am\n5:39 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "9:57 am"
@@ -7399,7 +7399,7 @@
         "details": "11:38 pm▼ 2.5 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 3:49 am ▲ 3.5 m\n2nd Tide: 10:30 am ▼ 1.4 m\n3rd Tide: 5:35 pm ▲ 4.2 m\n4th Tide: 11:38 pm ▼ 2.5 m\nFishing cycle: 2/3\nMajor fishing: 9:57 am\nMinor fishing: 3:16 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 3:49 am ▲ 3.5 m\n2nd Tide: 10:30 am ▼ 1.4 m\n3rd Tide: 5:35 pm ▲ 4.2 m\n4th Tide: 11:38 pm ▼ 2.5 m\nFishing cycle: 2/3\nMajor fishing: 9:57 am\nMinor fishing: 3:16 am",
     "fishingStart": "06:00",
     "fishingEnd": "08:45",
     "biteWindowStart": "06:30",
@@ -7417,8 +7417,8 @@
   {
     "id": "import-2024-09-28-ambleside-rocks-west-of--29",
     "date": "2024-09-28",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:51 am▲ 3.5 m\n2nd Tide: 9:41 am▼ 1.4 m\n3rd Tide: 5:35 pm▲ 4.2 m\n4th Tide: 11:38 pm▼ 2.5 m\nFishing cycle: 1/3",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:51 am▲ 3.5 m\n2nd Tide: 9:41 am▼ 1.4 m\n3rd Tide: 5:35 pm▲ 4.2 m\n4th Tide: 11:38 pm▼ 2.5 m\nFishing cycle: 1/3",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -7452,7 +7452,7 @@
         "details": "11:38 pm▼ 2.5 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:51 am ▲ 3.5 m\n2nd Tide: 9:41 am ▼ 1.4 m\n3rd Tide: 5:35 pm ▲ 4.2 m\n4th Tide: 11:38 pm ▼ 2.5 m\nFishing cycle: 1/3",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:51 am ▲ 3.5 m\n2nd Tide: 9:41 am ▼ 1.4 m\n3rd Tide: 5:35 pm ▲ 4.2 m\n4th Tide: 11:38 pm ▼ 2.5 m\nFishing cycle: 1/3",
     "fishingStart": "06:00",
     "fishingEnd": "09:45",
     "biteWindowStart": "06:30",
@@ -7470,8 +7470,8 @@
   {
     "id": "import-2024-09-02-ambleside-rocks-west-of--28",
     "date": "2024-09-02",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:39 am▼ 2.8 m\n2nd Tide: 5:26 am▲ 3.8 m\n3rd Tide: 12:17 pm▼ 1.1 m\n4th Tide: 7:20 pm▲ 4.3 m\nMajor fishing: 11:58 AM\nMinor fishing: 5:26 am\n7:30 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:39 am▼ 2.8 m\n2nd Tide: 5:26 am▲ 3.8 m\n3rd Tide: 12:17 pm▼ 1.1 m\n4th Tide: 7:20 pm▲ 4.3 m\nMajor fishing: 11:58 AM\nMinor fishing: 5:26 am\n7:30 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "11:58 AM"
@@ -7509,7 +7509,7 @@
         "details": "7:20 pm▲ 4.3 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:39 am ▼ 2.8 m\n2nd Tide: 5:26 am ▲ 3.8 m\n3rd Tide: 12:17 pm ▼ 1.1 m\n4th Tide: 7:20 pm ▲ 4.3 m\nMajor fishing: 11:58 AM\nMinor fishing: 5:26 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:39 am ▼ 2.8 m\n2nd Tide: 5:26 am ▲ 3.8 m\n3rd Tide: 12:17 pm ▼ 1.1 m\n4th Tide: 7:20 pm ▲ 4.3 m\nMajor fishing: 11:58 AM\nMinor fishing: 5:26 am",
     "fishingStart": "05:30",
     "fishingEnd": "08:45",
     "biteWindowStart": "",
@@ -7527,8 +7527,8 @@
   {
     "id": "import-2024-09-01-ambleside-rocks-west-of--27",
     "date": "2024-09-01",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:05 am▼ 3.1 m\n2nd Tide: 4:33 am▲ 3.8 m\n3rd Tide: 11:40 am▼ 1 m\n4th Tide: 6:58 pm▲ 4.4 m\nFishing cycle: 3/3\nMajor fishing: 11:15 am\n11:51 pm\nMinor fishing: 4:14 am\n7:17 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:05 am▼ 3.1 m\n2nd Tide: 4:33 am▲ 3.8 m\n3rd Tide: 11:40 am▼ 1 m\n4th Tide: 6:58 pm▲ 4.4 m\nFishing cycle: 3/3\nMajor fishing: 11:15 am\n11:51 pm\nMinor fishing: 4:14 am\n7:17 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "11:15 am"
@@ -7566,7 +7566,7 @@
         "details": "6:58 pm▲ 4.4 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:05 am ▼ 3.1 m\n2nd Tide: 4:33 am ▲ 3.8 m\n3rd Tide: 11:40 am ▼ 1 m\n4th Tide: 6:58 pm ▲ 4.4 m\nFishing cycle: 3/3\nMajor fishing: 11:15 am\nMinor fishing: 4:14 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:05 am ▼ 3.1 m\n2nd Tide: 4:33 am ▲ 3.8 m\n3rd Tide: 11:40 am ▼ 1 m\n4th Tide: 6:58 pm ▲ 4.4 m\nFishing cycle: 3/3\nMajor fishing: 11:15 am\nMinor fishing: 4:14 am",
     "fishingStart": "05:30",
     "fishingEnd": "09:15",
     "biteWindowStart": "",
@@ -7584,8 +7584,8 @@
   {
     "id": "import-2024-08-30-ambleside-rocks-west-of--26",
     "date": "2024-08-30",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:15 am▲ 3.8 m\n2nd Tide: 10:09 am▼ 0.9 m\n3rd Tide: 5:57 pm▲ 4.4 m\n4th Tide: 11:25 pm▼ 3.3 m\nFishing cycle: 1/3\nMajor fishing: 9:42 am\n10:19 pm\nMinor fishing: 1:46 am\n6:38 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:15 am▲ 3.8 m\n2nd Tide: 10:09 am▼ 0.9 m\n3rd Tide: 5:57 pm▲ 4.4 m\n4th Tide: 11:25 pm▼ 3.3 m\nFishing cycle: 1/3\nMajor fishing: 9:42 am\n10:19 pm\nMinor fishing: 1:46 am\n6:38 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "9:42 am"
@@ -7623,7 +7623,7 @@
         "details": "11:25 pm▼ 3.3 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:15 am ▲ 3.8 m\n2nd Tide: 10:09 am ▼ 0.9 m\n3rd Tide: 5:57 pm ▲ 4.4 m\n4th Tide: 11:25 pm ▼ 3.3 m\nFishing cycle: 1/3\nMajor fishing: 9:42 am\nMinor fishing: 1:46 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:15 am ▲ 3.8 m\n2nd Tide: 10:09 am ▼ 0.9 m\n3rd Tide: 5:57 pm ▲ 4.4 m\n4th Tide: 11:25 pm ▼ 3.3 m\nFishing cycle: 1/3\nMajor fishing: 9:42 am\nMinor fishing: 1:46 am",
     "fishingStart": "05:30",
     "fishingEnd": "09:15",
     "biteWindowStart": "",
@@ -7641,8 +7641,8 @@
   {
     "id": "import-2024-08-29-ambleside-rocks-west-of--25",
     "date": "2024-08-29",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:55 am▲ 3.9 m\n2nd Tide: 9:13 am▼ 0.9 m\n3rd Tide: 5:17 pm▲ 4.3 m\n4th Tide: 10:33 pm▼ 3.5 m\nFishing cycle: 1/3\nMajor fishing: 8:51 am\n9:26 pm\nMinor fishing: 12:36 am\n6:07 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:55 am▲ 3.9 m\n2nd Tide: 9:13 am▼ 0.9 m\n3rd Tide: 5:17 pm▲ 4.3 m\n4th Tide: 10:33 pm▼ 3.5 m\nFishing cycle: 1/3\nMajor fishing: 8:51 am\n9:26 pm\nMinor fishing: 12:36 am\n6:07 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "8:51 am"
@@ -7680,7 +7680,7 @@
         "details": "10:33 pm▼ 3.5 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:55 am ▲ 3.9 m\n2nd Tide: 9:13 am ▼ 0.9 m\n3rd Tide: 5:17 pm ▲ 4.3 m\n4th Tide: 10:33 pm ▼ 3.5 m\nFishing cycle: 1/3\nMajor fishing: 8:51 am\nMinor fishing: 12:36 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:55 am ▲ 3.9 m\n2nd Tide: 9:13 am ▼ 0.9 m\n3rd Tide: 5:17 pm ▲ 4.3 m\n4th Tide: 10:33 pm ▼ 3.5 m\nFishing cycle: 1/3\nMajor fishing: 8:51 am\nMinor fishing: 12:36 am",
     "fishingStart": "05:30",
     "fishingEnd": "08:45",
     "biteWindowStart": "",
@@ -7698,8 +7698,8 @@
   {
     "id": "import-2024-08-28-ambleside-rocks-west-of--24",
     "date": "2024-08-28",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 8:11 am▼ 0.9 m\n2nd Tide: 4:24 pm▲ 4.2 m\n3rd Tide: 9:14 pm▼ 3.6 m\nFishing cycle: 0/3",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 8:11 am▼ 0.9 m\n2nd Tide: 4:24 pm▲ 4.2 m\n3rd Tide: 9:14 pm▼ 3.6 m\nFishing cycle: 0/3",
+    "tideLocation": "Ambleside",
     "fishingCycle": "0/3",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -7726,7 +7726,7 @@
         "details": "9:14 pm▼ 3.6 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 8:11 am ▼ 0.9 m\n2nd Tide: 4:24 pm ▲ 4.2 m\n3rd Tide: 9:14 pm ▼ 3.6 m\nFishing cycle: 0/3",
+    "tideInformation": "Location: Ambleside\n1st Tide: 8:11 am ▼ 0.9 m\n2nd Tide: 4:24 pm ▲ 4.2 m\n3rd Tide: 9:14 pm ▼ 3.6 m\nFishing cycle: 0/3",
     "fishingStart": "05:30",
     "fishingEnd": "08:45",
     "biteWindowStart": "06:30",
@@ -7744,8 +7744,8 @@
   {
     "id": "import-2024-08-27-ambleside-rocks-west-of--23",
     "date": "2024-08-27",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 7:06 am▼ 0.9 m\n2nd Tide: 3:12 pm▲ 4 m\n3rd Tide: 7:24 pm▼ 3.6 m\n4th Tide: 11:48 pm▲ 4.1 m\nFishing cycle: 1/3\nMajor fishing: 10:16 am\n10:16 pm\nMinor fishing: 3:19 pm\n10:46 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 7:06 am▼ 0.9 m\n2nd Tide: 3:12 pm▲ 4 m\n3rd Tide: 7:24 pm▼ 3.6 m\n4th Tide: 11:48 pm▲ 4.1 m\nFishing cycle: 1/3\nMajor fishing: 10:16 am\n10:16 pm\nMinor fishing: 3:19 pm\n10:46 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "10:16 am"
@@ -7783,7 +7783,7 @@
         "details": "11:48 pm▲ 4.1 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 7:06 am ▼ 0.9 m\n2nd Tide: 3:12 pm ▲ 4 m\n3rd Tide: 7:24 pm ▼ 3.6 m\n4th Tide: 11:48 pm ▲ 4.1 m\nFishing cycle: 1/3\nMajor fishing: 10:16 am\nMinor fishing: 3:19 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 7:06 am ▼ 0.9 m\n2nd Tide: 3:12 pm ▲ 4 m\n3rd Tide: 7:24 pm ▼ 3.6 m\n4th Tide: 11:48 pm ▲ 4.1 m\nFishing cycle: 1/3\nMajor fishing: 10:16 am\nMinor fishing: 3:19 pm",
     "fishingStart": "05:30",
     "fishingEnd": "08:45",
     "biteWindowStart": "",
@@ -7801,8 +7801,8 @@
   {
     "id": "import-2024-08-25-ambleside-rocks-west-of--22",
     "date": "2024-08-25",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 5:06 am▼ 1.2 m\n2nd Tide: 11:59 am▲ 3.7 m\n3rd Tide: 4:39 pm▼ 2.9 m\n4th Tide: 10:23 pm▲ 4.4 m\nFishing cycle: 1/3\nMajor fishing: 9:25 am\n9:39 pm\nMinor fishing: 1:57 pm\n10:09 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 5:06 am▼ 1.2 m\n2nd Tide: 11:59 am▲ 3.7 m\n3rd Tide: 4:39 pm▼ 2.9 m\n4th Tide: 10:23 pm▲ 4.4 m\nFishing cycle: 1/3\nMajor fishing: 9:25 am\n9:39 pm\nMinor fishing: 1:57 pm\n10:09 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "9:25 am"
@@ -7840,7 +7840,7 @@
         "details": "10:23 pm▲ 4.4 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 5:06 am ▼ 1.2 m\n2nd Tide: 11:59 am ▲ 3.7 m\n3rd Tide: 4:39 pm ▼ 2.9 m\n4th Tide: 10:23 pm ▲ 4.4 m\nFishing cycle: 1/3\nMajor fishing: 9:25 am\nMinor fishing: 1:57 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 5:06 am ▼ 1.2 m\n2nd Tide: 11:59 am ▲ 3.7 m\n3rd Tide: 4:39 pm ▼ 2.9 m\n4th Tide: 10:23 pm ▲ 4.4 m\nFishing cycle: 1/3\nMajor fishing: 9:25 am\nMinor fishing: 1:57 pm",
     "fishingStart": "05:45",
     "fishingEnd": "09:45",
     "biteWindowStart": "",
@@ -7858,8 +7858,8 @@
   {
     "id": "import-2024-08-23-ambleside-rocks-west-of--21",
     "date": "2024-08-23",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 3:23 am▼ 1.7 m\n2nd Tide: 9:14 am▲ 3.8 m\n3rd Tide: 3:02 pm▼ 1.9 m\n4th Tide: 9:21 pm▲ 4.7 m\nFishing cycle: 1/3\nMajor fishing: 8:42 am\n8:51 pm\nMinor fishing: 11:05 am\n9:21 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 3:23 am▼ 1.7 m\n2nd Tide: 9:14 am▲ 3.8 m\n3rd Tide: 3:02 pm▼ 1.9 m\n4th Tide: 9:21 pm▲ 4.7 m\nFishing cycle: 1/3\nMajor fishing: 8:42 am\n8:51 pm\nMinor fishing: 11:05 am\n9:21 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "8:42 am"
@@ -7897,7 +7897,7 @@
         "details": "9:21 pm▲ 4.7 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 3:23 am ▼ 1.7 m\n2nd Tide: 9:14 am ▲ 3.8 m\n3rd Tide: 3:02 pm ▼ 1.9 m\n4th Tide: 9:21 pm ▲ 4.7 m\nFishing cycle: 1/3\nMajor fishing: 8:42 am\nMinor fishing: 11:05 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 3:23 am ▼ 1.7 m\n2nd Tide: 9:14 am ▲ 3.8 m\n3rd Tide: 3:02 pm ▼ 1.9 m\n4th Tide: 9:21 pm ▲ 4.7 m\nFishing cycle: 1/3\nMajor fishing: 8:42 am\nMinor fishing: 11:05 am",
     "fishingStart": "05:15",
     "fishingEnd": "09:45",
     "biteWindowStart": "",
@@ -7915,8 +7915,8 @@
   {
     "id": "import-2024-08-21-ambleside-rocks-west-of--20",
     "date": "2024-08-21",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:51 am▼ 2.5 m\n2nd Tide: 6:57 am▲ 4 m\n3rd Tide: 1:38 pm▼ 0.9 m\n4th Tide: 8:27 pm▲ 4.7 m\nFishing cycle: 2/3\nMajor fishing: 8:10 am\n8:18 pm\nMinor fishing: 8:12 am\n8:48 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:51 am▼ 2.5 m\n2nd Tide: 6:57 am▲ 4 m\n3rd Tide: 1:38 pm▼ 0.9 m\n4th Tide: 8:27 pm▲ 4.7 m\nFishing cycle: 2/3\nMajor fishing: 8:10 am\n8:18 pm\nMinor fishing: 8:12 am\n8:48 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "8:10 am"
@@ -7954,7 +7954,7 @@
         "details": "8:27 pm▲ 4.7 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:51 am ▼ 2.5 m\n2nd Tide: 6:57 am ▲ 4 m\n3rd Tide: 1:38 pm ▼ 0.9 m\n4th Tide: 8:27 pm ▲ 4.7 m\nFishing cycle: 2/3\nMajor fishing: 8:10 am\nMinor fishing: 8:12 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:51 am ▼ 2.5 m\n2nd Tide: 6:57 am ▲ 4 m\n3rd Tide: 1:38 pm ▼ 0.9 m\n4th Tide: 8:27 pm ▲ 4.7 m\nFishing cycle: 2/3\nMajor fishing: 8:10 am\nMinor fishing: 8:12 am",
     "fishingStart": "05:15",
     "fishingEnd": "09:00",
     "biteWindowStart": "",
@@ -7972,8 +7972,8 @@
   {
     "id": "import-2024-08-20-ambleside-rocks-west-of--19",
     "date": "2024-08-20",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:07 am▼ 2.9 m\n2nd Tide: 5:54 am▲ 4.1 m\n3rd Tide: 12:56 pm▼ 0.6 m\n4th Tide: 8:00 pm▲ 4.7 m\nFishing cycle: 3/3\nMajor fishing: 7:53 am\n8:02 pm\nMinor fishing: 6:44 am\n8:32 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:07 am▼ 2.9 m\n2nd Tide: 5:54 am▲ 4.1 m\n3rd Tide: 12:56 pm▼ 0.6 m\n4th Tide: 8:00 pm▲ 4.7 m\nFishing cycle: 3/3\nMajor fishing: 7:53 am\n8:02 pm\nMinor fishing: 6:44 am\n8:32 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "7:53 am"
@@ -8011,7 +8011,7 @@
         "details": "8:00 pm▲ 4.7 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:07 am ▼ 2.9 m\n2nd Tide: 5:54 am ▲ 4.1 m\n3rd Tide: 12:56 pm ▼ 0.6 m\n4th Tide: 8:00 pm ▲ 4.7 m\nFishing cycle: 3/3\nMajor fishing: 7:53 am\nMinor fishing: 6:44 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:07 am ▼ 2.9 m\n2nd Tide: 5:54 am ▲ 4.1 m\n3rd Tide: 12:56 pm ▼ 0.6 m\n4th Tide: 8:00 pm ▲ 4.7 m\nFishing cycle: 3/3\nMajor fishing: 7:53 am\nMinor fishing: 6:44 am",
     "fishingStart": "05:15",
     "fishingEnd": "10:00",
     "biteWindowStart": "",
@@ -8029,8 +8029,8 @@
   {
     "id": "import-2024-08-19-ambleside-rocks-west-of--18",
     "date": "2024-08-19",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:25 am▼ 3.2 m\n2nd Tide: 4:51 am▲ 4.1 m\n3rd Tide: 12:14 pm▼ 0.5 m\n4th Tide: 7:33 pm▲ 4.6 m\nFishing cycle: 3/3\nMajor fishing: 7:21 am\n7:45 pm\nMinor fishing: 5:14 am\n8:15 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:25 am▼ 3.2 m\n2nd Tide: 4:51 am▲ 4.1 m\n3rd Tide: 12:14 pm▼ 0.5 m\n4th Tide: 7:33 pm▲ 4.6 m\nFishing cycle: 3/3\nMajor fishing: 7:21 am\n7:45 pm\nMinor fishing: 5:14 am\n8:15 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "7:21 am"
@@ -8068,7 +8068,7 @@
         "details": "7:33 pm▲ 4.6 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:25 am ▼ 3.2 m\n2nd Tide: 4:51 am ▲ 4.1 m\n3rd Tide: 12:14 pm ▼ 0.5 m\n4th Tide: 7:33 pm ▲ 4.6 m\nFishing cycle: 3/3\nMajor fishing: 7:21 am\nMinor fishing: 5:14 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:25 am ▼ 3.2 m\n2nd Tide: 4:51 am ▲ 4.1 m\n3rd Tide: 12:14 pm ▼ 0.5 m\n4th Tide: 7:33 pm ▲ 4.6 m\nFishing cycle: 3/3\nMajor fishing: 7:21 am\nMinor fishing: 5:14 am",
     "fishingStart": "05:45",
     "fishingEnd": "10:00",
     "biteWindowStart": "",
@@ -8086,8 +8086,8 @@
   {
     "id": "import-2024-08-18-ambleside-rocks-west-of--17",
     "date": "2024-08-18",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 3:45 am▲ 4 m\n2nd Tide: 11:29 am▼ 0.5 m\n3rd Tide: 7:05 pm▲ 4.6 m\nFishing cycle: 3/3\nMajor fishing: 6:38 am\n6:57 pm\nMinor fishing: 2:18 am\n7:27 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 3:45 am▲ 4 m\n2nd Tide: 11:29 am▼ 0.5 m\n3rd Tide: 7:05 pm▲ 4.6 m\nFishing cycle: 3/3\nMajor fishing: 6:38 am\n6:57 pm\nMinor fishing: 2:18 am\n7:27 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "6:38 am"
@@ -8118,7 +8118,7 @@
         "details": "7:05 pm▲ 4.6 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 3:45 am ▲ 4 m\n2nd Tide: 11:29 am ▼ 0.5 m\n3rd Tide: 7:05 pm ▲ 4.6 m\nFishing cycle: 3/3\nMajor fishing: 6:38 am\nMinor fishing: 2:18 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 3:45 am ▲ 4 m\n2nd Tide: 11:29 am ▼ 0.5 m\n3rd Tide: 7:05 pm ▲ 4.6 m\nFishing cycle: 3/3\nMajor fishing: 6:38 am\nMinor fishing: 2:18 am",
     "fishingStart": "05:45",
     "fishingEnd": "10:30",
     "biteWindowStart": "06:00",
@@ -8136,8 +8136,8 @@
   {
     "id": "import-2024-07-27-ambleside-rocks-west-of--16",
     "date": "2024-07-27",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 5:51 am▼ 1.8 m\n2nd Tide: 11:47 am▲ 3.4 m\n3rd Tide: 4:50 pm▼ 2.4 m\n4th Tide: 11:20 pm▲ 4.7 m\nFishing cycle: 1/3\nMajor fishing: 10:37 am\n10:46 pm\nMinor fishing: 1:22 pm\n11:16 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 5:51 am▼ 1.8 m\n2nd Tide: 11:47 am▲ 3.4 m\n3rd Tide: 4:50 pm▼ 2.4 m\n4th Tide: 11:20 pm▲ 4.7 m\nFishing cycle: 1/3\nMajor fishing: 10:37 am\n10:46 pm\nMinor fishing: 1:22 pm\n11:16 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "10:37 am"
@@ -8175,7 +8175,7 @@
         "details": "11:20 pm▲ 4.7 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 5:51 am ▼ 1.8 m\n2nd Tide: 11:47 am ▲ 3.4 m\n3rd Tide: 4:50 pm ▼ 2.4 m\n4th Tide: 11:20 pm ▲ 4.7 m\nFishing cycle: 1/3\nMajor fishing: 10:37 am\nMinor fishing: 1:22 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 5:51 am ▼ 1.8 m\n2nd Tide: 11:47 am ▲ 3.4 m\n3rd Tide: 4:50 pm ▼ 2.4 m\n4th Tide: 11:20 pm ▲ 4.7 m\nFishing cycle: 1/3\nMajor fishing: 10:37 am\nMinor fishing: 1:22 pm",
     "fishingStart": "06:30",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -8193,8 +8193,8 @@
   {
     "id": "import-2024-07-25-ambleside-rocks-west-of--15",
     "date": "2024-07-25",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 4:01 am▼ 2.6 m\n2nd Tide: 8:51 am▲ 3.7 m\n3rd Tide: 3:21 pm▼ 1.2 m\n4th Tide: 10:20 pm▲ 4.8 m\nFishing cycle: 1/3\nMajor fishing: 10:05 am\n10:13 pm\nMinor fishing: 10:35 am\n10:43 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 4:01 am▼ 2.6 m\n2nd Tide: 8:51 am▲ 3.7 m\n3rd Tide: 3:21 pm▼ 1.2 m\n4th Tide: 10:20 pm▲ 4.8 m\nFishing cycle: 1/3\nMajor fishing: 10:05 am\n10:13 pm\nMinor fishing: 10:35 am\n10:43 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "10:05 am"
@@ -8232,7 +8232,7 @@
         "details": "10:20 pm▲ 4.8 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 4:01 am ▼ 2.6 m\n2nd Tide: 8:51 am ▲ 3.7 m\n3rd Tide: 3:21 pm ▼ 1.2 m\n4th Tide: 10:20 pm ▲ 4.8 m\nFishing cycle: 1/3\nMajor fishing: 10:05 am\nMinor fishing: 10:35 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 4:01 am ▼ 2.6 m\n2nd Tide: 8:51 am ▲ 3.7 m\n3rd Tide: 3:21 pm ▼ 1.2 m\n4th Tide: 10:20 pm ▲ 4.8 m\nFishing cycle: 1/3\nMajor fishing: 10:05 am\nMinor fishing: 10:35 am",
     "fishingStart": "05:15",
     "fishingEnd": "08:00",
     "biteWindowStart": "",
@@ -8250,8 +8250,8 @@
   {
     "id": "import-2024-07-23-ambleside-rocks-west-of--14",
     "date": "2024-07-23",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:22 am▼ 3.3 m\n2nd Tide: 6:37 am▲ 4 m\n3rd Tide: 1:58 pm▼ 0.4 m\n4th Tide: 9:22 pm▲ 4.8 m\nFishing cycle: 1/3\nMajor fishing: 9:31 am\n9:41 pm\nMinor fishing: 7:44 am\n10:11 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:22 am▼ 3.3 m\n2nd Tide: 6:37 am▲ 4 m\n3rd Tide: 1:58 pm▼ 0.4 m\n4th Tide: 9:22 pm▲ 4.8 m\nFishing cycle: 1/3\nMajor fishing: 9:31 am\n9:41 pm\nMinor fishing: 7:44 am\n10:11 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "9:31 am"
@@ -8289,7 +8289,7 @@
         "details": "9:22 pm▲ 4.8 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:22 am ▼ 3.3 m\n2nd Tide: 6:37 am ▲ 4 m\n3rd Tide: 1:58 pm ▼ 0.4 m\n4th Tide: 9:22 pm ▲ 4.8 m\nFishing cycle: 1/3\nMajor fishing: 9:31 am\nMinor fishing: 7:44 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:22 am ▼ 3.3 m\n2nd Tide: 6:37 am ▲ 4 m\n3rd Tide: 1:58 pm ▼ 0.4 m\n4th Tide: 9:22 pm ▲ 4.8 m\nFishing cycle: 1/3\nMajor fishing: 9:31 am\nMinor fishing: 7:44 am",
     "fishingStart": "05:45",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -8307,8 +8307,8 @@
   {
     "id": "import-2024-07-21-ambleside-rocks-west-of--13",
     "date": "2024-07-21",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:53 am▼ 3.7 m\n2nd Tide: 4:38 am▲ 4.1 m\n3rd Tide: 12:33 pm▼ 0.3 m\n4th Tide: 8:20 pm▲ 4.8 m\nFishing cycle: 3/3\nMajor fishing: 8:43 am\n8:59 pm\nMinor fishing: 4:48 am\n9:29 pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:53 am▼ 3.7 m\n2nd Tide: 4:38 am▲ 4.1 m\n3rd Tide: 12:33 pm▼ 0.3 m\n4th Tide: 8:20 pm▲ 4.8 m\nFishing cycle: 3/3\nMajor fishing: 8:43 am\n8:59 pm\nMinor fishing: 4:48 am\n9:29 pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "8:43 am"
@@ -8346,7 +8346,7 @@
         "details": "8:20 pm▲ 4.8 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:53 am ▼ 3.7 m\n2nd Tide: 4:38 am ▲ 4.1 m\n3rd Tide: 12:33 pm ▼ 0.3 m\n4th Tide: 8:20 pm ▲ 4.8 m\nFishing cycle: 3/3\nMajor fishing: 8:43 am\nMinor fishing: 4:48 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:53 am ▼ 3.7 m\n2nd Tide: 4:38 am ▲ 4.1 m\n3rd Tide: 12:33 pm ▼ 0.3 m\n4th Tide: 8:20 pm ▲ 4.8 m\nFishing cycle: 3/3\nMajor fishing: 8:43 am\nMinor fishing: 4:48 am",
     "fishingStart": "05:45",
     "fishingEnd": "09:30",
     "biteWindowStart": "08:00",
@@ -8364,8 +8364,8 @@
   {
     "id": "import-2024-07-20-ambleside-rocks-west-of--12",
     "date": "2024-07-20",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:08am▼ 3.8 m\n2nd Tide: 3:40am▲ 4.1 m\n3rd Tide: 11:50am▼ 0.4 m\n4th Tide: 7:47pm▲ 4.7 m\nFishing cycle: 3/3\nMajor fishing: 8:05am\n8:27pm\nMinor fishing: 3:27am\n8:57pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:08am▼ 3.8 m\n2nd Tide: 3:40am▲ 4.1 m\n3rd Tide: 11:50am▼ 0.4 m\n4th Tide: 7:47pm▲ 4.7 m\nFishing cycle: 3/3\nMajor fishing: 8:05am\n8:27pm\nMinor fishing: 3:27am\n8:57pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "3/3",
     "majorFishingTimes": [
       "8:05 am"
@@ -8403,7 +8403,7 @@
         "details": "7:47pm▲ 4.7 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:08 am ▼ 3.8 m\n2nd Tide: 3:40 am ▲ 4.1 m\n3rd Tide: 11:50 am ▼ 0.4 m\n4th Tide: 7:47 pm ▲ 4.7 m\nFishing cycle: 3/3\nMajor fishing: 8:05 am\nMinor fishing: 3:27 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:08 am ▼ 3.8 m\n2nd Tide: 3:40 am ▲ 4.1 m\n3rd Tide: 11:50 am ▼ 0.4 m\n4th Tide: 7:47 pm ▲ 4.7 m\nFishing cycle: 3/3\nMajor fishing: 8:05 am\nMinor fishing: 3:27 am",
     "fishingStart": "05:45",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -8421,8 +8421,8 @@
   {
     "id": "import-2024-07-19-ambleside-rocks-west-of--11",
     "date": "2024-07-19",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:42am▲ 4.1 m\n2nd Tide: 11:05am▼ 0.6 m\n3rd Tide: 7:12pm▲ 4.6 m\nFishing cycle: 2/3\nMajor fishing: 7:14am\n7:43pm\nMinor fishing: 2:19am\n8:13pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:42am▲ 4.1 m\n2nd Tide: 11:05am▼ 0.6 m\n3rd Tide: 7:12pm▲ 4.6 m\nFishing cycle: 2/3\nMajor fishing: 7:14am\n7:43pm\nMinor fishing: 2:19am\n8:13pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "2/3",
     "majorFishingTimes": [
       "7:14 am"
@@ -8453,7 +8453,7 @@
         "details": "7:12pm▲ 4.6 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:42 am ▲ 4.1 m\n2nd Tide: 11:05 am ▼ 0.6 m\n3rd Tide: 7:12 pm ▲ 4.6 m\nFishing cycle: 2/3\nMajor fishing: 7:14 am\nMinor fishing: 2:19 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:42 am ▲ 4.1 m\n2nd Tide: 11:05 am ▼ 0.6 m\n3rd Tide: 7:12 pm ▲ 4.6 m\nFishing cycle: 2/3\nMajor fishing: 7:14 am\nMinor fishing: 2:19 am",
     "fishingStart": "05:15",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -8471,8 +8471,8 @@
   {
     "id": "import-2024-07-18-ambleside-rocks-west-of--10",
     "date": "2024-07-18",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:51am▲ 4.1 m\n2nd Tide: 10:21am▼ 0.8 m\n3rd Tide: 6:36pm▲ 4.4 m\n4th Tide: 11:16pm▼ 3.8 m\nFishing cycle: 1/3\nMajor fishing: 6:11am\n6:46pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:51am▲ 4.1 m\n2nd Tide: 10:21am▼ 0.8 m\n3rd Tide: 6:36pm▲ 4.4 m\n4th Tide: 11:16pm▼ 3.8 m\nFishing cycle: 1/3\nMajor fishing: 6:11am\n6:46pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "6:11 am"
@@ -8508,7 +8508,7 @@
         "details": "11:16pm▼ 3.8 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:51 am ▲ 4.1 m\n2nd Tide: 10:21 am ▼ 0.8 m\n3rd Tide: 6:36 pm ▲ 4.4 m\n4th Tide: 11:16 pm ▼ 3.8 m\nFishing cycle: 1/3\nMajor fishing: 6:11 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:51 am ▲ 4.1 m\n2nd Tide: 10:21 am ▼ 0.8 m\n3rd Tide: 6:36 pm ▲ 4.4 m\n4th Tide: 11:16 pm ▼ 3.8 m\nFishing cycle: 1/3\nMajor fishing: 6:11 am",
     "fishingStart": "05:45",
     "fishingEnd": "08:15",
     "biteWindowStart": "",
@@ -8526,8 +8526,8 @@
   {
     "id": "import-2024-07-16-ambleside-rocks-west-of--09",
     "date": "2024-07-16",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:38am▲ 4.2 m\n2nd Tide: 8:52am▼ 1.3 m\n3rd Tide: 5:06pm▲ 3.9 m\n4th Tide: 8:33pm▼ 3.7 m\nFishing cycle: 1/3\nMajor fishing: 3:43am\n4:21pm\nMinor fishing: 12:26am\n4:51pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:38am▲ 4.2 m\n2nd Tide: 8:52am▼ 1.3 m\n3rd Tide: 5:06pm▲ 3.9 m\n4th Tide: 8:33pm▼ 3.7 m\nFishing cycle: 1/3\nMajor fishing: 3:43am\n4:21pm\nMinor fishing: 12:26am\n4:51pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "3:43 am"
@@ -8565,7 +8565,7 @@
         "details": "8:33pm▼ 3.7 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:38 am ▲ 4.2 m\n2nd Tide: 8:52 am ▼ 1.3 m\n3rd Tide: 5:06 pm ▲ 3.9 m\n4th Tide: 8:33 pm ▼ 3.7 m\nFishing cycle: 1/3\nMajor fishing: 3:43 am\nMinor fishing: 12:26 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:38 am ▲ 4.2 m\n2nd Tide: 8:52 am ▼ 1.3 m\n3rd Tide: 5:06 pm ▲ 3.9 m\n4th Tide: 8:33 pm ▼ 3.7 m\nFishing cycle: 1/3\nMajor fishing: 3:43 am\nMinor fishing: 12:26 am",
     "fishingStart": "05:15",
     "fishingEnd": "08:15",
     "biteWindowStart": "",
@@ -8583,8 +8583,8 @@
   {
     "id": "import-2024-07-14-ambleside-rocks-west-of--08",
     "date": "2024-07-14",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 7:25am▼ 1.9 m\n2nd Tide: 2:08pm▲ 3.3 m\n3rd Tide: 5:49pm▼ 3 m\nFishing cycle: 1/3\nMajor fishing: 1:53 PM\nMinor fishing: 11:52pm\n2:23pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 7:25am▼ 1.9 m\n2nd Tide: 2:08pm▲ 3.3 m\n3rd Tide: 5:49pm▼ 3 m\nFishing cycle: 1/3\nMajor fishing: 1:53 PM\nMinor fishing: 11:52pm\n2:23pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "1/3",
     "majorFishingTimes": [
       "1:53 PM"
@@ -8615,7 +8615,7 @@
         "details": "5:49pm▼ 3 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 7:25 am ▼ 1.9 m\n2nd Tide: 2:08 pm ▲ 3.3 m\n3rd Tide: 5:49 pm ▼ 3 m\nFishing cycle: 1/3\nMajor fishing: 1:53 PM\nMinor fishing: 11:52 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 7:25 am ▼ 1.9 m\n2nd Tide: 2:08 pm ▲ 3.3 m\n3rd Tide: 5:49 pm ▼ 3 m\nFishing cycle: 1/3\nMajor fishing: 1:53 PM\nMinor fishing: 11:52 pm",
     "fishingStart": "05:15",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -8633,8 +8633,8 @@
   {
     "id": "import-2024-07-13-ambleside-rocks-west-of--07",
     "date": "2024-07-13",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 6:41am▼ 2.2 m\n2nd Tide: 12:20pm▲ 3.1 m\n3rd Tide: 5:04pm▼ 2.6 m\n4th Tide: 11:52pm▲ 4.3 m\nMajor fishing: 12:10am\n12:44pm\nMinor fishing: 11:39pm\n1:14pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 6:41am▼ 2.2 m\n2nd Tide: 12:20pm▲ 3.1 m\n3rd Tide: 5:04pm▼ 2.6 m\n4th Tide: 11:52pm▲ 4.3 m\nMajor fishing: 12:10am\n12:44pm\nMinor fishing: 11:39pm\n1:14pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "12:10 am"
@@ -8672,7 +8672,7 @@
         "details": "11:52pm▲ 4.3 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 6:41 am ▼ 2.2 m\n2nd Tide: 12:20 pm ▲ 3.1 m\n3rd Tide: 5:04 pm ▼ 2.6 m\n4th Tide: 11:52 pm ▲ 4.3 m\nMajor fishing: 12:10 am\nMinor fishing: 11:39 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 6:41 am ▼ 2.2 m\n2nd Tide: 12:20 pm ▲ 3.1 m\n3rd Tide: 5:04 pm ▼ 2.6 m\n4th Tide: 11:52 pm ▲ 4.3 m\nMajor fishing: 12:10 am\nMinor fishing: 11:39 pm",
     "fishingStart": "05:15",
     "fishingEnd": "09:30",
     "biteWindowStart": "",
@@ -8690,8 +8690,8 @@
   {
     "id": "import-2024-07-12-ambleside-rocks-west-of--06",
     "date": "2024-07-12",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 5:55am▼ 2.5 m\n2nd Tide: 10:45am▲ 3.2 m\n3rd Tide: 4:27pm▼ 2.1 m\n4th Tide: 11:30pm▲ 4.4 m\nMinor fishing: 11:28 PM",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 5:55am▼ 2.5 m\n2nd Tide: 10:45am▲ 3.2 m\n3rd Tide: 4:27pm▼ 2.1 m\n4th Tide: 11:30pm▲ 4.4 m\nMinor fishing: 11:28 PM",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [
@@ -8727,7 +8727,7 @@
         "details": "11:30pm▲ 4.4 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 5:55 am ▼ 2.5 m\n2nd Tide: 10:45 am ▲ 3.2 m\n3rd Tide: 4:27 pm ▼ 2.1 m\n4th Tide: 11:30 pm ▲ 4.4 m\nMinor fishing: 11:28 PM",
+    "tideInformation": "Location: Ambleside\n1st Tide: 5:55 am ▼ 2.5 m\n2nd Tide: 10:45 am ▲ 3.2 m\n3rd Tide: 4:27 pm ▼ 2.1 m\n4th Tide: 11:30 pm ▲ 4.4 m\nMinor fishing: 11:28 PM",
     "fishingStart": "05:15",
     "fishingEnd": "08:15",
     "biteWindowStart": "",
@@ -8745,8 +8745,8 @@
   {
     "id": "import-2024-07-07-ambleside-rocks-west-of--05",
     "date": "2024-07-07",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:07am▼ 3.6 m\n2nd Tide: 5:49am▲ 4 m\n3rd Tide: 1:33pm▼ 0.5 m\n4th Tide: 9:19pm▲ 4.7 m\nMajor fishing: 1:39am\n1:51pm\nMinor fishing: 6:14am\n10:29pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:07am▼ 3.6 m\n2nd Tide: 5:49am▲ 4 m\n3rd Tide: 1:33pm▼ 0.5 m\n4th Tide: 9:19pm▲ 4.7 m\nMajor fishing: 1:39am\n1:51pm\nMinor fishing: 6:14am\n10:29pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "1:39 am"
@@ -8784,7 +8784,7 @@
         "details": "9:19pm▲ 4.7 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:07 am ▼ 3.6 m\n2nd Tide: 5:49 am ▲ 4 m\n3rd Tide: 1:33 pm ▼ 0.5 m\n4th Tide: 9:19 pm ▲ 4.7 m\nMajor fishing: 1:39 am\nMinor fishing: 6:14 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:07 am ▼ 3.6 m\n2nd Tide: 5:49 am ▲ 4 m\n3rd Tide: 1:33 pm ▼ 0.5 m\n4th Tide: 9:19 pm ▲ 4.7 m\nMajor fishing: 1:39 am\nMinor fishing: 6:14 am",
     "fishingStart": "05:15",
     "fishingEnd": "09:30",
     "biteWindowStart": "07:30",
@@ -8802,8 +8802,8 @@
   {
     "id": "import-2024-07-06-ambleside-rocks-west-of--04",
     "date": "2024-07-06",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:19am▼ 3.7 m\n2nd Tide: 4:59am▲ 4.1 m\n3rd Tide: 12:54pm▼ 0.4 m\n4th Tide: 8:45pm▲ 4.8 m\nMajor fishing: 12:44am\n1:02pm\nMinor fishing: 5:00am\n10:04pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:19am▼ 3.7 m\n2nd Tide: 4:59am▲ 4.1 m\n3rd Tide: 12:54pm▼ 0.4 m\n4th Tide: 8:45pm▲ 4.8 m\nMajor fishing: 12:44am\n1:02pm\nMinor fishing: 5:00am\n10:04pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "12:44 am"
@@ -8841,7 +8841,7 @@
         "details": "8:45pm▲ 4.8 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:19 am ▼ 3.7 m\n2nd Tide: 4:59 am ▲ 4.1 m\n3rd Tide: 12:54 pm ▼ 0.4 m\n4th Tide: 8:45 pm ▲ 4.8 m\nMajor fishing: 12:44 am\nMinor fishing: 5:00 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:19 am ▼ 3.7 m\n2nd Tide: 4:59 am ▲ 4.1 m\n3rd Tide: 12:54 pm ▼ 0.4 m\n4th Tide: 8:45 pm ▲ 4.8 m\nMajor fishing: 12:44 am\nMinor fishing: 5:00 am",
     "fishingStart": "05:15",
     "fishingEnd": "08:45",
     "biteWindowStart": "",
@@ -8859,8 +8859,8 @@
   {
     "id": "import-2024-07-05-ambleside-rocks-west-of--03",
     "date": "2024-07-05",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:24am▼ 3.8 m\n2nd Tide: 4:10am▲ 4.2 m\n3rd Tide: 12:12pm▼ 0.3 m\n4th Tide: 8:08pm▲ 4.8 m\nMajor fishing: 12:09 PM\nMinor fishing: 3:50am\n9:29pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:24am▼ 3.8 m\n2nd Tide: 4:10am▲ 4.2 m\n3rd Tide: 12:12pm▼ 0.3 m\n4th Tide: 8:08pm▲ 4.8 m\nMajor fishing: 12:09 PM\nMinor fishing: 3:50am\n9:29pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "12:09 PM"
@@ -8898,7 +8898,7 @@
         "details": "8:08pm▲ 4.8 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:24 am ▼ 3.8 m\n2nd Tide: 4:10 am ▲ 4.2 m\n3rd Tide: 12:12 pm ▼ 0.3 m\n4th Tide: 8:08 pm ▲ 4.8 m\nMajor fishing: 12:09 PM\nMinor fishing: 3:50 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:24 am ▼ 3.8 m\n2nd Tide: 4:10 am ▲ 4.2 m\n3rd Tide: 12:12 pm ▼ 0.3 m\n4th Tide: 8:08 pm ▲ 4.8 m\nMajor fishing: 12:09 PM\nMinor fishing: 3:50 am",
     "fishingStart": "05:15",
     "fishingEnd": "08:15",
     "biteWindowStart": "",
@@ -8916,8 +8916,8 @@
   {
     "id": "import-2024-06-22-ambleside-rocks-west-of--02",
     "date": "2024-06-22",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:02am▼ 3.7 m\n2nd Tide: 5:29am▲ 4.1 m\n3rd Tide: 1:30pm▼ 0.3 m\n4th Tide: 9:26pm▲ 4.9 m\nMajor fishing: 10:11am\n10:30pm\nMinor fishing: 5:49am\n11:00pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:02am▼ 3.7 m\n2nd Tide: 5:29am▲ 4.1 m\n3rd Tide: 1:30pm▼ 0.3 m\n4th Tide: 9:26pm▲ 4.9 m\nMajor fishing: 10:11am\n10:30pm\nMinor fishing: 5:49am\n11:00pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "10:11 am"
@@ -8955,7 +8955,7 @@
         "details": "9:26pm▲ 4.9 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:02 am ▼ 3.7 m\n2nd Tide: 5:29 am ▲ 4.1 m\n3rd Tide: 1:30 pm ▼ 0.3 m\n4th Tide: 9:26 pm ▲ 4.9 m\nMajor fishing: 10:11 am\nMinor fishing: 5:49 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:02 am ▼ 3.7 m\n2nd Tide: 5:29 am ▲ 4.1 m\n3rd Tide: 1:30 pm ▼ 0.3 m\n4th Tide: 9:26 pm ▲ 4.9 m\nMajor fishing: 10:11 am\nMinor fishing: 5:49 am",
     "fishingStart": "05:30",
     "fishingEnd": "08:30",
     "biteWindowStart": "",
@@ -8973,8 +8973,8 @@
   {
     "id": "import-2024-06-21-ambleside-rocks-west-of--01",
     "date": "2024-06-21",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:16am▼ 3.8 m\n2nd Tide: 4:42am▲ 4.1 m\n3rd Tide: 12:48pm▼ 0.3 m\n4th Tide: 8:48pm▲ 4.8 m\nMajor fishing: 9:26am\n9:52pm\nMinor fishing: 4:36am\n10:22pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:16am▼ 3.8 m\n2nd Tide: 4:42am▲ 4.1 m\n3rd Tide: 12:48pm▼ 0.3 m\n4th Tide: 8:48pm▲ 4.8 m\nMajor fishing: 9:26am\n9:52pm\nMinor fishing: 4:36am\n10:22pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "9:26 am"
@@ -9012,7 +9012,7 @@
         "details": "8:48pm▲ 4.8 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:16 am ▼ 3.8 m\n2nd Tide: 4:42 am ▲ 4.1 m\n3rd Tide: 12:48 pm ▼ 0.3 m\n4th Tide: 8:48 pm ▲ 4.8 m\nMajor fishing: 9:26 am\nMinor fishing: 4:36 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:16 am ▼ 3.8 m\n2nd Tide: 4:42 am ▲ 4.1 m\n3rd Tide: 12:48 pm ▼ 0.3 m\n4th Tide: 8:48 pm ▲ 4.8 m\nMajor fishing: 9:26 am\nMinor fishing: 4:36 am",
     "fishingStart": "06:00",
     "fishingEnd": "09:00",
     "biteWindowStart": "07:30",
@@ -9030,8 +9030,8 @@
   {
     "id": "import-2024-06-16-keith-road-pool-south-of-38",
     "date": "2024-06-16",
-    "tideRawText": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank\n3rd Tide: .",
-    "tideLocation": "KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideRawText": "Location: Keith Road\n3rd Tide: .",
+    "tideLocation": "Keith Road",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -9044,7 +9044,7 @@
         "details": "."
       }
     ],
-    "tideInformation": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank\n3rd Tide: .",
+    "tideInformation": "Location: Keith Road\n3rd Tide: .",
     "fishingStart": "05:45",
     "fishingEnd": "10:00",
     "biteWindowStart": "",
@@ -9062,13 +9062,13 @@
   {
     "id": "import-2024-06-15-keith-road-pool-south-of-37",
     "date": "2024-06-15",
-    "tideRawText": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
-    "tideLocation": "KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideRawText": "Location: Keith Road",
+    "tideLocation": "Keith Road",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
     "tideEvents": [],
-    "tideInformation": "Location: KEITH ROAD POOL - SOUTH OF HIGHWAY 1 - West bank",
+    "tideInformation": "Location: Keith Road",
     "fishingStart": "05:45",
     "fishingEnd": "08:00",
     "biteWindowStart": "",
@@ -9086,8 +9086,8 @@
   {
     "id": "import-2023-10-02-ambleside-rocks-west-of--14",
     "date": "2023-10-02",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:27am▼ 0.9 m\n2nd Tide: 9:14am▲ 4.2 m\n3rd Tide: 2:35pm▼ 2.7 m\n4th Tide: 7:59pm▲ 4.3 m\nMajor fishing: 7:03am\n7:15pm\nMinor fishing: 11:09am\n7:45pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:27am▼ 0.9 m\n2nd Tide: 9:14am▲ 4.2 m\n3rd Tide: 2:35pm▼ 2.7 m\n4th Tide: 7:59pm▲ 4.3 m\nMajor fishing: 7:03am\n7:15pm\nMinor fishing: 11:09am\n7:45pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "7:03 am"
@@ -9125,7 +9125,7 @@
         "details": "7:59pm▲ 4.3 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:27 am ▼ 0.9 m\n2nd Tide: 9:14 am ▲ 4.2 m\n3rd Tide: 2:35 pm ▼ 2.7 m\n4th Tide: 7:59 pm ▲ 4.3 m\nMajor fishing: 7:03 am\nMinor fishing: 11:09 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:27 am ▼ 0.9 m\n2nd Tide: 9:14 am ▲ 4.2 m\n3rd Tide: 2:35 pm ▼ 2.7 m\n4th Tide: 7:59 pm ▲ 4.3 m\nMajor fishing: 7:03 am\nMinor fishing: 11:09 am",
     "fishingStart": "06:30",
     "fishingEnd": "",
     "biteWindowStart": "",
@@ -9143,8 +9143,8 @@
   {
     "id": "import-2023-09-30-ambleside-rocks-west-of--13",
     "date": "2023-09-30",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:06am▼ 1.5 m\n2nd Tide: 7:11am▲ 4.1 m\n3rd Tide: 1:03pm▼ 1.8 m\n4th Tide: 7:06pm▲ 4.5 m\nMajor fishing: 6:22am\n6:31pm\nMinor fishing: 8:19am\n7:01pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:06am▼ 1.5 m\n2nd Tide: 7:11am▲ 4.1 m\n3rd Tide: 1:03pm▼ 1.8 m\n4th Tide: 7:06pm▲ 4.5 m\nMajor fishing: 6:22am\n6:31pm\nMinor fishing: 8:19am\n7:01pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "6:22 am"
@@ -9182,7 +9182,7 @@
         "details": "7:06pm▲ 4.5 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:06 am ▼ 1.5 m\n2nd Tide: 7:11 am ▲ 4.1 m\n3rd Tide: 1:03 pm ▼ 1.8 m\n4th Tide: 7:06 pm ▲ 4.5 m\nMajor fishing: 6:22 am\nMinor fishing: 8:19 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:06 am ▼ 1.5 m\n2nd Tide: 7:11 am ▲ 4.1 m\n3rd Tide: 1:03 pm ▼ 1.8 m\n4th Tide: 7:06 pm ▲ 4.5 m\nMajor fishing: 6:22 am\nMinor fishing: 8:19 am",
     "fishingStart": "06:30",
     "fishingEnd": "10:00",
     "biteWindowStart": "",
@@ -9200,8 +9200,8 @@
   {
     "id": "import-2023-09-23-ambleside-rocks-west-of--12",
     "date": "2023-09-23",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 6:28am▼ 1 m\n2nd Tide: 2:52pm▲ 4.1 m\n3rd Tide: 7:42pm▼ 3.6 m\n4th Tide: 11:04pm▲ 3.8 m",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 6:28am▼ 1 m\n2nd Tide: 2:52pm▲ 4.1 m\n3rd Tide: 7:42pm▼ 3.6 m\n4th Tide: 11:04pm▲ 3.8 m",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -9235,7 +9235,7 @@
         "details": "11:04pm▲ 3.8 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 6:28 am ▼ 1 m\n2nd Tide: 2:52 pm ▲ 4.1 m\n3rd Tide: 7:42 pm ▼ 3.6 m\n4th Tide: 11:04 pm ▲ 3.8 m",
+    "tideInformation": "Location: Ambleside\n1st Tide: 6:28 am ▼ 1 m\n2nd Tide: 2:52 pm ▲ 4.1 m\n3rd Tide: 7:42 pm ▼ 3.6 m\n4th Tide: 11:04 pm ▲ 3.8 m",
     "fishingStart": "06:30",
     "fishingEnd": "10:00",
     "biteWindowStart": "",
@@ -9253,8 +9253,8 @@
   {
     "id": "import-2023-09-16-fraser-river-dyke-3-road-11",
     "date": "2023-09-16",
-    "tideRawText": "Location: FRASER RIVER - Dyke & 3 Road, west of the pier between the parking lots.\n1st Tide: 1:34am▼ 1.9 m\n2nd Tide: 7:02am▲ 3.5 m\n3rd Tide: 1:25pm▼ 1.5 m\n4th Tide: 7:30pm▲ 3.8 m\nMajor fishing: 1:10am\n1:17pm\nMinor fishing: 7:59am\n7:35pm\nChart: https://www.tideschart.com/Canada/British-Columbia/Steveston-Island/Fishing/",
-    "tideLocation": "FRASER RIVER - Dyke & 3 Road, west of the pier between the parking lots.",
+    "tideRawText": "Location: Fraser River\n1st Tide: 1:34am▼ 1.9 m\n2nd Tide: 7:02am▲ 3.5 m\n3rd Tide: 1:25pm▼ 1.5 m\n4th Tide: 7:30pm▲ 3.8 m\nMajor fishing: 1:10am\n1:17pm\nMinor fishing: 7:59am\n7:35pm\nChart: https://www.tideschart.com/Canada/British-Columbia/Steveston-Island/Fishing/",
+    "tideLocation": "Fraser River",
     "fishingCycle": "",
     "majorFishingTimes": [
       "1:10 am"
@@ -9292,7 +9292,7 @@
         "details": "7:30pm▲ 3.8 m"
       }
     ],
-    "tideInformation": "Location: FRASER RIVER - Dyke & 3 Road, west of the pier between the parking lots.\n1st Tide: 1:34 am ▼ 1.9 m\n2nd Tide: 7:02 am ▲ 3.5 m\n3rd Tide: 1:25 pm ▼ 1.5 m\n4th Tide: 7:30 pm ▲ 3.8 m\nMajor fishing: 1:10 am\nMinor fishing: 7:59 am",
+    "tideInformation": "Location: Fraser River\n1st Tide: 1:34 am ▼ 1.9 m\n2nd Tide: 7:02 am ▲ 3.5 m\n3rd Tide: 1:25 pm ▼ 1.5 m\n4th Tide: 7:30 pm ▲ 3.8 m\nMajor fishing: 1:10 am\nMinor fishing: 7:59 am",
     "fishingStart": "06:30",
     "fishingEnd": "10:00",
     "biteWindowStart": "06:30",
@@ -9310,8 +9310,8 @@
   {
     "id": "import-2023-09-09-fraser-river-dyke-3-road-10",
     "date": "2023-09-09",
-    "tideRawText": "Location: FRASER RIVER - Dyke & 3 Road, west of the pier between the parking lots.\n1st Tide: 8:48am▼ 1.1 m\n2nd Tide: 4:26pm▲ 3.9 m\n3rd Tide: 10:44pm▼ 3 m\nMajor fishing: 8:15am\n8:47pm\nMinor fishing: 12:03am\n5:28pm\nChart: https://www.tideschart.com/Canada/British-Columbia/Steveston-Island/Fishing/",
-    "tideLocation": "FRASER RIVER - Dyke & 3 Road, west of the pier between the parking lots.",
+    "tideRawText": "Location: Fraser River\n1st Tide: 8:48am▼ 1.1 m\n2nd Tide: 4:26pm▲ 3.9 m\n3rd Tide: 10:44pm▼ 3 m\nMajor fishing: 8:15am\n8:47pm\nMinor fishing: 12:03am\n5:28pm\nChart: https://www.tideschart.com/Canada/British-Columbia/Steveston-Island/Fishing/",
+    "tideLocation": "Fraser River",
     "fishingCycle": "",
     "majorFishingTimes": [
       "8:15 am"
@@ -9342,7 +9342,7 @@
         "details": "10:44pm▼ 3 m"
       }
     ],
-    "tideInformation": "Location: FRASER RIVER - Dyke & 3 Road, west of the pier between the parking lots.\n1st Tide: 8:48 am ▼ 1.1 m\n2nd Tide: 4:26 pm ▲ 3.9 m\n3rd Tide: 10:44 pm ▼ 3 m\nMajor fishing: 8:15 am\nMinor fishing: 12:03 am",
+    "tideInformation": "Location: Fraser River\n1st Tide: 8:48 am ▼ 1.1 m\n2nd Tide: 4:26 pm ▲ 3.9 m\n3rd Tide: 10:44 pm ▼ 3 m\nMajor fishing: 8:15 am\nMinor fishing: 12:03 am",
     "fishingStart": "10:30",
     "fishingEnd": "18:00",
     "biteWindowStart": "",
@@ -9360,8 +9360,8 @@
   {
     "id": "import-2023-09-01-ambleside-rocks-west-of--09",
     "date": "2023-09-01",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:33am▼ 2.3 m\n2nd Tide: 6:52am▲ 4.1 m\n3rd Tide: 1:24pm▼ 0.9 m\n4th Tide: 8:07pm▲ 4.7 m\nMajor fishing: 7:46am\n7:54pm\nMinor fishing: 8:01am\n8:24pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 1:33am▼ 2.3 m\n2nd Tide: 6:52am▲ 4.1 m\n3rd Tide: 1:24pm▼ 0.9 m\n4th Tide: 8:07pm▲ 4.7 m\nMajor fishing: 7:46am\n7:54pm\nMinor fishing: 8:01am\n8:24pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "7:46 am"
@@ -9399,7 +9399,7 @@
         "details": "8:07pm▲ 4.7 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 1:33 am ▼ 2.3 m\n2nd Tide: 6:52 am ▲ 4.1 m\n3rd Tide: 1:24 pm ▼ 0.9 m\n4th Tide: 8:07 pm ▲ 4.7 m\nMajor fishing: 7:46 am\nMinor fishing: 8:01 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 1:33 am ▼ 2.3 m\n2nd Tide: 6:52 am ▲ 4.1 m\n3rd Tide: 1:24 pm ▼ 0.9 m\n4th Tide: 8:07 pm ▲ 4.7 m\nMajor fishing: 7:46 am\nMinor fishing: 8:01 am",
     "fishingStart": "05:15",
     "fishingEnd": "10:00",
     "biteWindowStart": "07:00",
@@ -9417,8 +9417,8 @@
   {
     "id": "import-2023-08-28-ambleside-rocks-west-of--08",
     "date": "2023-08-28",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:07am▲ 4 m\n2nd Tide: 10:13am▼ 0.6 m\n3rd Tide: 6:03pm▲ 4.5 m\n4th Tide: 11:13pm▼ 3.4 m\nMajor fishing: 6:11am\n6:31pm\nMinor fishing: 2:00am\n7:01pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 2:07am▲ 4 m\n2nd Tide: 10:13am▼ 0.6 m\n3rd Tide: 6:03pm▲ 4.5 m\n4th Tide: 11:13pm▼ 3.4 m\nMajor fishing: 6:11am\n6:31pm\nMinor fishing: 2:00am\n7:01pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "6:11 am"
@@ -9456,7 +9456,7 @@
         "details": "11:13pm▼ 3.4 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 2:07 am ▲ 4 m\n2nd Tide: 10:13 am ▼ 0.6 m\n3rd Tide: 6:03 pm ▲ 4.5 m\n4th Tide: 11:13 pm ▼ 3.4 m\nMajor fishing: 6:11 am\nMinor fishing: 2:00 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 2:07 am ▲ 4 m\n2nd Tide: 10:13 am ▼ 0.6 m\n3rd Tide: 6:03 pm ▲ 4.5 m\n4th Tide: 11:13 pm ▼ 3.4 m\nMajor fishing: 6:11 am\nMinor fishing: 2:00 am",
     "fishingStart": "",
     "fishingEnd": "",
     "biteWindowStart": "",
@@ -9474,8 +9474,8 @@
   {
     "id": "import-2023-08-27-ambleside-rocks-west-of--07",
     "date": "2023-08-27",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:45am▲ 4 m\n2nd Tide: 9:15am▼ 0.7 m\n3rd Tide: 5:23pm▲ 4.3 m\n4th Tide: 10:16pm▼ 3.6 m\nMajor fishing: 5:25am\n5:52pm\nMinor fishing: 12:40am\n6:22pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 12:45am▲ 4 m\n2nd Tide: 9:15am▼ 0.7 m\n3rd Tide: 5:23pm▲ 4.3 m\n4th Tide: 10:16pm▼ 3.6 m\nMajor fishing: 5:25am\n5:52pm\nMinor fishing: 12:40am\n6:22pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "5:25 am"
@@ -9513,7 +9513,7 @@
         "details": "10:16pm▼ 3.6 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 12:45 am ▲ 4 m\n2nd Tide: 9:15 am ▼ 0.7 m\n3rd Tide: 5:23 pm ▲ 4.3 m\n4th Tide: 10:16 pm ▼ 3.6 m\nMajor fishing: 5:25 am\nMinor fishing: 12:40 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 12:45 am ▲ 4 m\n2nd Tide: 9:15 am ▼ 0.7 m\n3rd Tide: 5:23 pm ▲ 4.3 m\n4th Tide: 10:16 pm ▼ 3.6 m\nMajor fishing: 5:25 am\nMinor fishing: 12:40 am",
     "fishingStart": "",
     "fishingEnd": "",
     "biteWindowStart": "",
@@ -9531,8 +9531,8 @@
   {
     "id": "import-2023-08-26-ambleside-rocks-west-of--06",
     "date": "2023-08-26",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 8:12am▼ 1 m\n2nd Tide: 4:35pm▲ 4.1 m\n3rd Tide: 8:57pm▼ 3.7 m\nMajor fishing: 4:25am\n4:59pm\nMinor fishing: 11:37pm\n5:29pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 8:12am▼ 1 m\n2nd Tide: 4:35pm▲ 4.1 m\n3rd Tide: 8:57pm▼ 3.7 m\nMajor fishing: 4:25am\n4:59pm\nMinor fishing: 11:37pm\n5:29pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "4:25 am"
@@ -9563,7 +9563,7 @@
         "details": "8:57pm▼ 3.7 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 8:12 am ▼ 1 m\n2nd Tide: 4:35 pm ▲ 4.1 m\n3rd Tide: 8:57 pm ▼ 3.7 m\nMajor fishing: 4:25 am\nMinor fishing: 11:37 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 8:12 am ▼ 1 m\n2nd Tide: 4:35 pm ▲ 4.1 m\n3rd Tide: 8:57 pm ▼ 3.7 m\nMajor fishing: 4:25 am\nMinor fishing: 11:37 pm",
     "fishingStart": "05:15",
     "fishingEnd": "10:00",
     "biteWindowStart": "06:30",
@@ -9581,8 +9581,8 @@
   {
     "id": "import-2023-08-25-ambleside-rocks-west-of--05",
     "date": "2023-08-25",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 7:07am▼ 1.2 m\n2nd Tide: 3:26pm▲ 3.9 m\n3rd Tide: 7:10pm▼ 3.6 m\n4th Tide: 11:38pm▲ 4.1 m",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 7:07am▼ 1.2 m\n2nd Tide: 3:26pm▲ 3.9 m\n3rd Tide: 7:10pm▼ 3.6 m\n4th Tide: 11:38pm▲ 4.1 m",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [],
     "minorFishingTimes": [],
@@ -9616,7 +9616,7 @@
         "details": "11:38pm▲ 4.1 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 7:07 am ▼ 1.2 m\n2nd Tide: 3:26 pm ▲ 3.9 m\n3rd Tide: 7:10 pm ▼ 3.6 m\n4th Tide: 11:38 pm ▲ 4.1 m",
+    "tideInformation": "Location: Ambleside\n1st Tide: 7:07 am ▼ 1.2 m\n2nd Tide: 3:26 pm ▲ 3.9 m\n3rd Tide: 7:10 pm ▼ 3.6 m\n4th Tide: 11:38 pm ▲ 4.1 m",
     "fishingStart": "05:15",
     "fishingEnd": "08:15",
     "biteWindowStart": "06:30",
@@ -9634,8 +9634,8 @@
   {
     "id": "import-2023-08-22-ambleside-rocks-west-of--04",
     "date": "2023-08-22",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 4:32am▼ 1.8 m\n2nd Tide: 10:50am▲ 3.5 m\n3rd Tide: 3:54pm▼ 2.6 m\n4th Tide: 9:56pm▲ 4.2 m\nMajor fishing: 4:35am\n4:44pm\nMinor fishing: 12:31pm\n9:58pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 4:32am▼ 1.8 m\n2nd Tide: 10:50am▲ 3.5 m\n3rd Tide: 3:54pm▼ 2.6 m\n4th Tide: 9:56pm▲ 4.2 m\nMajor fishing: 4:35am\n4:44pm\nMinor fishing: 12:31pm\n9:58pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "4:35 am"
@@ -9673,7 +9673,7 @@
         "details": "9:56pm▲ 4.2 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 4:32 am ▼ 1.8 m\n2nd Tide: 10:50 am ▲ 3.5 m\n3rd Tide: 3:54 pm ▼ 2.6 m\n4th Tide: 9:56 pm ▲ 4.2 m\nMajor fishing: 4:35 am\nMinor fishing: 12:31 pm",
+    "tideInformation": "Location: Ambleside\n1st Tide: 4:32 am ▼ 1.8 m\n2nd Tide: 10:50 am ▲ 3.5 m\n3rd Tide: 3:54 pm ▼ 2.6 m\n4th Tide: 9:56 pm ▲ 4.2 m\nMajor fishing: 4:35 am\nMinor fishing: 12:31 pm",
     "fishingStart": "05:15",
     "fishingEnd": "08:15",
     "biteWindowStart": "",
@@ -9691,8 +9691,8 @@
   {
     "id": "import-2023-08-21-ambleside-rocks-west-of--03",
     "date": "2023-08-21",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 3:52am▼ 2.1 m\n2nd Tide: 9:41am▲ 3.5 m\n3rd Tide: 3:18pm▼ 2.2 m\n4th Tide: 9:36pm▲ 4.3 m\nMajor fishing: 3:52am\n3:59pm\nMinor fishing: 11:18am\n9:40pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 3:52am▼ 2.1 m\n2nd Tide: 9:41am▲ 3.5 m\n3rd Tide: 3:18pm▼ 2.2 m\n4th Tide: 9:36pm▲ 4.3 m\nMajor fishing: 3:52am\n3:59pm\nMinor fishing: 11:18am\n9:40pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "3:52 am"
@@ -9730,7 +9730,7 @@
         "details": "9:36pm▲ 4.3 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 3:52 am ▼ 2.1 m\n2nd Tide: 9:41 am ▲ 3.5 m\n3rd Tide: 3:18 pm ▼ 2.2 m\n4th Tide: 9:36 pm ▲ 4.3 m\nMajor fishing: 3:52 am\nMinor fishing: 11:18 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 3:52 am ▼ 2.1 m\n2nd Tide: 9:41 am ▲ 3.5 m\n3rd Tide: 3:18 pm ▼ 2.2 m\n4th Tide: 9:36 pm ▲ 4.3 m\nMajor fishing: 3:52 am\nMinor fishing: 11:18 am",
     "fishingStart": "05:15",
     "fishingEnd": "08:15",
     "biteWindowStart": "",
@@ -9748,8 +9748,8 @@
   {
     "id": "import-2023-08-20-ambleside-rocks-west-of--02",
     "date": "2023-08-20",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 3:17am▼ 2.3 m\n2nd Tide: 8:42am▲ 3.6 m\n3rd Tide: 2:45pm▼ 1.9 m\n4th Tide: 9:18pm▲ 4.3 m\nMajor fishing: 3:11am\n3:17pm\nMinor fishing: 10:08am\n9:26pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: 3:17am▼ 2.3 m\n2nd Tide: 8:42am▲ 3.6 m\n3rd Tide: 2:45pm▼ 1.9 m\n4th Tide: 9:18pm▲ 4.3 m\nMajor fishing: 3:11am\n3:17pm\nMinor fishing: 10:08am\n9:26pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "3:11 am"
@@ -9787,7 +9787,7 @@
         "details": "9:18pm▲ 4.3 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: 3:17 am ▼ 2.3 m\n2nd Tide: 8:42 am ▲ 3.6 m\n3rd Tide: 2:45 pm ▼ 1.9 m\n4th Tide: 9:18 pm ▲ 4.3 m\nMajor fishing: 3:11 am\nMinor fishing: 10:08 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: 3:17 am ▼ 2.3 m\n2nd Tide: 8:42 am ▲ 3.6 m\n3rd Tide: 2:45 pm ▼ 1.9 m\n4th Tide: 9:18 pm ▲ 4.3 m\nMajor fishing: 3:11 am\nMinor fishing: 10:08 am",
     "fishingStart": "05:15",
     "fishingEnd": "11:00",
     "biteWindowStart": "08:00",
@@ -9805,8 +9805,8 @@
   {
     "id": "import-2023-08-19-ambleside-rocks-west-of--01",
     "date": "2023-08-19",
-    "tideRawText": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: ~2:37am▼ 2.3 m\n2nd Tide: 8:42am▲ 3.6 m\n3rd Tide: 2:45pm▼ 1.9 m\n4th Tide: 9:18pm▲ 4.3 m\nMajor fishing: 3:11am\n3:17pm\nMinor fishing: ~8:58am\n9:11pm",
-    "tideLocation": "AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.",
+    "tideRawText": "Location: Ambleside\n1st Tide: ~2:37am▼ 2.3 m\n2nd Tide: 8:42am▲ 3.6 m\n3rd Tide: 2:45pm▼ 1.9 m\n4th Tide: 9:18pm▲ 4.3 m\nMajor fishing: 3:11am\n3:17pm\nMinor fishing: ~8:58am\n9:11pm",
+    "tideLocation": "Ambleside",
     "fishingCycle": "",
     "majorFishingTimes": [
       "3:11 am"
@@ -9844,7 +9844,7 @@
         "details": "9:18pm▲ 4.3 m"
       }
     ],
-    "tideInformation": "Location: AMBLESIDE - Rocks west of the mouth or bay beside at lower tide, wading out.\n1st Tide: ~2:37 am ▼ 2.3 m\n2nd Tide: 8:42 am ▲ 3.6 m\n3rd Tide: 2:45 pm ▼ 1.9 m\n4th Tide: 9:18 pm ▲ 4.3 m\nMajor fishing: 3:11 am\nMinor fishing: ~8:58 am",
+    "tideInformation": "Location: Ambleside\n1st Tide: ~2:37 am ▼ 2.3 m\n2nd Tide: 8:42 am ▲ 3.6 m\n3rd Tide: 2:45 pm ▼ 1.9 m\n4th Tide: 9:18 pm ▲ 4.3 m\nMajor fishing: 3:11 am\nMinor fishing: ~8:58 am",
     "fishingStart": "05:15",
     "fishingEnd": "10:00",
     "biteWindowStart": "08:00",
